@@ -1,0 +1,25 @@
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+notebook := "notebooks/market_c_ltv.ipynb"
+
+default:
+    @just --list
+
+# Create or update the locked environment
+setup:
+    uv sync --locked
+
+# Verify the supplied data is unmodified
+check-data:
+    @printf '%s  %s\n' \
+        3c89cf89698016a385d4b13edce0289df4728332e9bc04aec87a8a01a1f6a98f data/market_c_user_level.parquet \
+        6821aa2829e1f715dc60716e4f1ebaf9469c5049f1795eb0e85eb66780577646 data/markets_ab_reference_curves.parquet \
+        | shasum -a 256 -c -
+
+# Open JupyterLab
+lab: setup
+    uv run jupyter lab
+
+# Execute the notebook top to bottom, in place (created after protocol approval)
+run: setup check-data
+    uv run jupyter nbconvert --to notebook --execute --inplace {{notebook}}

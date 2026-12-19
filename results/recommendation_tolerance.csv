@@ -1,7 +1,7 @@
-tolerance_vtd,observed_of_37,conditional_of_14
-2,6,1
-5,16,3
-10,22,7
-15,34,7
-20,36,9
-30,37,14
+tolerance_vtd,observed,planning
+2,6,0
+5,16,0
+10,22,0
+15,34,0
+20,36,2
+30,37,6

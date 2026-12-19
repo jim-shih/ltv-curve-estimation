@@ -1,0 +1,801 @@
+segment,cutoff,horizon,outcome,feature,n,r2_known,extra_r2,extra_r2_over_chance,p_permutation,p_sign_flip
+aurora,30,90,change itself,all seven,2456,0.82325,0.00357,0.00306,0.00200,0.76923
+aurora,30,90,change itself,changed intervals,2456,0.82325,0.00007,-0.00001,0.34466,0.51748
+aurora,30,90,change itself,changed in last interval,2456,0.82325,0.00002,-0.00006,0.64635,0.63137
+aurora,30,90,change itself,log largest change,2456,0.82325,0.00089,0.00083,0.00300,0.37862
+aurora,30,90,change itself,concentration,2456,0.82325,0.00000,-0.00007,0.80320,0.88312
+aurora,30,90,change itself,sign reversals,2456,0.82325,0.00002,-0.00006,0.56543,0.78921
+aurora,30,90,change itself,log sum of losses,2456,0.82325,0.00057,0.00050,0.01399,0.56743
+aurora,30,90,change itself,late minus early pace,2456,0.82325,0.00219,0.00213,0.00200,0.66533
+aurora,30,90,"change itself, without top user",all seven,2455,0.66949,0.03615,0.03518,0.00100,0.04096
+aurora,30,90,"change itself, without top user",changed intervals,2455,0.66949,0.00042,0.00028,0.09590,0.18981
+aurora,30,90,"change itself, without top user",changed in last interval,2455,0.66949,0.00012,-0.00003,0.36963,0.39860
+aurora,30,90,"change itself, without top user",log largest change,2455,0.66949,0.00872,0.00857,0.00100,0.02797
+aurora,30,90,"change itself, without top user",concentration,2455,0.66949,0.00102,0.00088,0.00899,0.10290
+aurora,30,90,"change itself, without top user",sign reversals,2455,0.66949,0.00178,0.00166,0.00100,0.06693
+aurora,30,90,"change itself, without top user",log sum of losses,2455,0.66949,0.02020,0.02006,0.00100,0.00100
+aurora,30,90,"change itself, without top user",late minus early pace,2455,0.66949,0.02023,0.02009,0.00100,0.17083
+aurora,30,90,any change,all seven,2456,0.29146,0.09992,0.09792,0.00100,0.00100
+aurora,30,90,any change,changed intervals,2456,0.29146,0.07508,0.07479,0.00100,0.00100
+aurora,30,90,any change,changed in last interval,2456,0.29146,0.08419,0.08391,0.00100,0.00100
+aurora,30,90,any change,log largest change,2456,0.29146,0.02588,0.02561,0.00100,0.00100
+aurora,30,90,any change,concentration,2456,0.29146,0.05263,0.05235,0.00100,0.00100
+aurora,30,90,any change,sign reversals,2456,0.29146,0.03043,0.03013,0.00100,0.00100
+aurora,30,90,any change,log sum of losses,2456,0.29146,0.02774,0.02744,0.00100,0.00100
+aurora,30,90,any change,late minus early pace,2456,0.29146,0.00187,0.00157,0.01598,0.01998
+aurora,30,90,log size of change if any,all seven,554,0.35679,0.07019,0.06190,0.00100,0.00100
+aurora,30,90,log size of change if any,changed intervals,554,0.35679,0.00867,0.00751,0.00699,0.01199
+aurora,30,90,log size of change if any,changed in last interval,554,0.35679,0.01320,0.01201,0.00200,0.00300
+aurora,30,90,log size of change if any,log largest change,554,0.35679,0.05504,0.05380,0.00100,0.00100
+aurora,30,90,log size of change if any,concentration,554,0.35679,0.00783,0.00671,0.00999,0.01598
+aurora,30,90,log size of change if any,sign reversals,554,0.35679,0.01563,0.01441,0.00200,0.00100
+aurora,30,90,log size of change if any,log sum of losses,554,0.35679,0.03779,0.03653,0.00100,0.00100
+aurora,30,90,log size of change if any,late minus early pace,554,0.35679,0.00037,-0.00083,0.54945,0.58242
+aurora,30,90,gain rather than loss if any,all seven,554,0.01307,0.00804,-0.00434,0.72228,0.76923
+aurora,30,90,gain rather than loss if any,changed intervals,554,0.01307,0.00000,-0.00173,0.98202,0.98002
+aurora,30,90,gain rather than loss if any,changed in last interval,554,0.01307,0.00059,-0.00120,0.56044,0.57243
+aurora,30,90,gain rather than loss if any,log largest change,554,0.01307,0.00066,-0.00110,0.55644,0.57343
+aurora,30,90,gain rather than loss if any,concentration,554,0.01307,0.00027,-0.00148,0.69630,0.67632
+aurora,30,90,gain rather than loss if any,sign reversals,554,0.01307,0.00018,-0.00168,0.73826,0.78122
+aurora,30,90,gain rather than loss if any,log sum of losses,554,0.01307,0.00107,-0.00072,0.44156,0.43357
+aurora,30,90,gain rather than loss if any,late minus early pace,554,0.01307,0.00014,-0.00163,0.77323,0.79121
+aurora,30,120,change itself,all seven,1635,0.80165,0.00840,0.00752,0.00100,0.54146
+aurora,30,120,change itself,changed intervals,1635,0.80165,0.00009,-0.00004,0.39461,0.55445
+aurora,30,120,change itself,changed in last interval,1635,0.80165,0.00000,-0.00012,0.95704,0.95305
+aurora,30,120,change itself,log largest change,1635,0.80165,0.00237,0.00225,0.00100,0.18581
+aurora,30,120,change itself,concentration,1635,0.80165,0.00008,-0.00004,0.39560,0.61838
+aurora,30,120,change itself,sign reversals,1635,0.80165,0.00001,-0.00013,0.74725,0.87912
+aurora,30,120,change itself,log sum of losses,1635,0.80165,0.00031,0.00019,0.11389,0.68232
+aurora,30,120,change itself,late minus early pace,1635,0.80165,0.00523,0.00509,0.00200,0.53646
+aurora,30,120,"change itself, without top user",all seven,1634,0.59930,0.04800,0.04630,0.00100,0.03197
+aurora,30,120,"change itself, without top user",changed intervals,1634,0.59930,0.00037,0.00011,0.22977,0.32168
+aurora,30,120,"change itself, without top user",changed in last interval,1634,0.59930,0.00033,0.00008,0.24875,0.25375
+aurora,30,120,"change itself, without top user",log largest change,1634,0.59930,0.01602,0.01578,0.00100,0.01099
+aurora,30,120,"change itself, without top user",concentration,1634,0.59930,0.00045,0.00021,0.16583,0.57243
+aurora,30,120,"change itself, without top user",sign reversals,1634,0.59930,0.00083,0.00058,0.07193,0.30270
+aurora,30,120,"change itself, without top user",log sum of losses,1634,0.59930,0.01786,0.01761,0.00100,0.02098
+aurora,30,120,"change itself, without top user",late minus early pace,1634,0.59930,0.03327,0.03303,0.00100,0.08092
+aurora,30,120,any change,all seven,1635,0.27581,0.09502,0.09193,0.00100,0.00100
+aurora,30,120,any change,changed intervals,1635,0.27581,0.06689,0.06644,0.00100,0.00100
+aurora,30,120,any change,changed in last interval,1635,0.27581,0.08498,0.08450,0.00100,0.00100
+aurora,30,120,any change,log largest change,1635,0.27581,0.02160,0.02115,0.00100,0.00100
+aurora,30,120,any change,concentration,1635,0.27581,0.04517,0.04476,0.00100,0.00100
+aurora,30,120,any change,sign reversals,1635,0.27581,0.02579,0.02534,0.00100,0.00100
+aurora,30,120,any change,log sum of losses,1635,0.27581,0.02583,0.02541,0.00100,0.00100
+aurora,30,120,any change,late minus early pace,1635,0.27581,0.00155,0.00110,0.06593,0.05495
+aurora,30,120,log size of change if any,all seven,464,0.41424,0.04528,0.03617,0.00100,0.00200
+aurora,30,120,log size of change if any,changed intervals,464,0.41424,0.00449,0.00323,0.05794,0.08691
+aurora,30,120,log size of change if any,changed in last interval,464,0.41424,0.00687,0.00552,0.02498,0.02298
+aurora,30,120,log size of change if any,log largest change,464,0.41424,0.03937,0.03800,0.00100,0.00100
+aurora,30,120,log size of change if any,concentration,464,0.41424,0.00381,0.00259,0.07592,0.09590
+aurora,30,120,log size of change if any,sign reversals,464,0.41424,0.00916,0.00778,0.01199,0.00400
+aurora,30,120,log size of change if any,log sum of losses,464,0.41424,0.02664,0.02524,0.00100,0.00100
+aurora,30,120,log size of change if any,late minus early pace,464,0.41424,0.00064,-0.00062,0.46054,0.54845
+aurora,30,120,gain rather than loss if any,all seven,464,0.01441,0.00668,-0.00822,0.88012,0.88811
+aurora,30,120,gain rather than loss if any,changed intervals,464,0.01441,0.00046,-0.00165,0.65235,0.67532
+aurora,30,120,gain rather than loss if any,changed in last interval,464,0.01441,0.00072,-0.00141,0.57742,0.57143
+aurora,30,120,gain rather than loss if any,log largest change,464,0.01441,0.00132,-0.00072,0.41159,0.39960
+aurora,30,120,gain rather than loss if any,concentration,464,0.01441,0.00040,-0.00186,0.67433,0.67732
+aurora,30,120,gain rather than loss if any,sign reversals,464,0.01441,0.00073,-0.00142,0.55544,0.57043
+aurora,30,120,gain rather than loss if any,log sum of losses,464,0.01441,0.00073,-0.00137,0.54745,0.56444
+aurora,30,120,gain rather than loss if any,late minus early pace,464,0.01441,0.00120,-0.00089,0.47153,0.48352
+aurora,30,150,change itself,all seven,1170,0.11823,0.05995,0.05461,0.00100,0.05295
+aurora,30,150,change itself,changed intervals,1170,0.11823,0.00266,0.00192,0.06194,0.17283
+aurora,30,150,change itself,changed in last interval,1170,0.11823,0.00307,0.00232,0.03896,0.05095
+aurora,30,150,change itself,log largest change,1170,0.11823,0.03860,0.03783,0.00100,0.00400
+aurora,30,150,change itself,concentration,1170,0.11823,0.00156,0.00081,0.14186,0.35964
+aurora,30,150,change itself,sign reversals,1170,0.11823,0.00046,-0.00035,0.41459,0.65734
+aurora,30,150,change itself,log sum of losses,1170,0.11823,0.00618,0.00542,0.00799,0.14685
+aurora,30,150,change itself,late minus early pace,1170,0.11823,0.01627,0.01551,0.00100,0.19880
+aurora,30,150,"change itself, without top user",all seven,1169,0.08858,0.06416,0.05866,0.00100,0.05095
+aurora,30,150,"change itself, without top user",changed intervals,1169,0.08858,0.00326,0.00245,0.04995,0.13287
+aurora,30,150,"change itself, without top user",changed in last interval,1169,0.08858,0.00411,0.00327,0.02597,0.02997
+aurora,30,150,"change itself, without top user",log largest change,1169,0.08858,0.04418,0.04339,0.00100,0.00200
+aurora,30,150,"change itself, without top user",concentration,1169,0.08858,0.00055,-0.00023,0.39560,0.57942
+aurora,30,150,"change itself, without top user",sign reversals,1169,0.08858,0.00008,-0.00067,0.73926,0.86014
+aurora,30,150,"change itself, without top user",log sum of losses,1169,0.08858,0.01065,0.00989,0.00200,0.10490
+aurora,30,150,"change itself, without top user",late minus early pace,1169,0.08858,0.01750,0.01667,0.00100,0.16184
+aurora,30,150,any change,all seven,1170,0.31123,0.10166,0.09751,0.00100,0.00100
+aurora,30,150,any change,changed intervals,1170,0.31123,0.06822,0.06763,0.00100,0.00100
+aurora,30,150,any change,changed in last interval,1170,0.31123,0.09279,0.09220,0.00100,0.00100
+aurora,30,150,any change,log largest change,1170,0.31123,0.02876,0.02814,0.00100,0.00100
+aurora,30,150,any change,concentration,1170,0.31123,0.05354,0.05294,0.00100,0.00100
+aurora,30,150,any change,sign reversals,1170,0.31123,0.02075,0.02013,0.00100,0.00100
+aurora,30,150,any change,log sum of losses,1170,0.31123,0.02922,0.02866,0.00100,0.00100
+aurora,30,150,any change,late minus early pace,1170,0.31123,0.00305,0.00246,0.02298,0.00899
+aurora,30,150,log size of change if any,all seven,349,0.36868,0.07162,0.05850,0.00100,0.00100
+aurora,30,150,log size of change if any,changed intervals,349,0.36868,0.01140,0.00948,0.01499,0.01898
+aurora,30,150,log size of change if any,changed in last interval,349,0.36868,0.01271,0.01080,0.01199,0.00699
+aurora,30,150,log size of change if any,log largest change,349,0.36868,0.06092,0.05911,0.00100,0.00100
+aurora,30,150,log size of change if any,concentration,349,0.36868,0.01270,0.01079,0.01099,0.00699
+aurora,30,150,log size of change if any,sign reversals,349,0.36868,0.00643,0.00454,0.06893,0.05894
+aurora,30,150,log size of change if any,log sum of losses,349,0.36868,0.03167,0.02979,0.00100,0.00100
+aurora,30,150,log size of change if any,late minus early pace,349,0.36868,0.00051,-0.00141,0.57842,0.60440
+aurora,30,150,gain rather than loss if any,all seven,349,0.00401,0.01647,-0.00389,0.58342,0.61538
+aurora,30,150,gain rather than loss if any,changed intervals,349,0.00401,0.00077,-0.00224,0.64236,0.65834
+aurora,30,150,gain rather than loss if any,changed in last interval,349,0.00401,0.00307,0.00013,0.30669,0.27972
+aurora,30,150,gain rather than loss if any,log largest change,349,0.00401,0.00972,0.00686,0.05994,0.05694
+aurora,30,150,gain rather than loss if any,concentration,349,0.00401,0.00000,-0.00317,0.96603,0.96204
+aurora,30,150,gain rather than loss if any,sign reversals,349,0.00401,0.00148,-0.00147,0.45854,0.52947
+aurora,30,150,gain rather than loss if any,log sum of losses,349,0.00401,0.00301,0.00015,0.30969,0.34965
+aurora,30,150,gain rather than loss if any,late minus early pace,349,0.00401,0.00259,-0.00017,0.31668,0.35065
+aurora,60,120,change itself,all seven,1635,0.53619,0.00587,0.00383,0.03796,0.71129
+aurora,60,120,change itself,changed intervals,1635,0.53619,0.00000,-0.00029,0.90410,0.94605
+aurora,60,120,change itself,changed in last interval,1635,0.53619,0.00002,-0.00028,0.79021,0.86314
+aurora,60,120,change itself,log largest change,1635,0.53619,0.00330,0.00299,0.00400,0.12687
+aurora,60,120,change itself,concentration,1635,0.53619,0.00011,-0.00018,0.53047,0.56344
+aurora,60,120,change itself,sign reversals,1635,0.53619,0.00026,-0.00004,0.31568,0.48751
+aurora,60,120,change itself,log sum of losses,1635,0.53619,0.00263,0.00230,0.01499,0.24176
+aurora,60,120,change itself,late minus early pace,1635,0.53619,0.00006,-0.00024,0.58042,0.94705
+aurora,60,120,"change itself, without top user",all seven,1634,0.11091,0.04692,0.04297,0.00100,0.16983
+aurora,60,120,"change itself, without top user",changed intervals,1634,0.11091,0.00218,0.00163,0.04396,0.21678
+aurora,60,120,"change itself, without top user",changed in last interval,1634,0.11091,0.00168,0.00115,0.07792,0.26773
+aurora,60,120,"change itself, without top user",log largest change,1634,0.11091,0.02039,0.01984,0.00100,0.01399
+aurora,60,120,"change itself, without top user",concentration,1634,0.11091,0.00034,-0.00023,0.44156,0.53546
+aurora,60,120,"change itself, without top user",sign reversals,1634,0.11091,0.00054,-0.00001,0.30969,0.52148
+aurora,60,120,"change itself, without top user",log sum of losses,1634,0.11091,0.01292,0.01234,0.00200,0.13387
+aurora,60,120,"change itself, without top user",late minus early pace,1634,0.11091,0.02428,0.02367,0.00100,0.27073
+aurora,60,120,any change,all seven,1635,0.27080,0.20876,0.20564,0.00100,0.00100
+aurora,60,120,any change,changed intervals,1635,0.27080,0.15663,0.15616,0.00100,0.00100
+aurora,60,120,any change,changed in last interval,1635,0.27080,0.18602,0.18559,0.00100,0.00100
+aurora,60,120,any change,log largest change,1635,0.27080,0.05921,0.05877,0.00100,0.00100
+aurora,60,120,any change,concentration,1635,0.27080,0.10238,0.10192,0.00100,0.00100
+aurora,60,120,any change,sign reversals,1635,0.27080,0.08791,0.08744,0.00100,0.00100
+aurora,60,120,any change,log sum of losses,1635,0.27080,0.07961,0.07916,0.00100,0.00100
+aurora,60,120,any change,late minus early pace,1635,0.27080,0.00670,0.00626,0.00100,0.00200
+aurora,60,120,log size of change if any,all seven,345,0.39514,0.07740,0.06503,0.00100,0.00100
+aurora,60,120,log size of change if any,changed intervals,345,0.39514,0.01656,0.01481,0.00500,0.00400
+aurora,60,120,log size of change if any,changed in last interval,345,0.39514,0.01442,0.01273,0.00200,0.00200
+aurora,60,120,log size of change if any,log largest change,345,0.39514,0.05800,0.05622,0.00100,0.00100
+aurora,60,120,log size of change if any,concentration,345,0.39514,0.01270,0.01097,0.00799,0.00300
+aurora,60,120,log size of change if any,sign reversals,345,0.39514,0.01342,0.01160,0.00899,0.00699
+aurora,60,120,log size of change if any,log sum of losses,345,0.39514,0.05809,0.05631,0.00100,0.00100
+aurora,60,120,log size of change if any,late minus early pace,345,0.39514,0.00018,-0.00147,0.75624,0.79421
+aurora,60,120,gain rather than loss if any,all seven,345,0.01701,0.02677,0.00617,0.24476,0.22378
+aurora,60,120,gain rather than loss if any,changed intervals,345,0.01701,0.01364,0.01083,0.02697,0.03297
+aurora,60,120,gain rather than loss if any,changed in last interval,345,0.01701,0.01257,0.00968,0.04196,0.02597
+aurora,60,120,gain rather than loss if any,log largest change,345,0.01701,0.00526,0.00233,0.17483,0.18981
+aurora,60,120,gain rather than loss if any,concentration,345,0.01701,0.00925,0.00632,0.08991,0.06394
+aurora,60,120,gain rather than loss if any,sign reversals,345,0.01701,0.00431,0.00161,0.21079,0.22977
+aurora,60,120,gain rather than loss if any,log sum of losses,345,0.01701,0.01544,0.01235,0.01898,0.02298
+aurora,60,120,gain rather than loss if any,late minus early pace,345,0.01701,0.00213,-0.00112,0.41558,0.37762
+aurora,90,150,change itself,all seven,1170,0.03194,0.02986,0.02403,0.00599,0.40460
+aurora,90,150,change itself,changed intervals,1170,0.03194,0.00705,0.00619,0.00999,0.03596
+aurora,90,150,change itself,changed in last interval,1170,0.03194,0.00205,0.00124,0.10290,0.17682
+aurora,90,150,change itself,log largest change,1170,0.03194,0.01638,0.01553,0.00100,0.03896
+aurora,90,150,change itself,concentration,1170,0.03194,0.00493,0.00409,0.01698,0.07193
+aurora,90,150,change itself,sign reversals,1170,0.03194,0.00133,0.00044,0.19880,0.49051
+aurora,90,150,change itself,log sum of losses,1170,0.03194,0.01588,0.01502,0.00100,0.05195
+aurora,90,150,change itself,late minus early pace,1170,0.03194,0.00272,0.00190,0.06893,0.59840
+aurora,90,150,"change itself, without top user",all seven,1169,0.03423,0.03727,0.03130,0.00100,0.24875
+aurora,90,150,"change itself, without top user",changed intervals,1169,0.03423,0.00808,0.00724,0.00400,0.04995
+aurora,90,150,"change itself, without top user",changed in last interval,1169,0.03423,0.00232,0.00146,0.11289,0.20579
+aurora,90,150,"change itself, without top user",log largest change,1169,0.03423,0.01684,0.01601,0.00100,0.05594
+aurora,90,150,"change itself, without top user",concentration,1169,0.03423,0.00621,0.00537,0.00799,0.07193
+aurora,90,150,"change itself, without top user",sign reversals,1169,0.03423,0.00241,0.00156,0.09990,0.42757
+aurora,90,150,"change itself, without top user",log sum of losses,1169,0.03423,0.01174,0.01090,0.00200,0.13786
+aurora,90,150,"change itself, without top user",late minus early pace,1169,0.03423,0.01604,0.01522,0.00100,0.13686
+aurora,90,150,any change,all seven,1170,0.27805,0.18420,0.17981,0.00100,0.00100
+aurora,90,150,any change,changed intervals,1170,0.27805,0.14498,0.14432,0.00100,0.00100
+aurora,90,150,any change,changed in last interval,1170,0.27805,0.14292,0.14229,0.00100,0.00100
+aurora,90,150,any change,log largest change,1170,0.27805,0.07826,0.07765,0.00100,0.00100
+aurora,90,150,any change,concentration,1170,0.27805,0.08733,0.08665,0.00100,0.00100
+aurora,90,150,any change,sign reversals,1170,0.27805,0.09663,0.09599,0.00100,0.00100
+aurora,90,150,any change,log sum of losses,1170,0.27805,0.11233,0.11170,0.00100,0.00100
+aurora,90,150,any change,late minus early pace,1170,0.27805,0.00472,0.00410,0.00400,0.05295
+aurora,90,150,log size of change if any,all seven,228,0.30868,0.11893,0.09787,0.00100,0.00100
+aurora,90,150,log size of change if any,changed intervals,228,0.30868,0.00214,-0.00081,0.38761,0.39361
+aurora,90,150,log size of change if any,changed in last interval,228,0.30868,0.00224,-0.00081,0.39161,0.35365
+aurora,90,150,log size of change if any,log largest change,228,0.30868,0.09771,0.09457,0.00100,0.00100
+aurora,90,150,log size of change if any,concentration,228,0.30868,0.00120,-0.00173,0.52547,0.51948
+aurora,90,150,log size of change if any,sign reversals,228,0.30868,0.00326,0.00027,0.28971,0.25674
+aurora,90,150,log size of change if any,log sum of losses,228,0.30868,0.02891,0.02590,0.00400,0.00899
+aurora,90,150,log size of change if any,late minus early pace,228,0.30868,0.00253,-0.00063,0.38462,0.44256
+aurora,90,150,gain rather than loss if any,all seven,228,0.09323,0.03612,0.00812,0.24176,0.37063
+aurora,90,150,gain rather than loss if any,changed intervals,228,0.09323,0.00719,0.00308,0.17682,0.18282
+aurora,90,150,gain rather than loss if any,changed in last interval,228,0.09323,0.00225,-0.00180,0.46354,0.38462
+aurora,90,150,gain rather than loss if any,log largest change,228,0.09323,0.00639,0.00260,0.19980,0.23876
+aurora,90,150,gain rather than loss if any,concentration,228,0.09323,0.00068,-0.00339,0.68432,0.70529
+aurora,90,150,gain rather than loss if any,sign reversals,228,0.09323,0.00463,0.00049,0.27373,0.34366
+aurora,90,150,gain rather than loss if any,log sum of losses,228,0.09323,0.00015,-0.00372,0.82617,0.87013
+aurora,90,150,gain rather than loss if any,late minus early pace,228,0.09323,0.01006,0.00595,0.11489,0.21479
+borealis,30,90,change itself,all seven,2259,0.00689,0.01111,0.00804,0.08192,0.49251
+borealis,30,90,change itself,changed intervals,2259,0.00689,0.00009,-0.00036,0.37063,0.10589
+borealis,30,90,change itself,changed in last interval,2259,0.00689,0.00126,0.00083,0.13187,0.16583
+borealis,30,90,change itself,log largest change,2259,0.00689,0.00071,0.00023,0.15684,0.46853
+borealis,30,90,change itself,concentration,2259,0.00689,0.00050,0.00005,0.28272,0.92607
+borealis,30,90,change itself,sign reversals,2259,0.00689,0.00300,0.00261,0.01998,0.10290
+borealis,30,90,change itself,log sum of losses,2259,0.00689,0.00000,-0.00048,0.98801,0.99500
+borealis,30,90,change itself,late minus early pace,2259,0.00689,0.00151,0.00097,0.07093,0.39061
+borealis,30,90,"change itself, without top user",all seven,2258,0.11104,0.00479,0.00204,0.14086,0.91508
+borealis,30,90,"change itself, without top user",changed intervals,2258,0.11104,0.00151,0.00112,0.05694,0.14386
+borealis,30,90,"change itself, without top user",changed in last interval,2258,0.11104,0.00058,0.00023,0.19481,0.30969
+borealis,30,90,"change itself, without top user",log largest change,2258,0.11104,0.00003,-0.00038,0.77223,0.92707
+borealis,30,90,"change itself, without top user",concentration,2258,0.11104,0.00190,0.00152,0.03596,0.11588
+borealis,30,90,"change itself, without top user",sign reversals,2258,0.11104,0.00350,0.00309,0.01698,0.21279
+borealis,30,90,"change itself, without top user",log sum of losses,2258,0.11104,0.00125,0.00084,0.08691,0.53646
+borealis,30,90,"change itself, without top user",late minus early pace,2258,0.11104,0.00062,0.00024,0.18182,0.74426
+borealis,30,90,any change,all seven,2259,0.38656,0.12889,0.12697,0.00100,0.00100
+borealis,30,90,any change,changed intervals,2259,0.38656,0.10193,0.10165,0.00100,0.00100
+borealis,30,90,any change,changed in last interval,2259,0.38656,0.10126,0.10099,0.00100,0.00100
+borealis,30,90,any change,log largest change,2259,0.38656,0.05460,0.05433,0.00100,0.00100
+borealis,30,90,any change,concentration,2259,0.38656,0.07392,0.07366,0.00100,0.00100
+borealis,30,90,any change,sign reversals,2259,0.38656,0.02255,0.02227,0.00100,0.00100
+borealis,30,90,any change,log sum of losses,2259,0.38656,0.02801,0.02773,0.00100,0.00100
+borealis,30,90,any change,late minus early pace,2259,0.38656,0.00594,0.00567,0.00100,0.00100
+borealis,30,90,log size of change if any,all seven,506,0.23590,0.13414,0.12354,0.00100,0.00100
+borealis,30,90,log size of change if any,changed intervals,506,0.23590,0.03226,0.03067,0.00100,0.00100
+borealis,30,90,log size of change if any,changed in last interval,506,0.23590,0.03219,0.03056,0.00200,0.00100
+borealis,30,90,log size of change if any,log largest change,506,0.23590,0.09908,0.09760,0.00100,0.00100
+borealis,30,90,log size of change if any,concentration,506,0.23590,0.02805,0.02648,0.00100,0.00100
+borealis,30,90,log size of change if any,sign reversals,506,0.23590,0.05530,0.05378,0.00100,0.00100
+borealis,30,90,log size of change if any,log sum of losses,506,0.23590,0.08438,0.08297,0.00100,0.00100
+borealis,30,90,log size of change if any,late minus early pace,506,0.23590,0.00914,0.00774,0.00999,0.03596
+borealis,30,90,gain rather than loss if any,all seven,506,0.03490,0.03671,0.02346,0.00699,0.01499
+borealis,30,90,gain rather than loss if any,changed intervals,506,0.03490,0.01542,0.01354,0.00500,0.00599
+borealis,30,90,gain rather than loss if any,changed in last interval,506,0.03490,0.02474,0.02276,0.00100,0.00100
+borealis,30,90,gain rather than loss if any,log largest change,506,0.03490,0.00173,-0.00003,0.31369,0.34266
+borealis,30,90,gain rather than loss if any,concentration,506,0.03490,0.00692,0.00503,0.05794,0.05794
+borealis,30,90,gain rather than loss if any,sign reversals,506,0.03490,0.01758,0.01566,0.00300,0.00699
+borealis,30,90,gain rather than loss if any,log sum of losses,506,0.03490,0.00547,0.00362,0.07892,0.11089
+borealis,30,90,gain rather than loss if any,late minus early pace,506,0.03490,0.00347,0.00157,0.18781,0.19580
+borealis,30,120,change itself,all seven,1628,0.01412,0.01620,0.01198,0.06294,0.33766
+borealis,30,120,change itself,changed intervals,1628,0.01412,0.00006,-0.00057,0.50250,0.29171
+borealis,30,120,change itself,changed in last interval,1628,0.01412,0.00134,0.00070,0.24575,0.33467
+borealis,30,120,change itself,log largest change,1628,0.01412,0.00015,-0.00043,0.46254,0.85315
+borealis,30,120,change itself,concentration,1628,0.01412,0.00088,0.00027,0.26074,0.83017
+borealis,30,120,change itself,sign reversals,1628,0.01412,0.00447,0.00388,0.02797,0.08292
+borealis,30,120,change itself,log sum of losses,1628,0.01412,0.00013,-0.00036,0.36364,0.50350
+borealis,30,120,change itself,late minus early pace,1628,0.01412,0.00107,0.00052,0.08492,0.62038
+borealis,30,120,"change itself, without top user",all seven,1627,0.20230,0.01437,0.01093,0.01199,0.46653
+borealis,30,120,"change itself, without top user",changed intervals,1627,0.20230,0.00067,0.00019,0.23876,0.36164
+borealis,30,120,"change itself, without top user",changed in last interval,1627,0.20230,0.00012,-0.00037,0.61439,0.65834
+borealis,30,120,"change itself, without top user",log largest change,1627,0.20230,0.00315,0.00263,0.02298,0.28272
+borealis,30,120,"change itself, without top user",concentration,1627,0.20230,0.00093,0.00046,0.15784,0.31269
+borealis,30,120,"change itself, without top user",sign reversals,1627,0.20230,0.00527,0.00479,0.00799,0.17982
+borealis,30,120,"change itself, without top user",log sum of losses,1627,0.20230,0.00007,-0.00043,0.65035,0.87413
+borealis,30,120,"change itself, without top user",late minus early pace,1627,0.20230,0.00037,-0.00013,0.30969,0.80619
+borealis,30,120,any change,all seven,1628,0.38137,0.10062,0.09793,0.00100,0.00100
+borealis,30,120,any change,changed intervals,1628,0.38137,0.08308,0.08269,0.00100,0.00100
+borealis,30,120,any change,changed in last interval,1628,0.38137,0.07486,0.07448,0.00100,0.00100
+borealis,30,120,any change,log largest change,1628,0.38137,0.03856,0.03815,0.00100,0.00100
+borealis,30,120,any change,concentration,1628,0.38137,0.05599,0.05561,0.00100,0.00100
+borealis,30,120,any change,sign reversals,1628,0.38137,0.01544,0.01505,0.00100,0.00100
+borealis,30,120,any change,log sum of losses,1628,0.38137,0.01741,0.01701,0.00100,0.00100
+borealis,30,120,any change,late minus early pace,1628,0.38137,0.00662,0.00624,0.00100,0.00100
+borealis,30,120,log size of change if any,all seven,429,0.26392,0.11629,0.10411,0.00100,0.00100
+borealis,30,120,log size of change if any,changed intervals,429,0.26392,0.03602,0.03421,0.00100,0.00100
+borealis,30,120,log size of change if any,changed in last interval,429,0.26392,0.04133,0.03963,0.00100,0.00100
+borealis,30,120,log size of change if any,log largest change,429,0.26392,0.08064,0.07886,0.00100,0.00100
+borealis,30,120,log size of change if any,concentration,429,0.26392,0.02497,0.02329,0.00100,0.00100
+borealis,30,120,log size of change if any,sign reversals,429,0.26392,0.04811,0.04640,0.00100,0.00100
+borealis,30,120,log size of change if any,log sum of losses,429,0.26392,0.07502,0.07328,0.00100,0.00100
+borealis,30,120,log size of change if any,late minus early pace,429,0.26392,0.01064,0.00877,0.01499,0.04096
+borealis,30,120,gain rather than loss if any,all seven,429,0.02874,0.05218,0.03564,0.00400,0.00300
+borealis,30,120,gain rather than loss if any,changed intervals,429,0.02874,0.01213,0.00999,0.01399,0.01998
+borealis,30,120,gain rather than loss if any,changed in last interval,429,0.02874,0.03430,0.03194,0.00100,0.00100
+borealis,30,120,gain rather than loss if any,log largest change,429,0.02874,0.00563,0.00330,0.13087,0.11089
+borealis,30,120,gain rather than loss if any,concentration,429,0.02874,0.00275,0.00045,0.26474,0.27972
+borealis,30,120,gain rather than loss if any,sign reversals,429,0.02874,0.02496,0.02267,0.00100,0.00400
+borealis,30,120,gain rather than loss if any,log sum of losses,429,0.02874,0.01561,0.01334,0.00799,0.01199
+borealis,30,120,gain rather than loss if any,late minus early pace,429,0.02874,0.00448,0.00211,0.17483,0.18382
+borealis,30,150,change itself,all seven,542,0.05313,0.08331,0.06982,0.03796,0.11588
+borealis,30,150,change itself,changed intervals,542,0.05313,0.00000,-0.00184,0.89311,0.81319
+borealis,30,150,change itself,changed in last interval,542,0.05313,0.00440,0.00264,0.18482,0.21079
+borealis,30,150,change itself,log largest change,542,0.05313,0.00045,-0.00153,0.44256,0.73227
+borealis,30,150,change itself,concentration,542,0.05313,0.00512,0.00335,0.09590,0.29770
+borealis,30,150,change itself,sign reversals,542,0.05313,0.00938,0.00707,0.06993,0.77123
+borealis,30,150,change itself,log sum of losses,542,0.05313,0.00168,-0.00039,0.10190,0.18881
+borealis,30,150,change itself,late minus early pace,542,0.05313,0.00686,0.00482,0.06394,0.52747
+borealis,30,150,"change itself, without top user",all seven,541,0.71855,0.02168,0.01798,0.00200,0.64436
+borealis,30,150,"change itself, without top user",changed intervals,541,0.71855,0.00003,-0.00049,0.80120,0.79421
+borealis,30,150,"change itself, without top user",changed in last interval,541,0.71855,0.00059,0.00010,0.26873,0.28072
+borealis,30,150,"change itself, without top user",log largest change,541,0.71855,0.00960,0.00911,0.00100,0.48851
+borealis,30,150,"change itself, without top user",concentration,541,0.71855,0.00023,-0.00029,0.45754,0.54246
+borealis,30,150,"change itself, without top user",sign reversals,541,0.71855,0.00197,0.00146,0.06194,0.42657
+borealis,30,150,"change itself, without top user",log sum of losses,541,0.71855,0.01060,0.01005,0.00300,0.36963
+borealis,30,150,"change itself, without top user",late minus early pace,541,0.71855,0.00011,-0.00045,0.57043,0.87113
+borealis,30,150,any change,all seven,542,0.27517,0.11504,0.10545,0.00100,0.00100
+borealis,30,150,any change,changed intervals,542,0.27517,0.10230,0.10092,0.00100,0.00100
+borealis,30,150,any change,changed in last interval,542,0.27517,0.08324,0.08194,0.00100,0.00100
+borealis,30,150,any change,log largest change,542,0.27517,0.04228,0.04089,0.00100,0.00100
+borealis,30,150,any change,concentration,542,0.27517,0.06459,0.06323,0.00100,0.00100
+borealis,30,150,any change,sign reversals,542,0.27517,0.01156,0.01009,0.00599,0.00599
+borealis,30,150,any change,log sum of losses,542,0.27517,0.00880,0.00744,0.01598,0.00599
+borealis,30,150,any change,late minus early pace,542,0.27517,0.00646,0.00520,0.02298,0.01399
+borealis,30,150,log size of change if any,all seven,160,0.36872,0.08554,0.05754,0.00400,0.01898
+borealis,30,150,log size of change if any,changed intervals,160,0.36872,0.00474,0.00091,0.27772,0.25475
+borealis,30,150,log size of change if any,changed in last interval,160,0.36872,0.01104,0.00708,0.10589,0.03796
+borealis,30,150,log size of change if any,log largest change,160,0.36872,0.03234,0.02851,0.00400,0.00799
+borealis,30,150,log size of change if any,concentration,160,0.36872,0.00002,-0.00403,0.95504,0.95804
+borealis,30,150,log size of change if any,sign reversals,160,0.36872,0.01639,0.01236,0.04995,0.05395
+borealis,30,150,log size of change if any,log sum of losses,160,0.36872,0.00466,0.00063,0.28971,0.35265
+borealis,30,150,log size of change if any,late minus early pace,160,0.36872,0.03272,0.02882,0.00799,0.00400
+borealis,30,150,gain rather than loss if any,all seven,160,0.06695,0.03839,-0.00271,0.48851,0.60040
+borealis,30,150,gain rather than loss if any,changed intervals,160,0.06695,0.00997,0.00416,0.19181,0.20180
+borealis,30,150,gain rather than loss if any,changed in last interval,160,0.06695,0.03209,0.02656,0.01499,0.01798
+borealis,30,150,gain rather than loss if any,log largest change,160,0.06695,0.00000,-0.00574,0.97203,0.97602
+borealis,30,150,gain rather than loss if any,concentration,160,0.06695,0.01080,0.00512,0.17183,0.22577
+borealis,30,150,gain rather than loss if any,sign reversals,160,0.06695,0.00069,-0.00530,0.74426,0.76723
+borealis,30,150,gain rather than loss if any,log sum of losses,160,0.06695,0.00032,-0.00586,0.81918,0.84615
+borealis,30,150,gain rather than loss if any,late minus early pace,160,0.06695,0.00644,0.00036,0.31069,0.37363
+borealis,60,120,change itself,all seven,1628,0.02616,0.03319,0.02896,0.00100,0.27173
+borealis,60,120,change itself,changed intervals,1628,0.02616,0.00172,0.00114,0.09291,0.14486
+borealis,60,120,change itself,changed in last interval,1628,0.02616,0.00286,0.00222,0.03497,0.09091
+borealis,60,120,change itself,log largest change,1628,0.02616,0.01347,0.01284,0.00100,0.08691
+borealis,60,120,change itself,concentration,1628,0.02616,0.00453,0.00395,0.00500,0.01099
+borealis,60,120,change itself,sign reversals,1628,0.02616,0.00039,-0.00019,0.36464,0.74725
+borealis,60,120,change itself,log sum of losses,1628,0.02616,0.00094,0.00038,0.19281,0.68631
+borealis,60,120,change itself,late minus early pace,1628,0.02616,0.00738,0.00684,0.00300,0.33467
+borealis,60,120,"change itself, without top user",all seven,1627,0.04204,0.02992,0.02603,0.00100,0.41459
+borealis,60,120,"change itself, without top user",changed intervals,1627,0.04204,0.00281,0.00218,0.04296,0.11089
+borealis,60,120,"change itself, without top user",changed in last interval,1627,0.04204,0.00432,0.00370,0.00999,0.06494
+borealis,60,120,"change itself, without top user",log largest change,1627,0.04204,0.00820,0.00760,0.00100,0.15884
+borealis,60,120,"change itself, without top user",concentration,1627,0.04204,0.00391,0.00332,0.01399,0.03796
+borealis,60,120,"change itself, without top user",sign reversals,1627,0.04204,0.00007,-0.00050,0.67832,0.89810
+borealis,60,120,"change itself, without top user",log sum of losses,1627,0.04204,0.00004,-0.00053,0.76623,0.93307
+borealis,60,120,"change itself, without top user",late minus early pace,1627,0.04204,0.00659,0.00611,0.00300,0.45854
+borealis,60,120,any change,all seven,1628,0.35272,0.23907,0.23629,0.00100,0.00100
+borealis,60,120,any change,changed intervals,1628,0.35272,0.20221,0.20183,0.00100,0.00100
+borealis,60,120,any change,changed in last interval,1628,0.35272,0.20851,0.20812,0.00100,0.00100
+borealis,60,120,any change,log largest change,1628,0.35272,0.07826,0.07786,0.00100,0.00100
+borealis,60,120,any change,concentration,1628,0.35272,0.12237,0.12199,0.00100,0.00100
+borealis,60,120,any change,sign reversals,1628,0.35272,0.07342,0.07304,0.00100,0.00100
+borealis,60,120,any change,log sum of losses,1628,0.35272,0.07116,0.07075,0.00100,0.00100
+borealis,60,120,any change,late minus early pace,1628,0.35272,0.00462,0.00423,0.00300,0.00899
+borealis,60,120,log size of change if any,all seven,336,0.39971,0.09208,0.07948,0.00100,0.00100
+borealis,60,120,log size of change if any,changed intervals,336,0.39971,0.02314,0.02130,0.00100,0.00100
+borealis,60,120,log size of change if any,changed in last interval,336,0.39971,0.02983,0.02803,0.00100,0.00100
+borealis,60,120,log size of change if any,log largest change,336,0.39971,0.07170,0.06998,0.00100,0.00100
+borealis,60,120,log size of change if any,concentration,336,0.39971,0.01985,0.01797,0.00300,0.00100
+borealis,60,120,log size of change if any,sign reversals,336,0.39971,0.01348,0.01171,0.00500,0.00300
+borealis,60,120,log size of change if any,log sum of losses,336,0.39971,0.05104,0.04940,0.00100,0.00100
+borealis,60,120,log size of change if any,late minus early pace,336,0.39971,0.00143,-0.00030,0.35564,0.45854
+borealis,60,120,gain rather than loss if any,all seven,336,0.04400,0.02153,0.00191,0.35465,0.39261
+borealis,60,120,gain rather than loss if any,changed intervals,336,0.04400,0.00305,0.00034,0.29770,0.23477
+borealis,60,120,gain rather than loss if any,changed in last interval,336,0.04400,0.01375,0.01098,0.03497,0.01499
+borealis,60,120,gain rather than loss if any,log largest change,336,0.04400,0.00096,-0.00178,0.57642,0.53247
+borealis,60,120,gain rather than loss if any,concentration,336,0.04400,0.00132,-0.00140,0.50350,0.44456
+borealis,60,120,gain rather than loss if any,sign reversals,336,0.04400,0.00400,0.00114,0.24076,0.25974
+borealis,60,120,gain rather than loss if any,log sum of losses,336,0.04400,0.00629,0.00339,0.15085,0.13287
+borealis,60,120,gain rather than loss if any,late minus early pace,336,0.04400,0.00062,-0.00240,0.67133,0.68831
+borealis,90,150,change itself,all seven,542,0.12522,0.10748,0.09613,0.00100,0.16683
+borealis,90,150,change itself,changed intervals,542,0.12522,0.00004,-0.00155,0.85714,0.83916
+borealis,90,150,change itself,changed in last interval,542,0.12522,0.00787,0.00617,0.03097,0.45554
+borealis,90,150,change itself,log largest change,542,0.12522,0.03084,0.02916,0.00500,0.17183
+borealis,90,150,change itself,concentration,542,0.12522,0.00007,-0.00152,0.81718,0.76623
+borealis,90,150,change itself,sign reversals,542,0.12522,0.00102,-0.00058,0.31768,0.71329
+borealis,90,150,change itself,log sum of losses,542,0.12522,0.00019,-0.00143,0.65435,0.89810
+borealis,90,150,change itself,late minus early pace,542,0.12522,0.05065,0.04887,0.00300,0.31269
+borealis,90,150,"change itself, without top user",all seven,541,0.06079,0.02720,0.01463,0.14486,0.85914
+borealis,90,150,"change itself, without top user",changed intervals,541,0.06079,0.00023,-0.00168,0.66733,0.66833
+borealis,90,150,"change itself, without top user",changed in last interval,541,0.06079,0.00021,-0.00154,0.69630,0.68332
+borealis,90,150,"change itself, without top user",log largest change,541,0.06079,0.01277,0.01105,0.01399,0.52747
+borealis,90,150,"change itself, without top user",concentration,541,0.06079,0.00024,-0.00161,0.63836,0.74126
+borealis,90,150,"change itself, without top user",sign reversals,541,0.06079,0.00266,0.00080,0.14685,0.46354
+borealis,90,150,"change itself, without top user",log sum of losses,541,0.06079,0.01125,0.00941,0.03097,0.49051
+borealis,90,150,"change itself, without top user",late minus early pace,541,0.06079,0.00204,0.00035,0.14585,0.83716
+borealis,90,150,any change,all seven,542,0.29024,0.25919,0.25008,0.00100,0.00100
+borealis,90,150,any change,changed intervals,542,0.29024,0.22117,0.21981,0.00100,0.00100
+borealis,90,150,any change,changed in last interval,542,0.29024,0.18826,0.18696,0.00100,0.00100
+borealis,90,150,any change,log largest change,542,0.29024,0.10633,0.10510,0.00100,0.00100
+borealis,90,150,any change,concentration,542,0.29024,0.14244,0.14110,0.00100,0.00100
+borealis,90,150,any change,sign reversals,542,0.29024,0.08871,0.08746,0.00100,0.00100
+borealis,90,150,any change,log sum of losses,542,0.29024,0.08559,0.08430,0.00100,0.00100
+borealis,90,150,any change,late minus early pace,542,0.29024,0.00224,0.00092,0.19281,0.32268
+borealis,90,150,log size of change if any,all seven,106,0.46954,0.11744,0.08178,0.00100,0.00100
+borealis,90,150,log size of change if any,changed intervals,106,0.46954,0.03668,0.03147,0.01299,0.00899
+borealis,90,150,log size of change if any,changed in last interval,106,0.46954,0.00013,-0.00508,0.86613,0.89810
+borealis,90,150,log size of change if any,log largest change,106,0.46954,0.08754,0.08217,0.00100,0.00100
+borealis,90,150,log size of change if any,concentration,106,0.46954,0.03493,0.02962,0.01299,0.00599
+borealis,90,150,log size of change if any,sign reversals,106,0.46954,0.01679,0.01183,0.05894,0.04396
+borealis,90,150,log size of change if any,log sum of losses,106,0.46954,0.06193,0.05682,0.00200,0.00100
+borealis,90,150,log size of change if any,late minus early pace,106,0.46954,0.00003,-0.00511,0.93706,0.95604
+borealis,90,150,gain rather than loss if any,all seven,106,0.04963,0.11795,0.05691,0.05495,0.15385
+borealis,90,150,gain rather than loss if any,changed intervals,106,0.04963,0.03038,0.02055,0.07792,0.05994
+borealis,90,150,gain rather than loss if any,changed in last interval,106,0.04963,0.00513,-0.00325,0.43357,0.52048
+borealis,90,150,gain rather than loss if any,log largest change,106,0.04963,0.02523,0.01628,0.09491,0.18681
+borealis,90,150,gain rather than loss if any,concentration,106,0.04963,0.04968,0.03990,0.01998,0.01099
+borealis,90,150,gain rather than loss if any,sign reversals,106,0.04963,0.04332,0.03339,0.03896,0.03596
+borealis,90,150,gain rather than loss if any,log sum of losses,106,0.04963,0.04185,0.03287,0.03297,0.04196
+borealis,90,150,gain rather than loss if any,late minus early pace,106,0.04963,0.00293,-0.00562,0.56344,0.69131
+cobalt,30,90,change itself,all seven,955,0.24626,0.01715,0.01155,0.03297,0.45554
+cobalt,30,90,change itself,changed intervals,955,0.24626,0.00002,-0.00080,0.89311,0.92607
+cobalt,30,90,change itself,changed in last interval,955,0.24626,0.00007,-0.00074,0.78422,0.68931
+cobalt,30,90,change itself,log largest change,955,0.24626,0.00310,0.00231,0.05694,0.28372
+cobalt,30,90,change itself,concentration,955,0.24626,0.00055,-0.00026,0.39760,0.56543
+cobalt,30,90,change itself,sign reversals,955,0.24626,0.00064,-0.00018,0.31668,0.39560
+cobalt,30,90,change itself,log sum of losses,955,0.24626,0.00017,-0.00060,0.56044,0.79820
+cobalt,30,90,change itself,late minus early pace,955,0.24626,0.01148,0.01063,0.01299,0.04995
+cobalt,30,90,"change itself, without top user",all seven,954,0.00769,0.02946,0.02208,0.01399,0.67033
+cobalt,30,90,"change itself, without top user",changed intervals,954,0.00769,0.00260,0.00155,0.12887,0.46454
+cobalt,30,90,"change itself, without top user",changed in last interval,954,0.00769,0.00006,-0.00092,0.79620,0.81618
+cobalt,30,90,"change itself, without top user",log largest change,954,0.00769,0.00057,-0.00049,0.41858,0.67532
+cobalt,30,90,"change itself, without top user",concentration,954,0.00769,0.00001,-0.00108,0.92008,0.95904
+cobalt,30,90,"change itself, without top user",sign reversals,954,0.00769,0.00226,0.00126,0.12587,0.33267
+cobalt,30,90,"change itself, without top user",log sum of losses,954,0.00769,0.00061,-0.00047,0.37163,0.71928
+cobalt,30,90,"change itself, without top user",late minus early pace,954,0.00769,0.01404,0.01292,0.01299,0.27772
+cobalt,30,90,any change,all seven,955,0.35819,0.14074,0.13610,0.00100,0.00100
+cobalt,30,90,any change,changed intervals,955,0.35819,0.11811,0.11742,0.00100,0.00100
+cobalt,30,90,any change,changed in last interval,955,0.35819,0.10015,0.09945,0.00100,0.00100
+cobalt,30,90,any change,log largest change,955,0.35819,0.06048,0.05981,0.00100,0.00100
+cobalt,30,90,any change,concentration,955,0.35819,0.08099,0.08031,0.00100,0.00100
+cobalt,30,90,any change,sign reversals,955,0.35819,0.03754,0.03687,0.00100,0.00100
+cobalt,30,90,any change,log sum of losses,955,0.35819,0.03657,0.03590,0.00100,0.00100
+cobalt,30,90,any change,late minus early pace,955,0.35819,0.00481,0.00413,0.00500,0.01099
+cobalt,30,90,log size of change if any,all seven,266,0.27955,0.07844,0.06021,0.00100,0.00300
+cobalt,30,90,log size of change if any,changed intervals,266,0.27955,0.00060,-0.00201,0.64935,0.70629
+cobalt,30,90,log size of change if any,changed in last interval,266,0.27955,0.01637,0.01366,0.02198,0.01898
+cobalt,30,90,log size of change if any,log largest change,266,0.27955,0.05017,0.04753,0.00100,0.00100
+cobalt,30,90,log size of change if any,concentration,266,0.27955,0.00122,-0.00145,0.48651,0.53447
+cobalt,30,90,log size of change if any,sign reversals,266,0.27955,0.00421,0.00158,0.20380,0.22977
+cobalt,30,90,log size of change if any,log sum of losses,266,0.27955,0.02220,0.01972,0.00500,0.01199
+cobalt,30,90,log size of change if any,late minus early pace,266,0.27955,0.00425,0.00148,0.22478,0.26773
+cobalt,30,90,gain rather than loss if any,all seven,266,0.06120,0.04365,0.01859,0.09191,0.12088
+cobalt,30,90,gain rather than loss if any,changed intervals,266,0.06120,0.01248,0.00865,0.07393,0.06194
+cobalt,30,90,gain rather than loss if any,changed in last interval,266,0.06120,0.02594,0.02232,0.01099,0.00699
+cobalt,30,90,gain rather than loss if any,log largest change,266,0.06120,0.00801,0.00463,0.13087,0.12687
+cobalt,30,90,gain rather than loss if any,concentration,266,0.06120,0.01048,0.00643,0.10789,0.09091
+cobalt,30,90,gain rather than loss if any,sign reversals,266,0.06120,0.00928,0.00555,0.11588,0.14685
+cobalt,30,90,gain rather than loss if any,log sum of losses,266,0.06120,0.02010,0.01659,0.01898,0.03297
+cobalt,30,90,gain rather than loss if any,late minus early pace,266,0.06120,0.01039,0.00736,0.06793,0.14785
+cobalt,30,120,change itself,all seven,808,0.25126,0.00540,-0.00079,0.41459,0.79121
+cobalt,30,120,change itself,changed intervals,808,0.25126,0.00001,-0.00091,0.90709,0.94505
+cobalt,30,120,change itself,changed in last interval,808,0.25126,0.00057,-0.00038,0.43157,0.55744
+cobalt,30,120,change itself,log largest change,808,0.25126,0.00014,-0.00071,0.64835,0.77323
+cobalt,30,120,change itself,concentration,808,0.25126,0.00003,-0.00093,0.85514,0.94006
+cobalt,30,120,change itself,sign reversals,808,0.25126,0.00004,-0.00077,0.77323,0.85814
+cobalt,30,120,change itself,log sum of losses,808,0.25126,0.00018,-0.00064,0.51748,0.64236
+cobalt,30,120,change itself,late minus early pace,808,0.25126,0.00391,0.00307,0.05495,0.07592
+cobalt,30,120,"change itself, without top user",all seven,807,0.00338,0.01082,0.00159,0.29471,0.76723
+cobalt,30,120,"change itself, without top user",changed intervals,807,0.00338,0.00326,0.00209,0.14785,0.42058
+cobalt,30,120,"change itself, without top user",changed in last interval,807,0.00338,0.00175,0.00054,0.24276,0.43656
+cobalt,30,120,"change itself, without top user",log largest change,807,0.00338,0.00022,-0.00100,0.56044,0.73726
+cobalt,30,120,"change itself, without top user",concentration,807,0.00338,0.00105,-0.00009,0.28072,0.85215
+cobalt,30,120,"change itself, without top user",sign reversals,807,0.00338,0.00028,-0.00087,0.44456,0.72727
+cobalt,30,120,"change itself, without top user",log sum of losses,807,0.00338,0.00005,-0.00125,0.65235,0.88212
+cobalt,30,120,"change itself, without top user",late minus early pace,807,0.00338,0.00358,0.00222,0.08392,0.21179
+cobalt,30,120,any change,all seven,808,0.36600,0.11518,0.10972,0.00100,0.00100
+cobalt,30,120,any change,changed intervals,808,0.36600,0.09303,0.09225,0.00100,0.00100
+cobalt,30,120,any change,changed in last interval,808,0.36600,0.08013,0.07938,0.00100,0.00100
+cobalt,30,120,any change,log largest change,808,0.36600,0.06021,0.05947,0.00100,0.00100
+cobalt,30,120,any change,concentration,808,0.36600,0.06085,0.06004,0.00100,0.00100
+cobalt,30,120,any change,sign reversals,808,0.36600,0.02604,0.02524,0.00100,0.00100
+cobalt,30,120,any change,log sum of losses,808,0.36600,0.02928,0.02850,0.00100,0.00100
+cobalt,30,120,any change,late minus early pace,808,0.36600,0.00187,0.00107,0.12288,0.10190
+cobalt,30,120,log size of change if any,all seven,249,0.27216,0.06280,0.04223,0.00200,0.00300
+cobalt,30,120,log size of change if any,changed intervals,249,0.27216,0.01877,0.01585,0.01399,0.01299
+cobalt,30,120,log size of change if any,changed in last interval,249,0.27216,0.02170,0.01864,0.00899,0.00799
+cobalt,30,120,log size of change if any,log largest change,249,0.27216,0.04990,0.04673,0.00100,0.00100
+cobalt,30,120,log size of change if any,concentration,249,0.27216,0.00734,0.00451,0.10490,0.09391
+cobalt,30,120,log size of change if any,sign reversals,249,0.27216,0.01904,0.01606,0.01199,0.00599
+cobalt,30,120,log size of change if any,log sum of losses,249,0.27216,0.02532,0.02237,0.00500,0.00100
+cobalt,30,120,log size of change if any,late minus early pace,249,0.27216,0.00005,-0.00288,0.91708,0.91608
+cobalt,30,120,gain rather than loss if any,all seven,249,0.05110,0.04834,0.02142,0.08192,0.12288
+cobalt,30,120,gain rather than loss if any,changed intervals,249,0.05110,0.02728,0.02349,0.00899,0.00500
+cobalt,30,120,gain rather than loss if any,changed in last interval,249,0.05110,0.03499,0.03108,0.00400,0.00100
+cobalt,30,120,gain rather than loss if any,log largest change,249,0.05110,0.00022,-0.00386,0.82318,0.82517
+cobalt,30,120,gain rather than loss if any,concentration,249,0.05110,0.01558,0.01184,0.04695,0.03796
+cobalt,30,120,gain rather than loss if any,sign reversals,249,0.05110,0.00745,0.00350,0.16384,0.20180
+cobalt,30,120,gain rather than loss if any,log sum of losses,249,0.05110,0.00840,0.00436,0.15584,0.18182
+cobalt,30,120,gain rather than loss if any,late minus early pace,249,0.05110,0.01023,0.00648,0.09091,0.13986
+cobalt,30,150,change itself,all seven,491,0.00070,0.01277,-0.00160,0.35564,0.87213
+cobalt,30,150,change itself,changed intervals,491,0.00070,0.00211,0.00002,0.29670,0.83716
+cobalt,30,150,change itself,changed in last interval,491,0.00070,0.00047,-0.00157,0.48352,0.96503
+cobalt,30,150,change itself,log largest change,491,0.00070,0.00151,-0.00063,0.29770,0.55345
+cobalt,30,150,change itself,concentration,491,0.00070,0.00043,-0.00168,0.48152,0.96803
+cobalt,30,150,change itself,sign reversals,491,0.00070,0.00109,-0.00119,0.30170,0.62438
+cobalt,30,150,change itself,log sum of losses,491,0.00070,0.00348,0.00184,0.10789,0.25774
+cobalt,30,150,change itself,late minus early pace,491,0.00070,0.00071,-0.00094,0.24276,0.54246
+cobalt,30,150,"change itself, without top user",all seven,490,0.05677,0.10078,0.08796,0.00100,0.11888
+cobalt,30,150,"change itself, without top user",changed intervals,490,0.05677,0.00271,0.00097,0.19281,0.28771
+cobalt,30,150,"change itself, without top user",changed in last interval,490,0.05677,0.00431,0.00250,0.11289,0.05095
+cobalt,30,150,"change itself, without top user",log largest change,490,0.05677,0.04975,0.04781,0.00100,0.00100
+cobalt,30,150,"change itself, without top user",concentration,490,0.05677,0.01490,0.01313,0.00500,0.04995
+cobalt,30,150,"change itself, without top user",sign reversals,490,0.05677,0.00041,-0.00146,0.57443,0.72627
+cobalt,30,150,"change itself, without top user",log sum of losses,490,0.05677,0.00465,0.00295,0.09191,0.51648
+cobalt,30,150,"change itself, without top user",late minus early pace,490,0.05677,0.00915,0.00737,0.03497,0.31369
+cobalt,30,150,any change,all seven,491,0.36123,0.11724,0.10841,0.00100,0.00100
+cobalt,30,150,any change,changed intervals,491,0.36123,0.09159,0.09031,0.00100,0.00100
+cobalt,30,150,any change,changed in last interval,491,0.36123,0.08256,0.08121,0.00100,0.00100
+cobalt,30,150,any change,log largest change,491,0.36123,0.06512,0.06379,0.00100,0.00100
+cobalt,30,150,any change,concentration,491,0.36123,0.06121,0.05995,0.00100,0.00100
+cobalt,30,150,any change,sign reversals,491,0.36123,0.02595,0.02471,0.00100,0.00100
+cobalt,30,150,any change,log sum of losses,491,0.36123,0.02761,0.02638,0.00100,0.00100
+cobalt,30,150,any change,late minus early pace,491,0.36123,0.00007,-0.00125,0.84915,0.80519
+cobalt,30,150,log size of change if any,all seven,159,0.31539,0.07685,0.04720,0.01099,0.00500
+cobalt,30,150,log size of change if any,changed intervals,159,0.31539,0.01849,0.01426,0.03696,0.05994
+cobalt,30,150,log size of change if any,changed in last interval,159,0.31539,0.01338,0.00877,0.08591,0.08591
+cobalt,30,150,log size of change if any,log largest change,159,0.31539,0.05966,0.05538,0.00100,0.00100
+cobalt,30,150,log size of change if any,concentration,159,0.31539,0.02291,0.01851,0.02597,0.01598
+cobalt,30,150,log size of change if any,sign reversals,159,0.31539,0.01662,0.01243,0.05195,0.03996
+cobalt,30,150,log size of change if any,log sum of losses,159,0.31539,0.04080,0.03655,0.00400,0.00200
+cobalt,30,150,log size of change if any,late minus early pace,159,0.31539,0.00001,-0.00407,0.97203,0.97902
+cobalt,30,150,gain rather than loss if any,all seven,159,0.07103,0.07273,0.03087,0.10190,0.11588
+cobalt,30,150,gain rather than loss if any,changed intervals,159,0.07103,0.03626,0.03047,0.01299,0.00999
+cobalt,30,150,gain rather than loss if any,changed in last interval,159,0.07103,0.03483,0.02899,0.01698,0.00599
+cobalt,30,150,gain rather than loss if any,log largest change,159,0.07103,0.00135,-0.00472,0.62038,0.63137
+cobalt,30,150,gain rather than loss if any,concentration,159,0.07103,0.00761,0.00168,0.27473,0.25175
+cobalt,30,150,gain rather than loss if any,sign reversals,159,0.07103,0.01909,0.01286,0.07892,0.11688
+cobalt,30,150,gain rather than loss if any,log sum of losses,159,0.07103,0.00126,-0.00490,0.65534,0.65235
+cobalt,30,150,gain rather than loss if any,late minus early pace,159,0.07103,0.00393,-0.00209,0.44755,0.45654
+cobalt,60,120,change itself,all seven,808,0.15152,0.05457,0.04745,0.00100,0.13087
+cobalt,60,120,change itself,changed intervals,808,0.15152,0.00096,-0.00014,0.34166,0.11688
+cobalt,60,120,change itself,changed in last interval,808,0.15152,0.00215,0.00114,0.14585,0.18182
+cobalt,60,120,change itself,log largest change,808,0.15152,0.00085,-0.00016,0.32268,0.45954
+cobalt,60,120,change itself,concentration,808,0.15152,0.00000,-0.00109,0.96703,0.94605
+cobalt,60,120,change itself,sign reversals,808,0.15152,0.00148,0.00038,0.19181,0.48751
+cobalt,60,120,change itself,log sum of losses,808,0.15152,0.00925,0.00813,0.01898,0.38861
+cobalt,60,120,change itself,late minus early pace,808,0.15152,0.02725,0.02627,0.00100,0.12088
+cobalt,60,120,"change itself, without top user",all seven,807,0.00938,0.01185,0.00273,0.29271,0.89610
+cobalt,60,120,"change itself, without top user",changed intervals,807,0.00938,0.00018,-0.00103,0.52448,0.44156
+cobalt,60,120,"change itself, without top user",changed in last interval,807,0.00938,0.00349,0.00228,0.12587,0.23077
+cobalt,60,120,"change itself, without top user",log largest change,807,0.00938,0.00015,-0.00123,0.65435,0.78621
+cobalt,60,120,"change itself, without top user",concentration,807,0.00938,0.00035,-0.00092,0.44156,0.53646
+cobalt,60,120,"change itself, without top user",sign reversals,807,0.00938,0.00040,-0.00080,0.39161,0.84416
+cobalt,60,120,"change itself, without top user",log sum of losses,807,0.00938,0.00119,-0.00017,0.20679,0.49650
+cobalt,60,120,"change itself, without top user",late minus early pace,807,0.00938,0.00107,-0.00052,0.16384,0.76324
+cobalt,60,120,any change,all seven,808,0.39997,0.21148,0.20628,0.00100,0.00100
+cobalt,60,120,any change,changed intervals,808,0.39997,0.16904,0.16836,0.00100,0.00100
+cobalt,60,120,any change,changed in last interval,808,0.39997,0.18259,0.18188,0.00100,0.00100
+cobalt,60,120,any change,log largest change,808,0.39997,0.06895,0.06824,0.00100,0.00100
+cobalt,60,120,any change,concentration,808,0.39997,0.13958,0.13888,0.00100,0.00100
+cobalt,60,120,any change,sign reversals,808,0.39997,0.07024,0.06950,0.00100,0.00100
+cobalt,60,120,any change,log sum of losses,808,0.39997,0.08137,0.08059,0.00100,0.00100
+cobalt,60,120,any change,late minus early pace,808,0.39997,0.00335,0.00256,0.04595,0.05694
+cobalt,60,120,log size of change if any,all seven,204,0.26107,0.12270,0.09816,0.00100,0.00100
+cobalt,60,120,log size of change if any,changed intervals,204,0.26107,0.02508,0.02172,0.00699,0.01898
+cobalt,60,120,log size of change if any,changed in last interval,204,0.26107,0.03725,0.03389,0.00200,0.00400
+cobalt,60,120,log size of change if any,log largest change,204,0.26107,0.06095,0.05757,0.00100,0.00100
+cobalt,60,120,log size of change if any,concentration,204,0.26107,0.02221,0.01884,0.00999,0.01798
+cobalt,60,120,log size of change if any,sign reversals,204,0.26107,0.05255,0.04907,0.00100,0.00100
+cobalt,60,120,log size of change if any,log sum of losses,204,0.26107,0.06127,0.05784,0.00100,0.00200
+cobalt,60,120,log size of change if any,late minus early pace,204,0.26107,0.01727,0.01358,0.03497,0.05495
+cobalt,60,120,gain rather than loss if any,all seven,204,0.08451,0.07256,0.04058,0.03497,0.01898
+cobalt,60,120,gain rather than loss if any,changed intervals,204,0.08451,0.02093,0.01630,0.03696,0.01998
+cobalt,60,120,gain rather than loss if any,changed in last interval,204,0.08451,0.00139,-0.00281,0.58442,0.56643
+cobalt,60,120,gain rather than loss if any,log largest change,204,0.08451,0.00329,-0.00131,0.41459,0.30569
+cobalt,60,120,gain rather than loss if any,concentration,204,0.08451,0.02513,0.02069,0.02298,0.01299
+cobalt,60,120,gain rather than loss if any,sign reversals,204,0.08451,0.03979,0.03532,0.00500,0.00300
+cobalt,60,120,gain rather than loss if any,log sum of losses,204,0.08451,0.01610,0.01152,0.05594,0.04196
+cobalt,60,120,gain rather than loss if any,late minus early pace,204,0.08451,0.00426,-0.00025,0.33367,0.34865
+cobalt,90,150,change itself,all seven,491,0.00758,0.03491,0.02073,0.15884,0.44156
+cobalt,90,150,change itself,changed intervals,491,0.00758,0.00009,-0.00191,0.70629,0.43756
+cobalt,90,150,change itself,changed in last interval,491,0.00758,0.00413,0.00220,0.21578,0.62338
+cobalt,90,150,change itself,log largest change,491,0.00758,0.00001,-0.00199,0.94306,0.95405
+cobalt,90,150,change itself,concentration,491,0.00758,0.00102,-0.00102,0.33966,0.62837
+cobalt,90,150,change itself,sign reversals,491,0.00758,0.00113,-0.00107,0.31768,0.85215
+cobalt,90,150,change itself,log sum of losses,491,0.00758,0.00484,0.00282,0.08492,0.15385
+cobalt,90,150,change itself,late minus early pace,491,0.00758,0.00649,0.00473,0.07193,0.46054
+cobalt,90,150,"change itself, without top user",all seven,490,0.01647,0.08452,0.06989,0.00400,0.50250
+cobalt,90,150,"change itself, without top user",changed intervals,490,0.01647,0.00198,-0.00008,0.34965,0.41159
+cobalt,90,150,"change itself, without top user",changed in last interval,490,0.01647,0.00048,-0.00172,0.63636,0.60440
+cobalt,90,150,"change itself, without top user",log largest change,490,0.01647,0.02375,0.02159,0.00200,0.04496
+cobalt,90,150,"change itself, without top user",concentration,490,0.01647,0.00079,-0.00128,0.55045,0.70130
+cobalt,90,150,"change itself, without top user",sign reversals,490,0.01647,0.00565,0.00352,0.10589,0.23277
+cobalt,90,150,"change itself, without top user",log sum of losses,490,0.01647,0.01294,0.01069,0.03097,0.30170
+cobalt,90,150,"change itself, without top user",late minus early pace,490,0.01647,0.00038,-0.00179,0.59141,0.91409
+cobalt,90,150,any change,all seven,491,0.36737,0.20852,0.19949,0.00100,0.00100
+cobalt,90,150,any change,changed intervals,491,0.36737,0.18126,0.18000,0.00100,0.00100
+cobalt,90,150,any change,changed in last interval,491,0.36737,0.13415,0.13285,0.00100,0.00100
+cobalt,90,150,any change,log largest change,491,0.36737,0.09870,0.09735,0.00100,0.00100
+cobalt,90,150,any change,concentration,491,0.36737,0.13290,0.13162,0.00100,0.00100
+cobalt,90,150,any change,sign reversals,491,0.36737,0.07127,0.06998,0.00100,0.00100
+cobalt,90,150,any change,log sum of losses,491,0.36737,0.09864,0.09734,0.00100,0.00100
+cobalt,90,150,any change,late minus early pace,491,0.36737,0.00045,-0.00080,0.54545,0.66334
+cobalt,90,150,log size of change if any,all seven,103,0.28446,0.06897,0.02011,0.19281,0.32268
+cobalt,90,150,log size of change if any,changed intervals,103,0.28446,0.00930,0.00236,0.24376,0.29371
+cobalt,90,150,log size of change if any,changed in last interval,103,0.28446,0.00808,0.00075,0.29670,0.30769
+cobalt,90,150,log size of change if any,log largest change,103,0.28446,0.01013,0.00329,0.22577,0.42657
+cobalt,90,150,log size of change if any,concentration,103,0.28446,0.01872,0.01179,0.10689,0.08691
+cobalt,90,150,log size of change if any,sign reversals,103,0.28446,0.00049,-0.00655,0.80719,0.80519
+cobalt,90,150,log size of change if any,log sum of losses,103,0.28446,0.00743,0.00061,0.30569,0.37662
+cobalt,90,150,log size of change if any,late minus early pace,103,0.28446,0.01804,0.01080,0.11289,0.23177
+cobalt,90,150,gain rather than loss if any,all seven,103,0.03892,0.09220,0.02464,0.21479,0.18282
+cobalt,90,150,gain rather than loss if any,changed intervals,103,0.03892,0.00619,-0.00391,0.42957,0.41558
+cobalt,90,150,gain rather than loss if any,changed in last interval,103,0.03892,0.00094,-0.00861,0.76723,0.76324
+cobalt,90,150,gain rather than loss if any,log largest change,103,0.03892,0.02106,0.01139,0.13786,0.10889
+cobalt,90,150,gain rather than loss if any,concentration,103,0.03892,0.00000,-0.00947,0.98202,0.98402
+cobalt,90,150,gain rather than loss if any,sign reversals,103,0.03892,0.00399,-0.00579,0.53946,0.53347
+cobalt,90,150,gain rather than loss if any,log sum of losses,103,0.03892,0.00071,-0.00886,0.77522,0.78322
+cobalt,90,150,gain rather than loss if any,late minus early pace,103,0.03892,0.01927,0.00943,0.15984,0.14086
+dune,30,90,change itself,all seven,858,0.04458,0.37541,0.36747,0.00100,0.04496
+dune,30,90,change itself,changed intervals,858,0.04458,0.00040,-0.00063,0.42657,0.56543
+dune,30,90,change itself,changed in last interval,858,0.04458,0.00661,0.00557,0.01499,0.04296
+dune,30,90,change itself,log largest change,858,0.04458,0.06539,0.06429,0.00100,0.00799
+dune,30,90,change itself,concentration,858,0.04458,0.00082,-0.00031,0.30170,0.81818
+dune,30,90,change itself,sign reversals,858,0.04458,0.00955,0.00845,0.02597,0.15784
+dune,30,90,change itself,log sum of losses,858,0.04458,0.14362,0.14243,0.00100,0.00899
+dune,30,90,change itself,late minus early pace,858,0.04458,0.19324,0.19207,0.00100,0.24076
+dune,30,90,"change itself, without top user",all seven,857,0.07364,0.20591,0.19810,0.00100,0.08292
+dune,30,90,"change itself, without top user",changed intervals,857,0.07364,0.00048,-0.00061,0.42557,0.70030
+dune,30,90,"change itself, without top user",changed in last interval,857,0.07364,0.00393,0.00282,0.06394,0.07792
+dune,30,90,"change itself, without top user",log largest change,857,0.07364,0.04301,0.04194,0.00100,0.01499
+dune,30,90,"change itself, without top user",concentration,857,0.07364,0.00098,-0.00012,0.27872,0.38961
+dune,30,90,"change itself, without top user",sign reversals,857,0.07364,0.00250,0.00127,0.09491,0.31968
+dune,30,90,"change itself, without top user",log sum of losses,857,0.07364,0.06921,0.06805,0.00100,0.02198
+dune,30,90,"change itself, without top user",late minus early pace,857,0.07364,0.08020,0.07915,0.00100,0.47453
+dune,30,90,any change,all seven,858,0.22357,0.10922,0.10272,0.00100,0.00100
+dune,30,90,any change,changed intervals,858,0.22357,0.07699,0.07603,0.00100,0.00100
+dune,30,90,any change,changed in last interval,858,0.22357,0.09385,0.09289,0.00100,0.00100
+dune,30,90,any change,log largest change,858,0.22357,0.02482,0.02387,0.00100,0.00100
+dune,30,90,any change,concentration,858,0.22357,0.05258,0.05165,0.00100,0.00100
+dune,30,90,any change,sign reversals,858,0.22357,0.02761,0.02667,0.00100,0.00100
+dune,30,90,any change,log sum of losses,858,0.22357,0.02399,0.02306,0.00100,0.00100
+dune,30,90,any change,late minus early pace,858,0.22357,0.00017,-0.00077,0.67632,0.69031
+dune,30,90,log size of change if any,all seven,199,0.24677,0.10398,0.07719,0.00100,0.00999
+dune,30,90,log size of change if any,changed intervals,199,0.24677,0.00060,-0.00327,0.69231,0.68931
+dune,30,90,log size of change if any,changed in last interval,199,0.24677,0.01256,0.00862,0.08492,0.03497
+dune,30,90,log size of change if any,log largest change,199,0.24677,0.02961,0.02551,0.00799,0.02198
+dune,30,90,log size of change if any,concentration,199,0.24677,0.01218,0.00828,0.07792,0.07493
+dune,30,90,log size of change if any,sign reversals,199,0.24677,0.00006,-0.00362,0.89710,0.90609
+dune,30,90,log size of change if any,log sum of losses,199,0.24677,0.04500,0.04114,0.00100,0.01499
+dune,30,90,log size of change if any,late minus early pace,199,0.24677,0.02702,0.02299,0.01199,0.09990
+dune,30,90,gain rather than loss if any,all seven,199,0.01919,0.11524,0.08075,0.00100,0.00400
+dune,30,90,gain rather than loss if any,changed intervals,199,0.01919,0.06949,0.06448,0.00100,0.00100
+dune,30,90,gain rather than loss if any,changed in last interval,199,0.01919,0.06965,0.06473,0.00100,0.00100
+dune,30,90,gain rather than loss if any,log largest change,199,0.01919,0.04713,0.04203,0.00400,0.00100
+dune,30,90,gain rather than loss if any,concentration,199,0.01919,0.03943,0.03446,0.00500,0.00699
+dune,30,90,gain rather than loss if any,sign reversals,199,0.01919,0.03660,0.03136,0.00899,0.03197
+dune,30,90,gain rather than loss if any,log sum of losses,199,0.01919,0.02262,0.01770,0.03796,0.04096
+dune,30,90,gain rather than loss if any,late minus early pace,199,0.01919,0.00699,0.00186,0.22777,0.16484
+dune,30,120,change itself,all seven,804,0.05812,0.42839,0.41975,0.00100,0.00699
+dune,30,120,change itself,changed intervals,804,0.05812,0.00229,0.00107,0.16983,0.24076
+dune,30,120,change itself,changed in last interval,804,0.05812,0.01042,0.00920,0.00500,0.02198
+dune,30,120,change itself,log largest change,804,0.05812,0.07544,0.07428,0.00100,0.01099
+dune,30,120,change itself,concentration,804,0.05812,0.00421,0.00306,0.06993,0.30569
+dune,30,120,change itself,sign reversals,804,0.05812,0.01361,0.01237,0.01898,0.07493
+dune,30,120,change itself,log sum of losses,804,0.05812,0.17378,0.17264,0.00100,0.00799
+dune,30,120,change itself,late minus early pace,804,0.05812,0.26264,0.26144,0.00100,0.02398
+dune,30,120,"change itself, without top user",all seven,803,0.08613,0.25862,0.25068,0.00100,0.02298
+dune,30,120,"change itself, without top user",changed intervals,803,0.08613,0.00333,0.00214,0.10589,0.30270
+dune,30,120,"change itself, without top user",changed in last interval,803,0.08613,0.00753,0.00641,0.01399,0.02198
+dune,30,120,"change itself, without top user",log largest change,803,0.08613,0.04883,0.04771,0.00100,0.01199
+dune,30,120,"change itself, without top user",concentration,803,0.08613,0.00071,-0.00042,0.36464,0.58741
+dune,30,120,"change itself, without top user",sign reversals,803,0.08613,0.00483,0.00368,0.04895,0.16484
+dune,30,120,"change itself, without top user",log sum of losses,803,0.08613,0.08903,0.08801,0.00100,0.01598
+dune,30,120,"change itself, without top user",late minus early pace,803,0.08613,0.14214,0.14106,0.00100,0.08392
+dune,30,120,any change,all seven,804,0.22967,0.09433,0.08755,0.00100,0.00100
+dune,30,120,any change,changed intervals,804,0.22967,0.07115,0.07020,0.00100,0.00100
+dune,30,120,any change,changed in last interval,804,0.22967,0.07506,0.07412,0.00100,0.00100
+dune,30,120,any change,log largest change,804,0.22967,0.01861,0.01760,0.00100,0.00100
+dune,30,120,any change,concentration,804,0.22967,0.04359,0.04263,0.00100,0.00100
+dune,30,120,any change,sign reversals,804,0.22967,0.02432,0.02332,0.00100,0.00100
+dune,30,120,any change,log sum of losses,804,0.22967,0.02036,0.01937,0.00100,0.00100
+dune,30,120,any change,late minus early pace,804,0.22967,0.00029,-0.00074,0.58841,0.61538
+dune,30,120,log size of change if any,all seven,206,0.16859,0.09029,0.06176,0.00200,0.02997
+dune,30,120,log size of change if any,changed intervals,206,0.16859,0.00080,-0.00334,0.65634,0.67233
+dune,30,120,log size of change if any,changed in last interval,206,0.16859,0.01565,0.01182,0.04196,0.03497
+dune,30,120,log size of change if any,log largest change,206,0.16859,0.02481,0.02059,0.00999,0.03996
+dune,30,120,log size of change if any,concentration,206,0.16859,0.00809,0.00405,0.16184,0.15784
+dune,30,120,log size of change if any,sign reversals,206,0.16859,0.00188,-0.00229,0.49351,0.53746
+dune,30,120,log size of change if any,log sum of losses,206,0.16859,0.04081,0.03669,0.00100,0.01898
+dune,30,120,log size of change if any,late minus early pace,206,0.16859,0.03905,0.03497,0.00100,0.06494
+dune,30,120,gain rather than loss if any,all seven,206,0.03013,0.06432,0.03018,0.05395,0.06593
+dune,30,120,gain rather than loss if any,changed intervals,206,0.03013,0.03584,0.03087,0.00400,0.00999
+dune,30,120,gain rather than loss if any,changed in last interval,206,0.03013,0.05053,0.04597,0.00200,0.00100
+dune,30,120,gain rather than loss if any,log largest change,206,0.03013,0.01838,0.01364,0.05694,0.03996
+dune,30,120,gain rather than loss if any,concentration,206,0.03013,0.02323,0.01853,0.02997,0.04695
+dune,30,120,gain rather than loss if any,sign reversals,206,0.03013,0.01358,0.00861,0.10789,0.15784
+dune,30,120,gain rather than loss if any,log sum of losses,206,0.03013,0.00474,-0.00021,0.32667,0.28971
+dune,30,120,gain rather than loss if any,late minus early pace,206,0.03013,0.00191,-0.00349,0.56743,0.52947
+dune,30,150,change itself,all seven,737,0.04862,0.40320,0.39374,0.00100,0.03397
+dune,30,150,change itself,changed intervals,737,0.04862,0.00145,0.00012,0.25974,0.44156
+dune,30,150,change itself,changed in last interval,737,0.04862,0.00853,0.00718,0.02398,0.04496
+dune,30,150,change itself,log largest change,737,0.04862,0.06991,0.06860,0.00100,0.03197
+dune,30,150,change itself,concentration,737,0.04862,0.00238,0.00104,0.17283,0.52547
+dune,30,150,change itself,sign reversals,737,0.04862,0.01121,0.00971,0.03297,0.23976
+dune,30,150,change itself,log sum of losses,737,0.04862,0.16477,0.16349,0.00100,0.03197
+dune,30,150,change itself,late minus early pace,737,0.04862,0.26480,0.26335,0.00100,0.08991
+dune,30,150,"change itself, without top user",all seven,736,0.06651,0.22726,0.21872,0.00100,0.11389
+dune,30,150,"change itself, without top user",changed intervals,736,0.06651,0.00141,0.00020,0.21479,0.61638
+dune,30,150,"change itself, without top user",changed in last interval,736,0.06651,0.00451,0.00334,0.06494,0.10490
+dune,30,150,"change itself, without top user",log largest change,736,0.06651,0.03972,0.03856,0.00200,0.07892
+dune,30,150,"change itself, without top user",concentration,736,0.06651,0.00002,-0.00115,0.87213,0.92008
+dune,30,150,"change itself, without top user",sign reversals,736,0.06651,0.00203,0.00082,0.13287,0.47552
+dune,30,150,"change itself, without top user",log sum of losses,736,0.06651,0.07366,0.07240,0.00100,0.11688
+dune,30,150,"change itself, without top user",late minus early pace,736,0.06651,0.13632,0.13514,0.00100,0.22577
+dune,30,150,any change,all seven,737,0.21421,0.07853,0.07127,0.00100,0.00100
+dune,30,150,any change,changed intervals,737,0.21421,0.05542,0.05439,0.00100,0.00100
+dune,30,150,any change,changed in last interval,737,0.21421,0.06076,0.05969,0.00100,0.00100
+dune,30,150,any change,log largest change,737,0.21421,0.01047,0.00944,0.00200,0.00699
+dune,30,150,any change,concentration,737,0.21421,0.03665,0.03558,0.00100,0.00100
+dune,30,150,any change,sign reversals,737,0.21421,0.01258,0.01149,0.00200,0.00200
+dune,30,150,any change,log sum of losses,737,0.21421,0.01312,0.01211,0.00100,0.00300
+dune,30,150,any change,late minus early pace,737,0.21421,0.00000,-0.00099,0.97902,0.97802
+dune,30,150,log size of change if any,all seven,206,0.11860,0.10051,0.06928,0.00200,0.02398
+dune,30,150,log size of change if any,changed intervals,206,0.11860,0.00657,0.00215,0.23077,0.21179
+dune,30,150,log size of change if any,changed in last interval,206,0.11860,0.02550,0.02071,0.02198,0.01299
+dune,30,150,log size of change if any,log largest change,206,0.11860,0.03991,0.03538,0.00599,0.01499
+dune,30,150,log size of change if any,concentration,206,0.11860,0.00661,0.00221,0.22078,0.23077
+dune,30,150,log size of change if any,sign reversals,206,0.11860,0.00397,-0.00043,0.35864,0.40559
+dune,30,150,log size of change if any,log sum of losses,206,0.11860,0.04941,0.04469,0.00300,0.01199
+dune,30,150,log size of change if any,late minus early pace,206,0.11860,0.06044,0.05612,0.00200,0.02697
+dune,30,150,gain rather than loss if any,all seven,206,0.03584,0.11004,0.07804,0.00100,0.00400
+dune,30,150,gain rather than loss if any,changed intervals,206,0.03584,0.09598,0.09122,0.00100,0.00100
+dune,30,150,gain rather than loss if any,changed in last interval,206,0.03584,0.04573,0.04114,0.00300,0.00100
+dune,30,150,gain rather than loss if any,log largest change,206,0.03584,0.04954,0.04476,0.00300,0.00100
+dune,30,150,gain rather than loss if any,concentration,206,0.03584,0.05568,0.05097,0.00100,0.00100
+dune,30,150,gain rather than loss if any,sign reversals,206,0.03584,0.03598,0.03145,0.00500,0.02697
+dune,30,150,gain rather than loss if any,log sum of losses,206,0.03584,0.02187,0.01703,0.04096,0.04695
+dune,30,150,gain rather than loss if any,late minus early pace,206,0.03584,0.00032,-0.00434,0.80519,0.81119
+dune,60,120,change itself,all seven,804,0.04374,0.13472,0.12645,0.00100,0.02797
+dune,60,120,change itself,changed intervals,804,0.04374,0.04412,0.04301,0.00100,0.00899
+dune,60,120,change itself,changed in last interval,804,0.04374,0.04752,0.04637,0.00100,0.00300
+dune,60,120,change itself,log largest change,804,0.04374,0.05646,0.05531,0.00100,0.01199
+dune,60,120,change itself,concentration,804,0.04374,0.04637,0.04528,0.00100,0.00300
+dune,60,120,change itself,sign reversals,804,0.04374,0.05292,0.05178,0.00100,0.00999
+dune,60,120,change itself,log sum of losses,804,0.04374,0.12194,0.12077,0.00100,0.01698
+dune,60,120,change itself,late minus early pace,804,0.04374,0.00153,0.00027,0.20280,0.48551
+dune,60,120,"change itself, without top user",all seven,803,0.03404,0.09606,0.08742,0.00100,0.04595
+dune,60,120,"change itself, without top user",changed intervals,803,0.03404,0.03361,0.03242,0.00100,0.01399
+dune,60,120,"change itself, without top user",changed in last interval,803,0.03404,0.04149,0.04027,0.00100,0.00500
+dune,60,120,"change itself, without top user",log largest change,803,0.03404,0.03415,0.03299,0.00100,0.02797
+dune,60,120,"change itself, without top user",concentration,803,0.03404,0.04699,0.04579,0.00100,0.00500
+dune,60,120,"change itself, without top user",sign reversals,803,0.03404,0.04645,0.04526,0.00100,0.04496
+dune,60,120,"change itself, without top user",log sum of losses,803,0.03404,0.07205,0.07083,0.00100,0.03497
+dune,60,120,"change itself, without top user",late minus early pace,803,0.03404,0.00235,0.00112,0.14186,0.49051
+dune,60,120,any change,all seven,804,0.18989,0.20684,0.19970,0.00100,0.00100
+dune,60,120,any change,changed intervals,804,0.18989,0.18909,0.18811,0.00100,0.00100
+dune,60,120,any change,changed in last interval,804,0.18989,0.12879,0.12780,0.00100,0.00100
+dune,60,120,any change,log largest change,804,0.18989,0.03752,0.03653,0.00100,0.00100
+dune,60,120,any change,concentration,804,0.18989,0.15215,0.15115,0.00100,0.00100
+dune,60,120,any change,sign reversals,804,0.18989,0.09272,0.09176,0.00100,0.00100
+dune,60,120,any change,log sum of losses,804,0.18989,0.08407,0.08311,0.00100,0.00100
+dune,60,120,any change,late minus early pace,804,0.18989,0.00512,0.00410,0.02498,0.12088
+dune,60,120,log size of change if any,all seven,141,0.24611,0.14000,0.10266,0.00100,0.00200
+dune,60,120,log size of change if any,changed intervals,141,0.24611,0.01024,0.00503,0.16683,0.22078
+dune,60,120,log size of change if any,changed in last interval,141,0.24611,0.03498,0.02943,0.01499,0.02398
+dune,60,120,log size of change if any,log largest change,141,0.24611,0.06900,0.06384,0.00200,0.00100
+dune,60,120,log size of change if any,concentration,141,0.24611,0.01060,0.00518,0.16583,0.22577
+dune,60,120,log size of change if any,sign reversals,141,0.24611,0.03028,0.02531,0.01598,0.05095
+dune,60,120,log size of change if any,log sum of losses,141,0.24611,0.11297,0.10773,0.00100,0.00100
+dune,60,120,log size of change if any,late minus early pace,141,0.24611,0.00045,-0.00504,0.77123,0.77722
+dune,60,120,gain rather than loss if any,all seven,141,0.01497,0.10518,0.05480,0.02897,0.03397
+dune,60,120,gain rather than loss if any,changed intervals,141,0.01497,0.06042,0.05353,0.00200,0.00799
+dune,60,120,gain rather than loss if any,changed in last interval,141,0.01497,0.03318,0.02611,0.02398,0.02597
+dune,60,120,gain rather than loss if any,log largest change,141,0.01497,0.00571,-0.00120,0.36963,0.40360
+dune,60,120,gain rather than loss if any,concentration,141,0.01497,0.02026,0.01315,0.08292,0.07193
+dune,60,120,gain rather than loss if any,sign reversals,141,0.01497,0.03690,0.02944,0.02797,0.03297
+dune,60,120,gain rather than loss if any,log sum of losses,141,0.01497,0.02635,0.01913,0.05994,0.03896
+dune,60,120,gain rather than loss if any,late minus early pace,141,0.01497,0.02150,0.01423,0.08192,0.09191
+dune,90,150,change itself,all seven,737,0.02530,0.05399,0.04508,0.00400,0.39261
+dune,90,150,change itself,changed intervals,737,0.02530,0.00360,0.00232,0.08991,0.55944
+dune,90,150,change itself,changed in last interval,737,0.02530,0.00026,-0.00104,0.63137,0.84316
+dune,90,150,change itself,log largest change,737,0.02530,0.00955,0.00828,0.01199,0.36763
+dune,90,150,change itself,concentration,737,0.02530,0.00356,0.00225,0.09790,0.46653
+dune,90,150,change itself,sign reversals,737,0.02530,0.00458,0.00327,0.06094,0.56344
+dune,90,150,change itself,log sum of losses,737,0.02530,0.03543,0.03414,0.00100,0.33267
+dune,90,150,change itself,late minus early pace,737,0.02530,0.00026,-0.00095,0.50050,0.82817
+dune,90,150,"change itself, without top user",all seven,736,0.00755,0.02007,0.01079,0.09790,0.83716
+dune,90,150,"change itself, without top user",changed intervals,736,0.00755,0.00026,-0.00108,0.63736,0.87213
+dune,90,150,"change itself, without top user",changed in last interval,736,0.00755,0.00712,0.00576,0.02797,0.30370
+dune,90,150,"change itself, without top user",log largest change,736,0.00755,0.00049,-0.00082,0.52448,0.80020
+dune,90,150,"change itself, without top user",concentration,736,0.00755,0.00019,-0.00123,0.70529,0.88012
+dune,90,150,"change itself, without top user",sign reversals,736,0.00755,0.00038,-0.00099,0.53646,0.92108
+dune,90,150,"change itself, without top user",log sum of losses,736,0.00755,0.00272,0.00134,0.14685,0.71229
+dune,90,150,"change itself, without top user",late minus early pace,736,0.00755,0.00246,0.00112,0.12887,0.55345
+dune,90,150,any change,all seven,737,0.22151,0.19301,0.18581,0.00100,0.00100
+dune,90,150,any change,changed intervals,737,0.22151,0.12444,0.12340,0.00100,0.00100
+dune,90,150,any change,changed in last interval,737,0.22151,0.16702,0.16605,0.00100,0.00100
+dune,90,150,any change,log largest change,737,0.22151,0.03346,0.03254,0.00100,0.00100
+dune,90,150,any change,concentration,737,0.22151,0.09462,0.09355,0.00100,0.00100
+dune,90,150,any change,sign reversals,737,0.22151,0.06153,0.06052,0.00100,0.00100
+dune,90,150,any change,log sum of losses,737,0.22151,0.07240,0.07139,0.00100,0.00100
+dune,90,150,any change,late minus early pace,737,0.22151,0.00254,0.00150,0.12188,0.26374
+dune,90,150,log size of change if any,all seven,132,0.12653,0.16156,0.11406,0.00100,0.00100
+dune,90,150,log size of change if any,changed intervals,132,0.12653,0.06599,0.05951,0.00300,0.00300
+dune,90,150,log size of change if any,changed in last interval,132,0.12653,0.04773,0.04112,0.00899,0.00599
+dune,90,150,log size of change if any,log largest change,132,0.12653,0.06136,0.05509,0.00100,0.00100
+dune,90,150,log size of change if any,concentration,132,0.12653,0.02806,0.02161,0.03696,0.07493
+dune,90,150,log size of change if any,sign reversals,132,0.12653,0.11985,0.11315,0.00100,0.00100
+dune,90,150,log size of change if any,log sum of losses,132,0.12653,0.12989,0.12322,0.00100,0.00100
+dune,90,150,log size of change if any,late minus early pace,132,0.12653,0.00173,-0.00561,0.63337,0.61638
+dune,90,150,gain rather than loss if any,all seven,132,0.01587,0.14580,0.09441,0.00500,0.00899
+dune,90,150,gain rather than loss if any,changed intervals,132,0.01587,0.11565,0.10817,0.00100,0.00100
+dune,90,150,gain rather than loss if any,changed in last interval,132,0.01587,0.05656,0.04979,0.00300,0.00400
+dune,90,150,gain rather than loss if any,log largest change,132,0.01587,0.00585,-0.00186,0.40060,0.41758
+dune,90,150,gain rather than loss if any,concentration,132,0.01587,0.10009,0.09259,0.00100,0.00100
+dune,90,150,gain rather than loss if any,sign reversals,132,0.01587,0.06530,0.05743,0.00300,0.01099
+dune,90,150,gain rather than loss if any,log sum of losses,132,0.01587,0.03056,0.02220,0.05195,0.06094
+dune,90,150,gain rather than loss if any,late minus early pace,132,0.01587,0.00308,-0.00408,0.51848,0.57842

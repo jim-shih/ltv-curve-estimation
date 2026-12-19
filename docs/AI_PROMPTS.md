@@ -612,3 +612,349 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 - The lead's earlier advice to keep aurora D180 and cobalt D150 as scenarios.
 - Log errors that had been reported as percentages, and two overstated claims.
 - Agent B's use of Market A's growth for aurora and dune, replaced by Market C's own slowing growth.
+
+## 5. Behavioural investigation and final deliverables (2026-12-19)
+
+**Prompt**
+
+> Act as the lead researcher and finalize the assignment after a targeted behavioural feature investigation and decision-quality audit.
+>
+> Read ASSIGNMENT_BRIEF.md, DATA_DICTIONARY.md, OBJECTIVE.md, PROTOCOL.md, experiments.md, the existing notebooks and results/recommendation.csv.
+>
+> The existing analytical work is substantially complete. Preserve the established findings, validation framework and recommendation decisions as the baseline.
+>
+> Do not restart general model optimization.
+>
+> ## 1. Investigate behavioural heterogeneity and potential data generating mechanisms
+>
+> Consider the following researcher-provided domain hypotheses:
+>
+> - Users with larger betting volumes may exhibit different value trajectories from users who play with smaller amounts.
+> - Some users may participate continuously, while others may contribute through infrequent, high-magnitude events.
+> - Positive and negative extreme values may arise from different behavioural or settlement mechanisms.
+> - High-value users may have different contribution patterns, activity persistence or platform interactions.
+> - User composition may explain some observed differences between acquisition segments and cohorts.
+>
+> Treat these as competing hypotheses, not established facts.
+>
+> The supplied data contains cumulative VTD trajectories rather than actual betting, deposit, withdrawal, login or transaction records.
+>
+> Do not claim that VTD magnitude identifies betting volume, that negative VTD identifies cash-out behaviour, or that non-zero VTD changes directly measure engagement.
+>
+> Use only the supplied data.
+>
+> Follow the research methodology:
+>
+> Observation → Data Generating Process → Hypothesis → Mathematical Implication → Feature Design → Falsification → Feasibility → Model Adoption.
+>
+> ## 2. Coordinate three targeted research agents
+>
+> **Agent A — Behavioural feature discovery**
+>
+> Investigate whether user-level VTD trajectories contain meaningful information about heterogeneous contribution patterns.
+>
+> Explore features including:
+>
+> - Early absolute VTD and incremental VTD magnitude.
+> - Maximum absolute changes and concentration of contributions.
+> - Frequency, persistence and recency of non-zero value changes.
+> - Positive and negative increments.
+> - Sign reversals and volatility.
+> - Early growth rates and growth deceleration.
+> - Differences between cohorts and acquisition segments.
+>
+> Account for irregular observation intervals, maturity and incomplete observations.
+>
+> Investigate whether early-observable characteristics predict later contribution magnitude, direction, persistence or extreme outcomes.
+>
+> Distinguish observable trajectory patterns from unverified real-world behaviour.
+>
+> **Agent B — Mathematical modeling and estimation**
+>
+> Investigate whether behavioural features could improve population mean estimation or conditional forecasting.
+>
+> Consider:
+>
+> - Stratified population mean estimation.
+> - Conditional expectation and mixture decomposition.
+> - Positive-tail, negative-tail and body decomposition.
+> - Value-change probability and conditional value magnitude.
+> - Control variates and mean-preserving variance reduction.
+> - Cohort composition adjustment.
+>
+> Start with the simplest mathematically justified formulation.
+>
+> Preserve the original expected net VTD estimand.
+>
+> Do not automatically remove extreme users, assume discrete user types exist, or introduce complex clustering or machine learning models without evidence of additional predictive value.
+>
+> Determine whether the proposed features provide information beyond early VTD levels and the previously tested early-activity split.
+>
+> **Agent C — Independent validation and feasibility**
+>
+> Challenge the findings and proposed modeling factors.
+>
+> Evaluate:
+>
+> - Whether features are available at the simulated prediction cutoff.
+> - Whether predictive groups are defined using future outcomes.
+> - Whether findings remain consistent across cohorts and segments.
+> - Whether extreme users dominate the apparent relationships.
+> - Whether proposed methods preserve the estimand.
+> - Whether stratification reduces or increases estimation variance.
+> - Whether findings provide additional predictive information beyond simple baselines.
+> - Whether the available sample sizes support the proposed methods.
+>
+> Use existing validation tools and synthetic experiments where appropriate.
+>
+> Treat all additional Market C analyses as retrospective. Do not claim new independent validation from previously inspected data.
+>
+> ## 3. Feature and model feasibility assessment
+>
+> Before implementing a new model, consolidate the agents' findings into a feature feasibility matrix containing:
+>
+> - Feature or proposed factor.
+> - Observable data and supporting evidence.
+> - Proposed data generating mechanism.
+> - Competing explanations.
+> - Mathematical implications.
+> - Feature availability at prediction time.
+> - Incremental predictive value.
+> - Statistical reliability.
+> - Required assumptions.
+> - Potential impact on the existing recommendation.
+> - Computational and implementation cost.
+>
+> Classify each factor as:
+>
+> - Suitable for model integration.
+> - Suitable for estimator improvement.
+> - Suitable for explanatory analysis only.
+> - Suitable for sensitivity or scenario analysis.
+> - Unsupported by the available data.
+>
+> Cross-reference experiments.md to avoid repeating existing experiments.
+>
+> Prioritize features that could reduce heavy-tail uncertainty, improve estimation of the starting level or explain meaningful cohort differences.
+>
+> ## 4. Selective model integration
+>
+> Run at most three additional targeted experiments, and only when the feasibility assessment indicates that they could materially improve an existing decision.
+>
+> Test hypotheses before fitting complex models.
+>
+> Compare any candidate method against the existing empirical mean, paired-increment, flat and logarithmic baselines where applicable.
+>
+> Evaluate:
+>
+> - Predictive error and signed bias.
+> - Population mean estimation stability.
+> - Sensitivity to influential users.
+> - Incremental predictive information.
+> - Cohort generalization.
+> - Uncertainty and assumption sensitivity.
+> - Interpretability and complexity.
+>
+> Preserve the existing frozen adoption rules.
+>
+> Do not lower validation standards to make new behavioural models pass.
+>
+> Do not promote retrospective improvements to validated forecasts without sufficient evidence.
+>
+> If a factor is explanatory but not sufficiently predictive, incorporate it into the exploratory analysis and model interpretation rather than the forecasting model.
+>
+> If no proposed factor provides useful additional information, retain the existing recommendations and document the negative findings.
+>
+> Stop early when remaining limitations require unavailable transaction, betting, activity or cash-out data.
+>
+> ## 5. Final decision-quality audit
+>
+> Resolve the remaining recommendation issues:
+>
+> - Preserve the official maturity rule and 500-FTD support threshold.
+> - Separate historical observations from forward-looking planning estimates.
+> - Treat Ember D7–D60 as low-support historical observations rather than conditional forecasts.
+> - Do not equate coverage of existing users with generalizability to future cohorts.
+> - Preserve all official observed values and communicate material fragility.
+> - Reassess Dune D360 because its forecast lead exceeds the longest tested lead.
+> - Preserve conditional logarithmic estimates only where their evidence and assumptions justify practical use.
+> - Distinguish bootstrap intervals, sensitivity ranges and scenario ranges.
+> - Do not invent business error tolerances.
+> - Do not force unsupported estimates.
+>
+> Update recommendations only where the additional behavioural research materially changes their justification.
+>
+> ## 6. Finalize the analytical explanation
+>
+> Explain the final framework through:
+>
+> Observation → Data Generating Process → Mathematical Principle → Validation → Recommendation.
+>
+> Cover:
+>
+> - Horizon maturity and empirical mean estimation.
+> - Extreme-value influence and population heterogeneity.
+> - Behavioural trajectory features and their limitations.
+> - Fixed-cohort and paired-increment analysis.
+> - Any justified behavioural or mean-preserving estimation method.
+> - Conditional growth extrapolation.
+> - Mature-market evidence and transfer limitations.
+> - Uncertainty and abstention decisions.
+>
+> Clearly distinguish:
+>
+> - Directly observed facts.
+> - Statistically supported relationships.
+> - Plausible behavioural hypotheses.
+> - Unverified assumptions.
+> - Rejected hypotheses.
+> - Practical business judgement.
+>
+> Use the Feynman technique to explain why each adopted method works, what information it uses and why other methods were rejected.
+>
+> ## 7. Produce the final assignment deliverables
+>
+> Create a clean, reproducible final notebook organized around the assignment's six analytical requirements.
+>
+> Include:
+>
+> - Data understanding and quality checks.
+> - Behavioural feature exploration and relevant visualizations.
+> - Mathematical implications of observed patterns.
+> - Production baseline and candidate comparisons.
+> - Extreme-value analysis.
+> - Mature-market evidence.
+> - Final recommendation table for all 136 segment-horizon cells.
+>
+> Keep detailed rejected experiments and supplementary investigations outside the main analytical narrative.
+>
+> Write a concise two-page summary covering the recommended approach by segment, important behavioural findings, risks, assumptions and limitations.
+>
+> Finalize the AI prompt record and document each agent's research question, method, evidence, findings and decisions in note.md and experiments.md.
+>
+> ## 8. Final verification
+>
+> - Verify consistency across all 136 cells, the notebook, CSV and written summary.
+> - Run the final notebook from a clean environment.
+> - Execute existing acceptance and reproducibility checks.
+> - Confirm all six analytical requirements and three deliverables are satisfied.
+> - Disclose retrospective decisions and unresolved limitations.
+> - Preserve the original experiment history.
+> - Commit the final work locally without publishing assignment data externally.
+>
+> Finally, report:
+>
+> 1. Which behavioural hypotheses were supported, contradicted or unidentifiable.
+> 2. Which features provided additional predictive or explanatory information.
+> 3. Which factors were integrated into the model and why.
+> 4. Whether the research materially improved estimation, uncertainty or recommendations.
+> 5. What additional data would be needed to distinguish actual betting, engagement and cash-out mechanisms.
+> 6. Whether every assignment requirement has been satisfied.
+>
+> Stop when the assignment deliverables are complete.
+
+**Delegation:** three new agents; C started after A and B reported. Their prompts, written by the lead AI:
+
+### Agent A: behavioural feature discovery
+
+> You are the behavioural feature researcher on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+>
+> Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 1-3 and 11, and experiments.md (all of it, so you don't repeat E3 or E4; the last section holds your hypotheses B1-B5 and the rules). Reuse research/common.py and research/validation.py.
+>
+> Question: do user-level VTD trajectories contain meaningful, early-observable information about different contribution patterns?
+>
+> Data: 8 acquisition segments, 17 horizons from D7 to D360, one cumulative net value per user per horizon, plus days_observed. Columns past a user's maturity hold carried-forward or partial values: never use them. Values seem to stop about 13 days before the date days_observed counts to, so for trajectory features use users with days_observed >= window end + 13, and repeat key results with the official rule.
+>
+> Use D30 as the main cutoff with outcomes D30-D120, and D60 with outcomes D60-D150 as a check. Use aurora, borealis, cobalt and dune; treat ember, fjord, grove and harbor descriptively at most.
+>
+> Cover, at the cutoff:
+> - absolute early VTD and interval changes; largest absolute change; concentration of a user's movement in one interval (compare against chance, since few active intervals force high concentration);
+> - number and share of intervals with a change, recency of the last change, persistence;
+> - positive and negative changes, sign reversals, volatility;
+> - early growth rate and its slowing. Intervals differ in length, so normalise rates and say what that assumes.
+>
+> For later outcomes report: any change, number of changing intervals, absolute movement, net movement, large gain, large loss (fix the definition of large in advance, and repeat with one alternative).
+>
+> For each feature answer:
+> 1. Does it predict the outcome? Use simple tools: rank correlation, grouped means with bootstrap intervals, AUC.
+> 2. Does it add anything beyond (a) VTD at the cutoff and (b) the split "value changed between D7 and D30"? Test within the changed group, since the split is already known.
+> 3. Is it consistent in direction across the four segments and across older and newer cohorts?
+> 4. Does it survive removing the 1, 5 and 10 most influential users? As sensitivity only.
+> State how many feature-outcome pairs you tested and control for that (for example Holm or Benjamini-Hochberg).
+>
+> Then address B1-B5: supported, contradicted, or not identifiable, with the strongest competing explanation. For B2, compare with a null in which users share one change probability per interval and draw sizes from the same heavy-tailed pool. For B5, do a simple reweighting of segments and of older versus newer cohorts to a common mix of early features.
+>
+> Distinguish predicting the direction of net value (which matters for the mean) from predicting the size of movement (which matters for variance). Say which the features do.
+>
+> Never claim VTD size shows betting volume, negative VTD shows cash-out, or a change measures engagement.
+>
+> Rules: supplied data only. Do not fit or propose forecasting models; another agent covers estimation. No clustering or machine learning. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_features.py, research/behaviour_findings.md and results/behaviour_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featA/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+>
+> Final reply, concise: verdict on B1-B5 with numbers; a table of the features that carry information (outcome, effect with interval, added value beyond the known split, consistency, sensitivity to extremes); those that do not; the two or three plots most worth showing in the final notebook, with the data file for each; what could not be determined.
+
+### Agent B: mean-preserving estimation and modelling
+
+> You are the mathematical modelling researcher on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+>
+> Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 2, 3, 10 and 11, and experiments.md (all of it, so you don't repeat E3, E4, X1-X3; the last section holds hypotheses B1-B5 and the rules). Then read research/validation.py, models.py, backtest.py (_e4 especially), recommend.py and agent_c_findings.md.
+>
+> Question: could behavioural features computed from user VTD trajectories improve either (1) the estimate of a segment's mean VTD at supported horizons, or (2) a conditional forecast beyond support? The estimand stays the raw mean net VTD per user, with no user removed.
+>
+> The main uncertainty is heavy tails: in six supported cells (borealis D60-D150, cobalt D120-D150) one user decides the sign of the mean, and dune's starting level at D210 has a 90% range about 49 wide.
+>
+> Start with mathematics, simplest first. For each, derive what it does to bias and variance, then check the size on the real data by arithmetic or simulation:
+> 1. Stratified mean and post-stratification by early-observable groups. When the weights are the sample's own shares, show what happens to the estimate and its variance. When weights come from a larger set of users (everyone mature at D30, say), show the possible gain and the assumption needed.
+> 2. Control variates and regression adjustment: mature users' later value adjusted by early value whose mean is known more precisely from all users. This is close to the paired estimator already tested in E4; state the exact relation and derive the maximum variance reduction from the correlation between early and later value. Report that correlation per segment and horizon, and with and without the top users.
+> 3. Conditional expectation: E[V(h)] = sum over groups of share times conditional mean. Which term carries the variance?
+> 4. Change probability times size given a change.
+> 5. Body, positive tail and negative tail: E[V] = body part + p+ m+ - p- m-. Can p or m be estimated from these data? How many tail events per segment? What would borrowing tail rates across segments assume, and what would it do to the six sign-fragile cells?
+> 6. Cohort composition adjustment, against what E4 already showed.
+>
+> Say for each whether cohort exchangeability or something weaker is needed, and whether the data support it. Then say whether any feature gives information beyond the early VTD level and the known D7-D30 change split.
+>
+> You are assessing feasibility, not running a model competition. Compute standard errors, correlations, variance ratios and bootstrap distributions, and use synthetic examples to check your algebra. Do not score any new estimator against held-out Market C outcomes in a backtest. Instead propose at most three registered experiments for that, each with: the decision it could change, the exact estimator, baselines (empirical mean, paired increments, flat, log), the assumption, the failure criterion, and whether there is enough data to detect a useful gain. If nothing is worth testing, say so plainly.
+>
+> Rules: supplied data only. Maturity: official is days_observed >= n; for trajectories use >= window end + 13 because values appear to lag about 13 days, and note any difference. Features use only values up to their cutoff. No clustering, no machine learning, no changes to the frozen adoption rules. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_estimators.py, research/behaviour_estimators_findings.md and results/estimator_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featB/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+>
+> Final reply, concise: for each of the six ideas, the key formula, the assumption, the measured effect on variance (numbers per segment), and whether it is worth integrating; which would change a recommendation; your proposed experiments or the reason for none; what you could not determine.
+
+### Agent C: independent validation and feasibility
+
+> You are the independent validator on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+>
+> Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 10-11 and experiments.md (the last section registers hypotheses B1-B5 and the anti-leakage rules). Then read the two reports you must challenge: research/behaviour_findings.md (Agent A, features) and research/behaviour_estimators_findings.md (Agent B, estimation), with their scripts and results/behaviour_*.csv and results/estimator_*.csv.
+>
+> Their main claims:
+> 1. Features known at D30 predict how often and how much value moves later (rank correlations about 0.4-0.5 among users whose value changed early), in all four large segments.
+> 2. They do not reliably predict the mean net change or its direction.
+> 3. Stratification, control variates, tail decomposition and mix adjustment don't merit integration; own-share stratification changes nothing.
+> 4. No further experiment is worth running.
+> 5. Users differ in frequency far beyond one shared chance process, but momentum explains most of it, so fixed types can't be shown.
+>
+> Write your own code for the checks. Don't call the agents' functions.
+> a. Leakage: recompute at least four features and their headline effects from the raw file; corrupt everything after the cutoff and confirm features don't move; look for groups defined with future outcomes, including the choice of "large", windows and maturity filter.
+> b. Consistency: direction and rough size by segment and by older and newer users. Do claims 1 and 2 hold in each?
+> c. Extremes: does any claim depend on a few users?
+> d. Estimand: confirm algebraically and numerically which of Agent B's estimators target the same mean, and which change it under cohort differences.
+> e. Variance: verify three variance ratios yourself, including aurora D150 and borealis D150, and one case where the method makes variance worse.
+> f. Incremental value: do a genuine out-of-sample check of claim 1 and claim 2 by training on older users and predicting newer ones (and leaving one segment out), comparing a simple feature rule against (i) the known D7-D30 split and (ii) VTD at D30. Score size of movement and mean net change separately. Keep the models to grouped means or one-variable fits. This is a check of reported findings, not a new candidate for adoption.
+> g. Power: on synthetic data made from resampled real users, could claim 2 simply be a lack of power? Give the smallest difference in mean growth between feature groups that would be found 80% of the time.
+> h. Feasibility: for each factor (early movement size, change count, recency, concentration, sign reversals, growth slowing, tail decomposition, control variate or paired steps, mix adjustment) give your classification: suitable for model integration; suitable for estimator improvement; explanatory only; sensitivity or scenario; unsupported by the data. Say where you disagree with the agents.
+> i. One consequence to judge: following the same users step by step gives aurora 20.3 at D120 and 25.1 at D180, against official means of 31.9 and 30.7, and newer aurora users are less active. Should the recommendation change, or should this be a stated risk? The estimand is the raw mean net VTD per FTD user and the assignment defines maturity as days_observed >= n.
+> j. Read research/recommend.py (updated for this phase). Check that the six statuses follow their rules, that dune D360 and ember D7-D60 are treated consistently, and that no planning estimate is presented as validated.
+>
+> Rules: supplied data only. All Market C results are retrospective, so never call them independent validation of a forecast. Do not change the frozen adoption rules. Never claim VTD shows betting volume, cash-out or engagement. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_validation.py, research/behaviour_validation_findings.md and results/validation_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featC/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+>
+> Final reply, concise: verdict on each of the five claims (stands / stands with changed wording / fails) with your own numbers; confirmed errors with file and line; the feasibility classifications with disagreements; your answers on i and j; whether any experiment is warranted and why; what you could not check.
+
+**Output used:** `notebooks/market_c_ltv.ipynb`, `docs/SUMMARY.md`, `results/recommendation.csv`, and the agents' scripts and findings.
+
+**Checks**
+- Agent C rebuilt A's and B's main numbers with its own code. The lead recomputed B's correlations and variance ratios, and C's older-to-newer prediction, from the raw file.
+- Overwriting every value after D30 changed no feature.
+- The final notebook rebuilds the official counts and means separately from the recommendation code and compares them.
+
+**Corrected**
+- Scenario ranges had left out sampling error.
+- Three claims about behaviour were too strong and were reworded.
+- One miscount in Agent A's report (116 large gains, now 115).

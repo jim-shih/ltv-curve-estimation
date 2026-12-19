@@ -31,7 +31,15 @@ def test_official_values_use_the_assignment_rule_and_keep_every_user(t):
 
 def test_supported_cells_are_observed_and_only_those(t):
     assert t["meets_500"].sum() == 43
-    assert (t["status"].str.starts_with("Observed") == t["meets_500"]).all()
+    assert (t["status"].is_in(rc.STATUS[:2]) == t["meets_500"]).all()
+    assert t.filter(pl.col("status") == rc.STATUS[2])["official_n"].is_between(100, 499).all()
+
+
+def test_planning_estimates_stay_within_the_tested_lead(t):
+    tested = dict(pl.read_csv(ROOT / "results/e1_cells.csv").group_by("segment").agg(pl.col("lead").max()).rows())
+    last = dict(t.filter(pl.col("meets_500")).group_by("segment").agg(pl.col("horizon").max()).rows())
+    for r in t.filter(pl.col("status") == rc.STATUS[3]).to_dicts():
+        assert r["horizon"] - last[r["segment"]] <= tested[r["segment"]] and r["if_grows_like_A"] is not None
 
 
 def test_usable_values_are_the_official_mean(t):
@@ -39,18 +47,23 @@ def test_usable_values_are_the_official_mean(t):
     assert (o["recommended"] == o["official_mean"]).all() and not o["one_user_flips_sign"].any()
 
 
-def test_only_usable_and_conditional_cells_carry_a_value(t):
+def test_only_observed_and_planning_cells_carry_a_recommended_value(t):
     has = t["recommended"].is_not_null()
-    assert (has == t["status"].is_in([rc.STATUS[0], rc.STATUS[2]])).all()
-    assert t.filter(pl.col("status") == rc.STATUS[4])["range_low"].null_count() == t.filter(pl.col("status") == rc.STATUS[4]).height
+    assert (has == t["status"].is_in([rc.STATUS[0], rc.STATUS[3]])).all()
+    assert ((t["status"] == rc.STATUS[5]) == t["range_low"].is_null()).all() and (t["range_type"].is_null() == t["range_low"].is_null()).all()
     r = t.filter(pl.col("range_low").is_not_null())
     assert (r["range_low"] <= r["range_high"]).all()
     v = t.filter(has)
     assert ((v["range_low"] <= v["recommended"]) & (v["recommended"] <= v["range_high"])).all()
 
 
+def test_ranges_include_sampling_error(t):
+    for r in t.filter(pl.col("range_low").is_not_null() & pl.col("lo90").is_not_null() & (pl.col("status") == rc.STATUS[4])).to_dicts():
+        assert r["range_low"] <= r["lo90"] and r["range_high"] >= r["hi90"], (r["segment"], r["horizon"])
+
+
 def test_nothing_is_called_validated(t):
-    assert not any("validated" in (x or "").lower() for c in ("status", "method", "reason") for x in t[c])
+    assert not any("validated" in (x or "").lower().replace("not validated", "") for c in ("status", "method", "reason") for x in t[c])
 
 
 def test_immature_values_have_no_influence(t, monkeypatch):

@@ -1,0 +1,137 @@
+segment,horizon,status,status_rebuilt,status_matches,value_matches,range_low,range_high,width,official_mean_in_range
+aurora,7,Observed,Observed,true,true,1.3975,3.5292,2.1317,true
+aurora,14,Observed,Observed,true,true,-0.0780,3.8034,3.8814,true
+aurora,20,Observed,Observed,true,true,2.3794,5.2328,2.8534,true
+aurora,30,Observed,Observed,true,true,3.9121,10.6462,6.7341,true
+aurora,40,Observed,Observed,true,true,3.9921,12.2614,8.2693,true
+aurora,50,Observed,Observed,true,true,6.1390,20.6498,14.5108,true
+aurora,60,Observed,Observed,true,true,8.1665,24.4038,16.2373,true
+aurora,90,Observed,Observed,true,true,12.7924,40.6243,27.8319,true
+aurora,120,Observed,Observed,true,true,15.4567,53.6969,38.2402,true
+aurora,150,Observed,Observed,true,true,14.6601,42.9186,28.2585,true
+aurora,180,Observed,Observed,true,true,17.0891,44.5991,27.5100,true
+aurora,210,Planning estimate,Planning estimate,true,true,17.0891,50.0591,32.9700,
+aurora,240,Planning estimate,Planning estimate,true,true,17.0891,56.8691,39.7800,
+aurora,270,Scenario range,Scenario range,true,true,30.7108,44.5980,13.8872,
+aurora,300,Unavailable,Unavailable,true,true,,,,
+aurora,330,Unavailable,Unavailable,true,true,,,,
+aurora,360,Unavailable,Unavailable,true,true,,,,
+borealis,7,Observed,Observed,true,true,0.9595,2.9679,2.0084,true
+borealis,14,Observed,Observed,true,true,2.2053,4.5877,2.3824,true
+borealis,20,Observed,Observed,true,true,-0.1629,4.6130,4.7759,true
+borealis,30,Observed,Observed,true,true,2.5430,6.4684,3.9254,true
+borealis,40,Observed,Observed,true,true,1.4700,7.4391,5.9691,true
+borealis,50,Observed,Observed,true,true,0.0584,8.5894,8.5310,true
+borealis,60,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-21.3303,9.0306,30.3609,true
+borealis,90,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-25.3552,11.9960,37.3512,true
+borealis,120,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-34.5752,15.9101,50.4853,true
+borealis,150,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-55.1494,34.2829,89.4323,true
+borealis,180,Scenario range,Scenario range,true,true,-28.7485,26.8138,55.5623,true
+borealis,210,Scenario range,Scenario range,true,true,-33.0607,28.6338,61.6945,true
+borealis,240,Scenario range,Scenario range,true,true,-28.7485,36.7938,65.5423,false
+borealis,270,Scenario range,Scenario range,true,true,-28.7485,52.9038,81.6523,
+borealis,300,Unavailable,Unavailable,true,true,,,,
+borealis,330,Unavailable,Unavailable,true,true,,,,
+borealis,360,Unavailable,Unavailable,true,true,,,,
+cobalt,7,Observed,Observed,true,true,2.9396,7.3985,4.4589,true
+cobalt,14,Observed,Observed,true,true,5.5260,11.1215,5.5955,true
+cobalt,20,Observed,Observed,true,true,6.3937,13.1938,6.8001,true
+cobalt,30,Observed,Observed,true,true,7.3413,15.9426,8.6013,true
+cobalt,40,Observed,Observed,true,true,8.3176,16.8668,8.5492,true
+cobalt,50,Observed,Observed,true,true,8.5141,19.3095,10.7954,true
+cobalt,60,Observed,Observed,true,true,8.4459,20.1211,11.6752,true
+cobalt,90,Observed,Observed,true,true,2.0451,21.4734,19.4283,true
+cobalt,120,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-34.9023,17.8063,52.7086,true
+cobalt,150,"Observed, one user sets the sign","Observed, one user sets the sign",true,true,-121.7141,20.9650,142.6791,true
+cobalt,180,Scenario range,Scenario range,true,true,-37.8484,7.2859,45.1343,true
+cobalt,210,Scenario range,Scenario range,true,true,-37.8484,16.0214,53.8698,true
+cobalt,240,Unavailable,Unavailable,true,true,,,,
+cobalt,270,Unavailable,Unavailable,true,true,,,,
+cobalt,300,Unavailable,Unavailable,true,true,,,,
+cobalt,330,Unavailable,Unavailable,true,true,,,,
+cobalt,360,Unavailable,Unavailable,true,true,,,,
+dune,7,Observed,Observed,true,true,5.2278,23.6689,18.4411,true
+dune,14,Observed,Observed,true,true,6.1844,26.4736,20.2892,true
+dune,20,Observed,Observed,true,true,10.5946,32.6926,22.0980,true
+dune,30,Observed,Observed,true,true,10.8394,32.3204,21.4810,true
+dune,40,Observed,Observed,true,true,12.3983,34.9764,22.5781,true
+dune,50,Observed,Observed,true,true,13.3781,35.8038,22.4257,true
+dune,60,Observed,Observed,true,true,14.7945,37.1970,22.4025,true
+dune,90,Observed,Observed,true,true,15.8218,40.4704,24.6486,true
+dune,120,Observed,Observed,true,true,19.0200,44.1231,25.1031,true
+dune,150,Observed,Observed,true,true,19.3256,47.3281,28.0025,true
+dune,180,Observed,Observed,true,true,18.8465,50.5251,31.6786,true
+dune,210,Observed,Observed,true,true,20.1082,69.3595,49.2513,true
+dune,240,Planning estimate,Planning estimate,true,true,20.1082,70.9795,50.8713,true
+dune,270,Planning estimate,Planning estimate,true,true,20.1082,71.4163,51.3081,true
+dune,300,Planning estimate,Planning estimate,true,true,20.1082,72.2786,52.1704,true
+dune,330,Planning estimate,Planning estimate,true,true,20.1082,73.0586,52.9504,true
+dune,360,Scenario range,Scenario range,true,true,42.5471,65.6671,23.1200,false
+ember,7,"Observed, low support","Observed, low support",true,true,1.6634,5.1256,3.4622,true
+ember,14,"Observed, low support","Observed, low support",true,true,0.0689,5.4292,5.3603,true
+ember,20,"Observed, low support","Observed, low support",true,true,-2.1357,6.4997,8.6354,true
+ember,30,"Observed, low support","Observed, low support",true,true,-6.2349,5.8863,12.1212,true
+ember,40,"Observed, low support","Observed, low support",true,true,-5.0936,6.5346,11.6282,true
+ember,50,"Observed, low support","Observed, low support",true,true,-0.8541,9.2400,10.0941,true
+ember,60,"Observed, low support","Observed, low support",true,true,-0.3993,10.7193,11.1186,true
+ember,90,Scenario range,Scenario range,true,true,-1.9425,9.7200,11.6625,true
+ember,120,Scenario range,Scenario range,true,true,-0.9982,12.7300,13.7282,true
+ember,150,Scenario range,Scenario range,true,true,-0.9982,15.1700,16.1682,false
+ember,180,Scenario range,Scenario range,true,true,-0.9982,17.5700,18.5682,
+ember,210,Scenario range,Scenario range,true,true,-0.9982,19.7700,20.7682,
+ember,240,Scenario range,Scenario range,true,true,-0.9982,21.4100,22.4082,
+ember,270,Scenario range,Scenario range,true,true,-0.9982,23.1500,24.1482,
+ember,300,Scenario range,Scenario range,true,true,-0.9982,25.7100,26.7082,
+ember,330,Scenario range,Scenario range,true,true,-0.9982,30.1600,31.1582,
+ember,360,Scenario range,Scenario range,true,true,-0.9982,31.3800,32.3782,
+fjord,7,Scenario range,Scenario range,true,true,-0.0839,6.0300,6.1139,true
+fjord,14,Scenario range,Scenario range,true,true,3.3455,6.0300,2.6845,true
+fjord,20,Scenario range,Scenario range,true,true,2.9880,12.1000,9.1120,true
+fjord,30,Scenario range,Scenario range,true,true,11.0320,12.1000,1.0680,true
+fjord,40,Scenario range,Scenario range,true,true,8.7052,12.1000,3.3948,true
+fjord,50,Scenario range,Scenario range,true,true,12.1000,12.3580,0.2580,true
+fjord,60,Scenario range,Scenario range,true,true,12.1000,30.0967,17.9967,true
+fjord,90,Scenario range,Scenario range,true,true,8.6290,59.7167,51.0877,false
+fjord,120,Scenario range,Scenario range,true,true,8.6290,73.8267,65.1977,true
+fjord,150,Scenario range,Scenario range,true,true,8.6290,78.2667,69.6377,
+fjord,180,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,210,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,240,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,270,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,300,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,330,Scenario range,Scenario range,true,true,8.6290,85.9567,77.3277,
+fjord,360,Unavailable,Unavailable,true,true,,,,
+grove,7,Unavailable,Unavailable,true,true,,,,
+grove,14,Unavailable,Unavailable,true,true,,,,
+grove,20,Unavailable,Unavailable,true,true,,,,
+grove,30,Unavailable,Unavailable,true,true,,,,
+grove,40,Unavailable,Unavailable,true,true,,,,
+grove,50,Unavailable,Unavailable,true,true,,,,
+grove,60,Unavailable,Unavailable,true,true,,,,
+grove,90,Unavailable,Unavailable,true,true,,,,
+grove,120,Unavailable,Unavailable,true,true,,,,
+grove,150,Unavailable,Unavailable,true,true,,,,
+grove,180,Unavailable,Unavailable,true,true,,,,
+grove,210,Unavailable,Unavailable,true,true,,,,
+grove,240,Unavailable,Unavailable,true,true,,,,
+grove,270,Unavailable,Unavailable,true,true,,,,
+grove,300,Unavailable,Unavailable,true,true,,,,
+grove,330,Unavailable,Unavailable,true,true,,,,
+grove,360,Unavailable,Unavailable,true,true,,,,
+harbor,7,Unavailable,Unavailable,true,true,,,,
+harbor,14,Unavailable,Unavailable,true,true,,,,
+harbor,20,Unavailable,Unavailable,true,true,,,,
+harbor,30,Unavailable,Unavailable,true,true,,,,
+harbor,40,Unavailable,Unavailable,true,true,,,,
+harbor,50,Unavailable,Unavailable,true,true,,,,
+harbor,60,Unavailable,Unavailable,true,true,,,,
+harbor,90,Unavailable,Unavailable,true,true,,,,
+harbor,120,Unavailable,Unavailable,true,true,,,,
+harbor,150,Unavailable,Unavailable,true,true,,,,
+harbor,180,Unavailable,Unavailable,true,true,,,,
+harbor,210,Unavailable,Unavailable,true,true,,,,
+harbor,240,Unavailable,Unavailable,true,true,,,,
+harbor,270,Unavailable,Unavailable,true,true,,,,
+harbor,300,Unavailable,Unavailable,true,true,,,,
+harbor,330,Unavailable,Unavailable,true,true,,,,
+harbor,360,Unavailable,Unavailable,true,true,,,,

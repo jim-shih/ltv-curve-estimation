@@ -137,3 +137,38 @@ Written before any agent ran. All Market C data has been inspected before, so no
 - A feature uses values up to its cutoff only. Outcomes start after it. Users must be mature for the whole window.
 - "New" information means beyond early VTD and the existing D7-D30 change split (E3).
 - Agents A and B explore and assess feasibility. At most three experiments (F1-F3) may follow, registered after that.
+
+## Results of the behavioural investigation
+
+**Agents.** A explored features, B studied estimators, C rebuilt both sets of results with its own code. The lead recomputed the main numbers of each. All of it is retrospective.
+
+| | Verdict | Evidence |
+|---|---|---|
+| B1 larger early movement, different path | **Supported for size. Undetermined for the mean** | Rank correlation with later movement 0.42. Gap in mean growth +81 (-10 to 179) |
+| B2 steady versus rare large events | **Partly contradicted** | Frequency varies far more than chance (aurora 5.9 vs 1.2). But frequent changers also have the larger changes, so "rare but large" is not a visible group. Neither momentum nor fixed user types alone fits |
+| B3 gains and losses have different causes | **Not identifiable** | The same early features predict both (AUC 0.93 gains, 0.86 losses) |
+| B4 high-value users persist longer | **Weakly supported** | 0.18 beyond early activity, near zero in dune |
+| B5 user mix explains differences | **Partly, for activity only** | Reweighting cuts the older-newer activity gap from 8.3 to 3.7 points in aurora and 6.1 to 1.8 in borealis. Mean gaps barely move |
+
+**Feature feasibility.** All features use values up to D30, so all are available at prediction time, and all are cheap to compute.
+
+| Factor | Possible mechanism | Competing explanation | Mathematical implication | Added value and reliability | Assumption needed | Effect on recommendation | Class |
+|---|---|---|---|---|---|---|---|
+| Number of early changes | Lasting user habits | Momentum | Raises the chance of later change | Cuts out-of-sample error in log movement by 43% (known split: 27%); raw VTD about 2%; mean none. Reliable | Same habits across cohorts | None | Explanatory |
+| Recency of last change | As above | Follows from frequency | As above | Similar to change count; adds little to it | As above | None | Explanatory |
+| Early movement or absolute VTD | Personal scale | One process with varied scale | Raises later variance | 0.42 with later movement; mean gap rests on a few users | Equal growth within groups | None | Explanatory |
+| Concentration, sign reversals, per-user slowing | Event-like behaviour | Few active intervals force it | Unclear | Little or none once the others are known | - | None | Unsupported |
+| Segment-level slowing | Fading activity | User mix | Growth adds less each day | Failed frozen rules; about half the error of no growth in aurora | Slowing continues | Already used for 6 cells | Scenario and planning |
+| Strata, own shares | - | - | Identical to the mean | Variance ratio 1.00 | None | None | No gain |
+| Strata or mix, all-user shares | Changing user mix | Cohorts differ within groups | Reweights group means | Ratio 0.62-0.82 in aurora and borealis, about 1 elsewhere | Equal group means across cohorts; doubtful | None | Sensitivity |
+| Paired steps | - | Cohort differences | Uses all users' early values | Ratio 0.53 at aurora D150; worse at aurora D180 and cobalt D120 | Equal growth across cohorts | Shown beside official means | Sensitivity |
+| Control variate, fitted slope | - | - | Best ratio is 1 - f x correlation squared | One user sets the slope in cobalt | Stable slope | None | Unsupported |
+| Tail decomposition | Separate tail process | Same process | Mean = body + gain rate x size - loss rate x size | 8 user-crossings beyond 5,000 in four segments | Segments share tails | None | Sensitivity |
+
+**Experiments used: 0 of 3.** Pairing and reweighting were already tested in E4. The data can only find a gap in mean growth above about 126 VTD, so no test could change a recommendation.
+
+**Corrections made after C's review**
+- "Predicts how much value moves" became "predicts frequency and the rank or log size of movement".
+- "Doesn't affect the mean" became "undetermined".
+- "Momentum explains most of the spread" was dropped: it forgets too quickly to fit.
+- Scenario ranges gained sampling error. Planning estimates now say that their growth shape failed the frozen rules.

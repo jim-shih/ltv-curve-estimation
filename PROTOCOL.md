@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: decision review complete 2026-12-19, waiting at the recommendation review checkpoint.** No growth model was adopted. Section 11 sets recommendations; section 10 still governs validation. Where sections differ, the later one applies.
+**Status: final, 2026-12-19.** No growth model was adopted. Section 11 sets recommendations; section 10 still governs validation. Where sections differ, the later one applies.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -213,16 +213,18 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 
 These were written after seeing the results. They decide what is useful for planning and do not change any validation result.
 
-| Status | Rule |
-|---|---|
-| Observed, usable | 500 users with `days_observed >= n`, and the mean keeps its sign without its most influential user |
-| Observed, not usable for planning | 500 users, but one user sets the sign. Official value reported |
-| Conditional value | (a) Aurora and dune: official last mean plus log growth, where a supported Market A cell exists and the lead was tested or 100 of Market C's own users reach the horizon. (b) A segment under 500 users: its own mean, if 100 users and 95% of the segment are mature and no user sets the sign |
-| Scenario only | Some evidence, but the level or growth can't be settled. Range shown, no single value |
-| Unavailable | None of the above. Reason stated |
+| Status | Rule | Recommended value |
+|---|---|---|
+| Observed | 500 users with `days_observed >= n`, and the mean keeps its sign without its most influential user | Official mean |
+| Observed, one user sets the sign | 500 users, but the sign flips without one | None; official mean reported |
+| Observed, low support | 100-499 users, at least 95% of the segment mature, sign stable. Describes existing users only | None; official mean reported |
+| Planning estimate | Aurora and dune: official last mean plus log growth, where a supported Market A cell exists and the lead is no longer than tested | Yes, conditional |
+| Scenario range | Some evidence, but the level or growth can't be settled | None; range only |
+| Unavailable | None of the above | None; reason stated |
 
 - The 13-day settled rule is a sensitivity. It stays inside the backtests, which were frozen with it.
-- Conditional and scenario ranges are not calibrated intervals.
+- **Ranges.** Observed cells carry a 90% bootstrap interval. Planning estimates carry a sensitivity range: the starting interval plus the larger of log and Market A growth. Scenario ranges span the cases plus sampling error. Only the first is a statistical interval.
+- **Choice of log growth.** It failed the frozen adoption rules overall. Its use for aurora and dune is a retrospective judgement.
 
 ## Amendment log
 
@@ -245,3 +247,7 @@ These were written after seeing the results. They decide what is useful for plan
 | 2026-12-19 | Section 11 added. Official means replace settled means as the headline; aurora D180 and cobalt D150 become observed | Reviewer; audit and X3. The settled rule was excluding an extreme user without saying so |
 | 2026-12-19 | Statistical validation separated from practical use | Reviewer |
 | 2026-12-19 | One user setting the sign replaces the 25% variance share as the planning rule | The share flags 32 of 43 official cells and separates nothing. Chosen after seeing the data |
+| 2026-12-19 | Section 11: dune D360 loses its single value | Reviewer: 150 days past support, longest tested lead 120 |
+| 2026-12-19 | Section 11: ember D7-D60 becomes low-support history, with no recommended value | Reviewer: covering today's users says nothing about future ones |
+| 2026-12-19 | Section 11: scenario ranges now include sampling error | Independent validator: 13 of 14 checkable ranges were narrower than the cell's own 90% interval |
+| 2026-12-19 | Behavioural features: none adopted, no extra experiment run | They predict activity and size of movement, not the mean |

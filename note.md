@@ -176,7 +176,7 @@ Sources overlap, so they must not be added. Borealis is observed but too uncerta
 
 # Decision review
 
-2026-12-19. Values: `results/recommendation.csv`. Charts and the full table: `notebooks/decision_review.ipynb`. Draft, awaiting review.
+2026-12-19. **Superseded where it differs from the final phase below:** dune D360 no longer has a single value, ember D7-D60 is history and not a recommendation, and scenario ranges are wider. Draft charts: `notebooks/decision_review.ipynb`.
 
 ## In plain words
 
@@ -242,3 +242,58 @@ The production curve is kept in the table as a baseline.
 3. Is dune D360 acceptable, 150 days past support?
 4. What error can the business accept?
 5. Can the data owner explain the 13-day lag and confirm the extreme users?
+
+---
+
+# Final phase: behaviour and decision quality
+
+2026-12-19. Final notebook: `notebooks/market_c_ltv.ipynb`. Summary: `docs/SUMMARY.md`.
+
+## In plain words
+
+**Observation.** Two in three users stop changing early. A small, active group creates nearly all later movement.
+
+**Data-generating process.** Think of a town where most people buy one lottery ticket and a few buy every week. Knowing who buys every week tells you who will have big wins *or* big losses. It doesn't tell you whether the town ends up ahead.
+
+**Mathematical principle.** Growth = chance of change x average change. Early behaviour predicts the first part well. The second part carries 97-100% of the variance, and its sign is nearly unpredictable.
+
+**Validation.** Learning from older users and testing on newer ones, early behaviour cut the error in log movement by 43% and did nothing for the average.
+
+**Recommendation.** Keep the plain average where enough people support it. Extend it only a little, where growth has been steady. Say "we don't know" elsewhere.
+
+## Why each method was kept or dropped
+
+| Method | Information it uses | Decision and reason |
+|---|---|---|
+| Mean of mature users | Everyone old enough | Kept: it is the quantity asked for |
+| Slowing growth | The segment's own history | Kept for 6 cells: small step, stable start, within the tested lead |
+| Same users, step by step | All users at every age | Shown as a check: steadier in places, but assumes cohorts grow alike |
+| Market A | Another market's growth | Check and upper range for aurora and dune |
+| Market B | Another market's growth | Dropped as a guide: much too steep |
+| Production line | A straight line through a running maximum | Baseline only: overshot in past tests |
+| Behavioural groups | Early activity | Explanation only: no help with the average |
+| Separate tail model | A few extreme users | Dropped: too few to estimate a rate |
+
+## Agents in this phase
+
+| Agent | Question | Method | Finding | Decision |
+|---|---|---|---|---|
+| A, features | Do early trajectories carry information? | 15 features, 8 outcomes, corrected for multiple tests | Yes for activity and size; weak for direction | Shown in the final notebook |
+| B, estimation | Can features sharpen the mean? | Variance formulas and bootstrap | No; gains need doubtful assumptions | None integrated |
+| C, validation | Do A and B hold up? | Own code, leakage tests, older-to-newer prediction, power | Numbers match; three claims reworded; range flaw found | Wording and ranges corrected |
+
+## Data that would settle the open questions
+
+| Question | Data needed |
+|---|---|
+| Is a large early movement a large bettor? | Stakes and bet counts |
+| Are gaps inactivity or unchanged balances? | Logins and betting timestamps |
+| Is a negative value a win, a withdrawal, a bonus or a correction? | Settlements, deposits, withdrawals, bonuses, adjustments |
+| Are the extremes genuine? | Transaction audit of about 8 users |
+| Why do values stop 13 days early? | Extract and refresh dates |
+| Do newer users grow like older ones? | More elapsed time, acquisition dates |
+| Does A or B apply? | User-level data for both |
+
+## Objective criteria that changed
+
+Criterion 6 in `OBJECTIVE.md` asked every non-observed value to pass the adoption rules. The six planning estimates don't. They are kept as practical judgement, labelled as not validated, following the reviewer's later instruction.

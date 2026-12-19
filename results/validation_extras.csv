@@ -1,0 +1,33 @@
+check,cohort,group,n,value,lo95,hi95
+"share gaining, of those who move",all,0 early changes,310,0.8677,,
+"share gaining, of those who move",all,1 early changes,238,0.8193,,
+"share gaining, of those who move",all,2 early changes,218,0.7661,,
+"share gaining, of those who move",all,3 early changes,582,0.6993,,
+"share gaining, 2+ early changes minus none",all,aurora,380,-0.0667,-0.1512,0.0160
+"share gaining, 2+ early changes minus none",all,borealis,361,-0.1945,-0.2788,-0.0936
+"share gaining, 2+ early changes minus none",all,cobalt,209,-0.2871,-0.3888,-0.1713
+"share gaining, 2+ early changes minus none",all,dune,160,-0.1115,-0.2375,0.0123
+"share gaining, of those who move",older,0 early changes,173,0.8786,,
+"share gaining, of those who move",older,1 early changes,108,0.8241,,
+"share gaining, of those who move",older,2 early changes,99,0.7475,,
+"share gaining, of those who move",older,3 early changes,280,0.7000,,
+"share gaining, 2+ early changes minus none",older,aurora,189,-0.0975,-0.2176,0.0229
+"share gaining, 2+ early changes minus none",older,borealis,193,-0.2067,-0.3219,-0.0842
+"share gaining, 2+ early changes minus none",older,cobalt,107,-0.2644,-0.3947,-0.1256
+"share gaining, 2+ early changes minus none",older,dune,63,-0.0962,-0.3045,0.1058
+"share gaining, of those who move",newer,0 early changes,137,0.8540,,
+"share gaining, of those who move",newer,1 early changes,130,0.8154,,
+"share gaining, of those who move",newer,2 early changes,119,0.7815,,
+"share gaining, of those who move",newer,3 early changes,302,0.6987,,
+"share gaining, 2+ early changes minus none",newer,aurora,191,-0.0329,-0.1412,0.0693
+"share gaining, 2+ early changes minus none",newer,borealis,168,-0.2078,-0.3270,-0.0418
+"share gaining, 2+ early changes minus none",newer,cobalt,102,-0.2937,-0.4643,-0.1150
+"share gaining, 2+ early changes minus none",newer,dune,97,-0.1092,-0.2792,0.0720
+highest third,all,share of users,4875,0.1204,,
+highest third,all,share of later movement,4875,0.7661,,
+highest third,all,large gains held,138,115.0000,,
+highest third,all,large losses held,78,49.0000,,
+activity D30-D60 if changed early,newer minus older,aurora,1097,-0.1098,-0.1701,-0.0515
+activity D30-D60 if changed early,newer minus older,borealis,965,-0.0983,-0.1651,-0.0366
+activity D30-D60 if changed early,newer minus older,cobalt,443,-0.1441,-0.2404,-0.0491
+activity D30-D60 if changed early,newer minus older,dune,268,0.0043,-0.1812,0.1941

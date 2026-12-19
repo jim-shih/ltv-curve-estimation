@@ -24,8 +24,9 @@ lab: setup
 explore: setup check-data
     uv run jupyter nbconvert --to notebook --execute --inplace notebooks/exploration.ipynb
 
-# Execute the final notebook top to bottom, in place (created after the model review)
+# Rebuild the recommendation table and execute the final notebook from a clean kernel
 run: setup check-data
+    uv run python research/recommend.py
     uv run jupyter nbconvert --to notebook --execute --inplace {{notebook}}
 
 # Run the acceptance suite
@@ -41,7 +42,6 @@ backtest: setup check-data
     uv run python research/backtest.py
     uv run python research/classify.py
 
-# Build the 136-cell recommendation, then execute the decision review notebook
+# Build the 136-cell recommendation
 recommend: setup check-data
     uv run python research/recommend.py
-    uv run jupyter nbconvert --to notebook --execute --inplace notebooks/decision_review.ipynb

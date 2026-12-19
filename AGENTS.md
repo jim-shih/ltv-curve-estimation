@@ -12,6 +12,8 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - `just model`: execute `notebooks/modeling.ipynb` from a clean kernel.
 - `just recommend`: rebuild `results/recommendation.csv`.
 - `just test`: acceptance suite. It must pass before any commit.
+- `just rebuild`: rebuild the saved tables the final notebook reads.
+- `just package`: render the summary PDF and build the submission in `dist/`.
 - `just run`: rebuild the table and execute the final notebook.
 
 ## Data
@@ -41,7 +43,7 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 
 ## Recommendations
 - `research/recommend.py` applies `PROTOCOL.md` section 11. `results/recommendation.csv` is current; `results/reliability_map.csv` is the earlier, stricter map.
-- Use the six status names in section 11. Never call a planning estimate a validated forecast.
+- Use the five status names in section 11. Only observed means are recommended. Never call a case a forecast.
 - `notebooks/decision_review.ipynb` is an earlier draft kept as a record; it does not run on current code.
 - VTD is not betting volume, a negative value is not a cash-out, and a value change is not engagement.
 

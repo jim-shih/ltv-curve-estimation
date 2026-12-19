@@ -45,3 +45,18 @@ backtest: setup check-data
 # Build the 136-cell recommendation
 recommend: setup check-data
     uv run python research/recommend.py
+
+# Rebuild the saved tables that the final notebook reads (about two minutes)
+rebuild: setup check-data
+    uv run python research/backtest.py
+    uv run python research/agent_b.py
+    uv run python research/audit_a.py
+    uv run python research/behaviour_features.py
+
+# Render the summary and build the submission folder, without the supplied data
+package: setup
+    uv run --with pymupdf==2.3 python tools/render_summary.py
+    rm -rf dist/market-c-ltv
+    mkdir -p dist/market-c-ltv
+    rsync -a --files-from=SUBMISSION_FILES.txt ./ dist/market-c-ltv/
+    @echo "Built dist/market-c-ltv"

@@ -172,3 +172,33 @@ Written before any agent ran. All Market C data has been inspected before, so no
 - "Doesn't affect the mean" became "undetermined".
 - "Momentum explains most of the spread" was dropped: it forgets too quickly to fit.
 - Scenario ranges gained sampling error. Planning estimates now say that their growth shape failed the frozen rules.
+
+---
+
+# Final decision review (retrospective)
+
+Written before the agents ran. This round audits decisions. It adds **no new forecasting candidate**; the frozen rules and their results stay as they are. Everything below is a diagnostic on data already seen.
+
+| Question | Diagnostic | Could change |
+|---|---|---|
+| Do past tests cover the starting ages and leads of the six planning estimates? | Split the 37 existing tests by segment, origin, target and lead | Status of any of the six |
+| Are "same-user" figures really the same users? | Compare the official mean, chained steps and a truly fixed cohort | Wording; the aurora risk |
+| What do dune's users past D210 show? | Paired change since D210, with influence of the largest users | Status of dune D240-D330 |
+| Does Market A add anything to Market C's own curve? | Compare its errors by origin and lead, and without influential users | The eligibility rule |
+| Does the tolerance table measure the right thing? | Half-width against the largest distance from the recommended value | The tolerance table |
+| Can someone else run this? | Clean-directory runs with and without saved results | The submission package |
+
+### Results of the final decision review
+
+No new candidate was run. Three agents audited the decisions; the lead recomputed their main numbers from the raw file.
+
+| Question | Result |
+|---|---|
+| Do past tests cover the six? | No test starts as late. Same-lead tests: aurora 3 and 2, dune 4, 3, 2 and 1. The single 120-day test missed by 6.5 |
+| What drives dune's error? | One user. Without user_07420, slowing growth's error falls from 5.1 to 1.4, and no growth's from 6.8 to 2.5 |
+| Same users or not? | Chained steps use different users each time. The fixed D180 group in aurora rises steadily: 26.8, 28.8, 30.7 |
+| Dune past D210 | Growth of 2.1, 2.5, 2.7 and 4.5 at D270-D360, from 13-21 people. D240 is -2.0, or +0.5 without one loss |
+| Does Market A add information? | Not measurably: 3.75 against 3.80 in aurora, 4.7 against 5.1 in dune |
+| Tolerance | By farthest end, 4, 16, 22, 32, 35 and 37 of 37 values fit 2, 5, 10, 15, 20 and 30 VTD |
+
+**Outcome.** The frozen rules and results are unchanged. The six planning estimates are withdrawn. No further experiment is proposed: the open questions need more time or records.

@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 # supplied data stays local; verify with `just check-data`
 data/
+# built by `just package`
+dist/

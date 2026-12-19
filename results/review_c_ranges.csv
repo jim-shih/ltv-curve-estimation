@@ -1,0 +1,91 @@
+segment,horizon,status,low,high,width,contains_zero
+aurora,7,Observed,1.3975,3.5292,2.1317,false
+aurora,14,Observed,-0.0780,3.8034,3.8814,true
+aurora,20,Observed,2.3794,5.2328,2.8534,false
+aurora,30,Observed,3.9121,10.6462,6.7341,false
+aurora,40,Observed,3.9921,12.2614,8.2693,false
+aurora,50,Observed,6.1390,20.6498,14.5108,false
+aurora,60,Observed,8.1665,24.4038,16.2373,false
+aurora,90,Observed,12.7924,40.6243,27.8319,false
+aurora,120,Observed,15.4567,53.6969,38.2402,false
+aurora,150,Observed,14.6601,42.9186,28.2585,false
+aurora,180,Observed,17.0891,44.5991,27.5100,false
+aurora,210,Planning estimate,17.0891,50.0591,32.9700,false
+aurora,240,Planning estimate,17.0891,56.8691,39.7800,false
+aurora,270,Scenario range,17.0891,58.4863,41.3972,false
+borealis,7,Observed,0.9595,2.9679,2.0084,false
+borealis,14,Observed,2.2053,4.5877,2.3824,false
+borealis,20,Observed,-0.1629,4.6130,4.7759,true
+borealis,30,Observed,2.5430,6.4684,3.9254,false
+borealis,40,Observed,1.4700,7.4391,5.9691,false
+borealis,50,Observed,0.0584,8.5894,8.5310,false
+borealis,60,"Observed, one user sets the sign",-21.3303,9.0306,30.3609,true
+borealis,90,"Observed, one user sets the sign",-25.3552,11.9960,37.3512,true
+borealis,120,"Observed, one user sets the sign",-34.5752,15.9101,50.4853,true
+borealis,150,"Observed, one user sets the sign",-55.1494,34.2829,89.4323,true
+borealis,180,Scenario range,-140.9723,55.7263,196.6986,true
+borealis,210,Scenario range,-189.9555,74.6241,264.5796,true
+borealis,240,Scenario range,-55.1494,48.7229,103.8723,true
+borealis,270,Scenario range,-55.1494,64.8329,119.9823,true
+cobalt,7,Observed,2.9396,7.3985,4.4589,false
+cobalt,14,Observed,5.5260,11.1215,5.5955,false
+cobalt,20,Observed,6.3937,13.1938,6.8001,false
+cobalt,30,Observed,7.3413,15.9426,8.6013,false
+cobalt,40,Observed,8.3176,16.8668,8.5492,false
+cobalt,50,Observed,8.5141,19.3095,10.7954,false
+cobalt,60,Observed,8.4459,20.1211,11.6752,false
+cobalt,90,Observed,2.0451,21.4734,19.4283,false
+cobalt,120,"Observed, one user sets the sign",-34.9023,17.8063,52.7086,true
+cobalt,150,"Observed, one user sets the sign",-121.7141,20.9650,142.6791,true
+cobalt,180,Scenario range,-121.7141,35.4680,157.1821,true
+cobalt,210,Scenario range,-121.7141,43.2222,164.9363,true
+dune,7,Observed,5.2278,23.6689,18.4411,false
+dune,14,Observed,6.1844,26.4736,20.2892,false
+dune,20,Observed,10.5946,32.6926,22.0980,false
+dune,30,Observed,10.8394,32.3204,21.4810,false
+dune,40,Observed,12.3983,34.9764,22.5781,false
+dune,50,Observed,13.3781,35.8038,22.4257,false
+dune,60,Observed,14.7945,37.1970,22.4025,false
+dune,90,Observed,15.8218,40.4704,24.6486,false
+dune,120,Observed,19.0200,44.1231,25.1031,false
+dune,150,Observed,19.3256,47.3281,28.0025,false
+dune,180,Observed,18.8465,50.5251,31.6786,false
+dune,210,Observed,20.1082,69.3595,49.2513,false
+dune,240,Planning estimate,20.1082,70.9795,50.8713,false
+dune,270,Planning estimate,20.1082,71.4163,51.3081,false
+dune,300,Planning estimate,20.1082,72.2786,52.1704,false
+dune,330,Planning estimate,20.1082,73.0586,52.9504,false
+dune,360,Scenario range,4.6155,191.3502,186.7347,false
+ember,7,"Observed, low support",1.6634,5.1256,3.4622,false
+ember,14,"Observed, low support",0.0689,5.4292,5.3603,false
+ember,20,"Observed, low support",-2.1357,6.4997,8.6354,true
+ember,30,"Observed, low support",-6.2349,5.8863,12.1212,true
+ember,40,"Observed, low support",-5.0936,6.5346,11.6282,true
+ember,50,"Observed, low support",-0.8541,9.2400,10.0941,true
+ember,60,"Observed, low support",-0.3993,10.7193,11.1186,true
+ember,90,Scenario range,-12.0514,9.7200,21.7714,true
+ember,120,Scenario range,-16.0062,12.7300,28.7362,true
+ember,150,Scenario range,-16.0062,15.8326,31.8388,true
+ember,180,Scenario range,-16.0062,17.9626,33.9688,true
+ember,210,Scenario range,-16.0062,19.7700,35.7762,true
+ember,240,Scenario range,-16.0062,21.4100,37.4162,true
+ember,270,Scenario range,-16.0062,23.3126,39.3188,true
+ember,300,Scenario range,-16.0062,26.3726,42.3788,true
+ember,330,Scenario range,-16.0062,30.8226,46.8288,true
+ember,360,Scenario range,-16.0062,32.0426,48.0488,true
+fjord,7,Scenario range,-6.2536,6.0300,12.2836,true
+fjord,14,Scenario range,-3.3815,10.2188,13.6003,true
+fjord,20,Scenario range,-5.4761,12.1000,17.5761,true
+fjord,30,Scenario range,1.4607,20.6051,19.1444,false
+fjord,40,Scenario range,-0.9767,18.4167,19.3934,true
+fjord,50,Scenario range,-0.6431,26.5584,27.2015,true
+fjord,60,Scenario range,0.2088,73.3882,73.1794,false
+fjord,90,Scenario range,0.2088,103.0082,102.7994,false
+fjord,120,Scenario range,0.2088,117.1182,116.9094,false
+fjord,150,Scenario range,0.2088,121.5582,121.3494,false
+fjord,180,Scenario range,0.2088,129.2482,129.0394,false
+fjord,210,Scenario range,0.2088,129.2482,129.0394,false
+fjord,240,Scenario range,0.2088,129.2482,129.0394,false
+fjord,270,Scenario range,0.2088,129.2482,129.0394,false
+fjord,300,Scenario range,0.2088,129.2482,129.0394,false
+fjord,330,Scenario range,0.2088,129.2482,129.0394,false

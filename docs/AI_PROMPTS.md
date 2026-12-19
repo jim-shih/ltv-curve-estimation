@@ -1,5 +1,7 @@
 # AI prompt record
 
+*Local folder paths are shortened to `<project>` and `<scratch>`. Nothing else in the prompts was changed.*
+
 Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what the output was used for, how it was checked, and what was corrected.
 
 ## 1. Project setup and research protocol (2026-12-19)
@@ -316,7 +318,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 
 ### Independent backtest reimplementation
 
-> You are the independent validator for a customer-value (VTD) forecasting study in /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome. Reimplement the backtest from this specification, then compare with the lead's numbers. Work directly; do not delegate.
+> You are the independent validator for a customer-value (VTD) forecasting study in <project>. Reimplement the backtest from this specification, then compare with the lead's numbers. Work directly; do not delegate.
 >
 > Independence rule: do NOT open research/validation.py, research/models.py, research/backtest.py, research/synthetic.py, research/harness_check.py, tests/ or anything in results/ until your own numbers are saved to disk. You may read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md and PROTOCOL.md section 10. Do not read experiments.md first.
 >
@@ -338,13 +340,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 > d. Check independently that the production rule reproduces all 25 extrapolated A/B cells within 0.02, using only observed cells with at least 500 FTDs.
 > e. Compute level errors as a secondary view: predicted level = raw mean at b at the cutoff + predicted growth, against today's raw mean of settled users at h. Say whether the ranking of models changes.
 >
-> Rules: write only research/independent_check.py and results/independent_*.csv; scratch files go in /private/tmp/claude-501/s/091096256072/scratchpad/validator/. Do not edit other files, use git, install packages or publish anything. Run Python with `uv run python` from the project root. Keep each script under about a minute and use at most 3 processes. Seed everything.
+> Rules: write only research/independent_check.py and results/independent_*.csv; scratch files go in <scratch>/validator/. Do not edit other files, use git, install packages or publish anything. Run Python with `uv run python` from the project root. Keep each script under about a minute and use at most 3 processes. Seed everything.
 >
 > Final reply, concise: agreement table, confirmed defects with file:line and their effect on conclusions, test gaps, the level-error ranking, and anything you could not check. Separate confirmed defects from suspicions.
 
 ### Red-team the model conclusions
 
-> You are the red-team analyst for a customer-value (VTD) forecasting study in /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome. Try to break the lead's conclusions with evidence. Work directly; do not delegate.
+> You are the red-team analyst for a customer-value (VTD) forecasting study in <project>. Try to break the lead's conclusions with evidence. Work directly; do not delegate.
 >
 > Read: docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, OBJECTIVE.md, PROTOCOL.md (section 10 governs), note.md, experiments.md, research/validation.py, research/models.py, research/backtest.py, research/synthetic.py, research/harness_check.py and the tables in results/. The evaluation rules were frozen in git before candidates ran, so do not propose retuning them to obtain a winner.
 >
@@ -372,7 +374,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 > - whether rule changes made during synthetic calibration could favour an outcome;
 > - whether any class is too generous or too strict.
 >
-> Rules: write only research/redteam.py and research/redteam_findings.md; scratch files go in /private/tmp/claude-501/s/091096256072/scratchpad/redteam/. Do not edit other files, use git, install packages or publish anything. Run Python from the project root with `uv run python`. Keep each script under about a minute and use at most 3 processes. Seed everything. Never remove users from an estimate except as a stated sensitivity.
+> Rules: write only research/redteam.py and research/redteam_findings.md; scratch files go in <scratch>/redteam/. Do not edit other files, use git, install packages or publish anything. Run Python from the project root with `uv run python`. Keep each script under about a minute and use at most 3 processes. Seed everything. Never remove users from an estimate except as a stated sensitivity.
 >
 > In redteam_findings.md give, per conclusion: verdict (stands / stands with changed wording / fails / undecided), evidence with numbers, and what would settle it. Mark exploratory tests as post hoc.
 >
@@ -532,7 +534,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 
 ### Agent A: assignment and data audit
 
-> You are Agent A, an independent auditor. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for a new market. Work directly; do not delegate.
+> You are Agent A, an independent auditor. Project: <project>, a take-home assignment on cumulative Value to Date (VTD) curves for a new market. Work directly; do not delegate.
 >
 > docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md are the authority. Where the project's own rules differ, the brief wins.
 >
@@ -547,13 +549,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 > d. Whether all 136 cells are present once, and whether any A/B value labelled "observed" with fewer than 500 FTDs, or any "extrapolated" value, is used as evidence.
 > e. Errors or overstatements in note.md, experiments.md and the notebooks' text, checked against the CSVs. Verify at least 25 specific numbers.
 >
-> Rules: write only research/audit_a.py, research/audit_a_findings.md, results/audit_official.csv and results/audit_production.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentA/. Do not edit other files, use git, install packages, publish anything, or run new modelling experiments. Run Python from the project root with `uv run python`; keep scripts under a minute.
+> Rules: write only research/audit_a.py, research/audit_a_findings.md, results/audit_official.csv and results/audit_production.csv. Scratch work goes in <scratch>/agentA/. Do not edit other files, use git, install packages, publish anything, or run new modelling experiments. Run Python from the project root with `uv run python`; keep scripts under a minute.
 >
 > Final reply, concise: agreement with the existing official numbers; compliance table; numbered discrepancies with file:line and consequence, confirmed ones separate from suspicions; the production-style baseline for the four segments that have enough history; anything you could not check.
 
 ### Agent B: segment recommendations and references
 
-> You are Agent B. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C through D360, with Markets A and B as mature references. Work directly; do not delegate.
+> You are Agent B. Project: <project>, a take-home assignment on cumulative Value to Date (VTD) curves for Market C through D360, with Markets A and B as mature references. Work directly; do not delegate.
 >
 > Read docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md first; they are the authority. Then read PROTOCOL.md section 10, note.md, experiments.md (especially the last section, "Decision review"), research/validation.py, models.py, backtest.py, classify.py and results/.
 >
@@ -572,13 +574,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 >
 > Then propose, for every unsupported cell, one of: conditional recommendation (value, range, assumption), scenario only, or unavailable (reason). Prefer the simplest choice and say what would make you wrong. Do not invent a tolerance for error.
 >
-> Rules: use only the supplied data, with no outside market knowledge. Keep the estimand as the raw mean VTD per user; never drop users except as a labelled sensitivity. Write only research/agent_b.py, research/agent_b_findings.md, results/x1_anchored.csv, results/x2_small_segments.csv and results/agent_b_proposals.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentB/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
+> Rules: use only the supplied data, with no outside market knowledge. Keep the estimand as the raw mean VTD per user; never drop users except as a labelled sensitivity. Write only research/agent_b.py, research/agent_b_findings.md, results/x1_anchored.csv, results/x2_small_segments.csv and results/agent_b_proposals.csv. Scratch work goes in <scratch>/agentB/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
 >
 > Final reply, concise: X1 and X2 results against their falsification criteria, the segment-by-segment proposal with numbers at key horizons, the strongest argument against your own proposal, and what you could not determine.
 
 ### Agent C: reliability and decision challenge
 
-> You are Agent C, the decision challenger. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+> You are Agent C, the decision challenger. Project: <project>, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
 >
 > Read docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md first; they are the authority. Then read PROTOCOL.md section 10, note.md, experiments.md (especially the last section, "Decision review"), research/redteam_findings.md, research/classify.py and results/.
 >
@@ -597,7 +599,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 > - Judge whether the 120-day or tested-lead cap, the fragility rule, or the "no validated extrapolation" label is too strict or too loose for a conditional planning value.
 > - List what the data supports, and separately what is assumed and cannot be checked.
 >
-> Rules: use only the supplied data. Keep the estimand as the raw mean VTD per user; no user leaves an estimate except as a labelled sensitivity. Do not weaken the frozen adoption rules or run additional model comparisons. Write only research/agent_c.py, research/agent_c_findings.md and results/x3_lag_effect.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentC/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
+> Rules: use only the supplied data. Keep the estimand as the raw mean VTD per user; no user leaves an estimate except as a labelled sensitivity. Do not weaken the frozen adoption rules or run additional model comparisons. Write only research/agent_c.py, research/agent_c_findings.md and results/x3_lag_effect.csv. Scratch work goes in <scratch>/agentC/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
 >
 > Final reply, concise: the X3 result against its falsification criterion with numbers, the decisions that should change and those that should not, the strongest counter-argument to each, and what cannot be checked.
 
@@ -857,7 +859,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 
 ### Agent A: behavioural feature discovery
 
-> You are the behavioural feature researcher on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+> You are the behavioural feature researcher on <project>, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
 >
 > Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 1-3 and 11, and experiments.md (all of it, so you don't repeat E3 or E4; the last section holds your hypotheses B1-B5 and the rules). Reuse research/common.py and research/validation.py.
 >
@@ -888,13 +890,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 >
 > Never claim VTD size shows betting volume, negative VTD shows cash-out, or a change measures engagement.
 >
-> Rules: supplied data only. Do not fit or propose forecasting models; another agent covers estimation. No clustering or machine learning. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_features.py, research/behaviour_findings.md and results/behaviour_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featA/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+> Rules: supplied data only. Do not fit or propose forecasting models; another agent covers estimation. No clustering or machine learning. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_features.py, research/behaviour_findings.md and results/behaviour_*.csv. Scratch work goes in <scratch>/featA/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
 >
 > Final reply, concise: verdict on B1-B5 with numbers; a table of the features that carry information (outcome, effect with interval, added value beyond the known split, consistency, sensitivity to extremes); those that do not; the two or three plots most worth showing in the final notebook, with the data file for each; what could not be determined.
 
 ### Agent B: mean-preserving estimation and modelling
 
-> You are the mathematical modelling researcher on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+> You are the mathematical modelling researcher on <project>, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
 >
 > Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 2, 3, 10 and 11, and experiments.md (all of it, so you don't repeat E3, E4, X1-X3; the last section holds hypotheses B1-B5 and the rules). Then read research/validation.py, models.py, backtest.py (_e4 especially), recommend.py and agent_c_findings.md.
 >
@@ -914,13 +916,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 >
 > You are assessing feasibility, not running a model competition. Compute standard errors, correlations, variance ratios and bootstrap distributions, and use synthetic examples to check your algebra. Do not score any new estimator against held-out Market C outcomes in a backtest. Instead propose at most three registered experiments for that, each with: the decision it could change, the exact estimator, baselines (empirical mean, paired increments, flat, log), the assumption, the failure criterion, and whether there is enough data to detect a useful gain. If nothing is worth testing, say so plainly.
 >
-> Rules: supplied data only. Maturity: official is days_observed >= n; for trajectories use >= window end + 13 because values appear to lag about 13 days, and note any difference. Features use only values up to their cutoff. No clustering, no machine learning, no changes to the frozen adoption rules. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_estimators.py, research/behaviour_estimators_findings.md and results/estimator_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featB/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+> Rules: supplied data only. Maturity: official is days_observed >= n; for trajectories use >= window end + 13 because values appear to lag about 13 days, and note any difference. Features use only values up to their cutoff. No clustering, no machine learning, no changes to the frozen adoption rules. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_estimators.py, research/behaviour_estimators_findings.md and results/estimator_*.csv. Scratch work goes in <scratch>/featB/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
 >
 > Final reply, concise: for each of the six ideas, the key formula, the assumption, the measured effect on variance (numbers per segment), and whether it is worth integrating; which would change a recommendation; your proposed experiments or the reason for none; what you could not determine.
 
 ### Agent C: independent validation and feasibility
 
-> You are the independent validator on /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+> You are the independent validator on <project>, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
 >
 > Read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md sections 10-11 and experiments.md (the last section registers hypotheses B1-B5 and the anti-leakage rules). Then read the two reports you must challenge: research/behaviour_findings.md (Agent A, features) and research/behaviour_estimators_findings.md (Agent B, estimation), with their scripts and results/behaviour_*.csv and results/estimator_*.csv.
 >
@@ -943,7 +945,7 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 > i. One consequence to judge: following the same users step by step gives aurora 20.3 at D120 and 25.1 at D180, against official means of 31.9 and 30.7, and newer aurora users are less active. Should the recommendation change, or should this be a stated risk? The estimand is the raw mean net VTD per FTD user and the assignment defines maturity as days_observed >= n.
 > j. Read research/recommend.py (updated for this phase). Check that the six statuses follow their rules, that dune D360 and ember D7-D60 are treated consistently, and that no planning estimate is presented as validated.
 >
-> Rules: supplied data only. All Market C results are retrospective, so never call them independent validation of a forecast. Do not change the frozen adoption rules. Never claim VTD shows betting volume, cash-out or engagement. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_validation.py, research/behaviour_validation_findings.md and results/validation_*.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/featC/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
+> Rules: supplied data only. All Market C results are retrospective, so never call them independent validation of a forecast. Do not change the frozen adoption rules. Never claim VTD shows betting volume, cash-out or engagement. Do not edit existing files, use git, install packages or publish anything. Write only research/behaviour_validation.py, research/behaviour_validation_findings.md and results/validation_*.csv. Scratch work goes in <scratch>/featC/. Seed everything; run from the project root with `uv run python`; keep each script under a minute with at most 3 processes.
 >
 > Final reply, concise: verdict on each of the five claims (stands / stands with changed wording / fails) with your own numbers; confirmed errors with file and line; the feasibility classifications with disagreements; your answers on i and j; whether any experiment is warranted and why; what you could not check.
 
@@ -958,3 +960,741 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 - Scenario ranges had left out sampling error.
 - Three claims about behaviour were too strong and were reworded.
 - One miscount in Agent A's report (116 large gains, now 115).
+
+## 6. Final decision review (2026-12-19)
+
+**Prompt**
+
+> I want you to conduct one more research and decision-review round
+> before we consider this assignment finished.
+>
+> The previous round completed the behavioural investigation and the
+> three deliverables. The current recommendation contains 37 observed
+> values, 6 conditional planning estimates, 13 reported-only values,
+> 34 scenario ranges and 46 unavailable values.
+>
+> I am satisfied that we have investigated a substantial number of
+> candidate methods. I am not yet satisfied that the final decisions
+> are as defensible, useful and reproducible as they could be.
+>
+> This round is about decision quality, statistical defensibility,
+> practical usefulness and submission readiness.
+>
+> Do not assume the current recommendation is correct merely because
+> it has passed the existing tests. Equally, do not assume that we
+> need to change it.
+>
+> Start by reading:
+>
+> - docs/ASSIGNMENT_BRIEF.md
+> - docs/DATA_DICTIONARY.md
+> - AGENTS.md
+> - OBJECTIVE.md
+> - PROTOCOL.md, especially sections 10 and 11
+> - experiments.md
+> - note.md
+> - docs/AI_PROMPTS.md, especially rounds 4 and 5
+> - docs/SUMMARY.md
+> - notebooks/market_c_ltv.ipynb
+> - research/recommend.py
+> - research/validation.py
+> - results/recommendation.csv
+> - results/recommendation_tolerance.csv
+>
+> Review the relevant earlier research and validation reports before
+> proposing any additional analysis.
+>
+> The assignment rewards analytical judgement under limited data,
+> appropriate use of mature-market evidence, clarity, reproducibility
+> and practical usefulness.
+>
+> Treat those as the objective of this round.
+>
+> Do not optimise for the number of recommended values, the number
+> of models tested or the sophistication of the analysis.
+>
+> I want you to delegate to three independent agents.
+>
+> Agent A and Agent B should work independently. Agent C should begin
+> its independent review after A and B have completed their reports.
+>
+> You are responsible for synthesising their findings, challenging
+> their conclusions and making the final decisions.
+>
+> ------------------------------------------------------------
+> AGENT A — Statistical decision and extrapolation audit
+> ------------------------------------------------------------
+>
+> Your role is to challenge the statistical justification of the
+> current recommendations.
+>
+> The main unresolved issue is that the slowing-growth model did not
+> pass the frozen adoption rules, but was subsequently selected for
+> aurora and dune as a practical planning assumption.
+>
+> Investigate the following.
+>
+> 1. Decision consistency
+>
+> Reconcile OBJECTIVE.md acceptance criterion 6 with PROTOCOL.md
+> section 11 and the actual recommendation code.
+>
+> Explain exactly which recommendations are permitted by the original
+> validation rules, which depend on retrospective judgement, and
+> which are supported only as scenarios.
+>
+> Do not change the frozen validation rules.
+>
+> Compare three possible recommendation policies:
+>
+> A. Observed recommendations only.
+> B. The current observed plus conditional planning policy.
+> C. Observed recommendations plus scenarios without a preferred
+>    extrapolated point estimate.
+>
+> For each policy, explain:
+>
+> - What decision it enables.
+> - What assumptions it requires.
+> - What risks it creates.
+> - What additional information would justify changing it.
+> - Which policy you would recommend given the assignment.
+>
+> Do not invent a business loss function or an acceptable error.
+>
+> 2. Backtest coverage and transportability
+>
+> Reconstruct the existing retrospective tests by segment, forecast
+> origin, target horizon and forecast lead.
+>
+> For every one of the six planning estimates, report:
+>
+> - Forecast origin and target.
+> - Forecast lead.
+> - Number of historical tests at the same lead.
+> - Number of distinct origins and target horizons.
+> - Whether the historical origins are comparable to the current
+>   forecast origin.
+> - The extent to which the tests share users or outcomes.
+> - The errors of flat, log, production and supported Market A/B
+>   alternatives where available.
+>
+> In particular, investigate the distinction between testing
+> D90 to D210 and recommending D210 to D330.
+>
+> Both are 120-day leads, but their starting ages are different.
+>
+> Determine whether aggregate RMSE is concealing materially different
+> performance at longer leads or later starting horizons.
+>
+> Do not treat overlapping backtests as independent observations.
+> Do not interpret one successful historical case as evidence of
+> reliable generalisation.
+>
+> 3. Decision sensitivity
+>
+> For each of the six planning estimates, quantify how much of the
+> uncertainty comes from:
+>
+> - Uncertainty in the starting mean.
+> - Choice of growth assumption.
+> - Extreme users.
+> - Cohort composition.
+> - Extrapolation beyond previously observed ages.
+> - Reference-market choice.
+>
+> Separate what can be measured from what cannot be identified.
+>
+> Avoid adding uncertainty components together unless the assumptions
+> needed for doing so are justified.
+>
+> Identify whether any planning estimate should remain, be downgraded
+> to a scenario, or be left unavailable.
+>
+> A decision to retain all six is acceptable if it is well defended.
+>
+> 4. Business tolerance
+>
+> Independently inspect research/recommend.py and the interpretation
+> of recommendation_tolerance.csv.
+>
+> The current calculation uses half the interval width.
+>
+> Compare this with the maximum absolute distance between the
+> recommended value and either endpoint.
+>
+> Compute both for tolerances 2, 5, 10, 15, 20 and 30 VTD.
+>
+> Explain the difference between:
+>
+> - Interval width.
+> - Distance from the recommendation.
+> - Sensitivity to assumptions.
+> - Sampling uncertainty.
+> - Predictive error.
+>
+> Check whether the summary and notebook currently imply more than
+> these calculations can support.
+>
+> Observed bootstrap intervals and planning sensitivity ranges must
+> not be interpreted as equivalent statistical objects.
+>
+> 5. Final output
+>
+> Produce a cell-level audit of the six planning estimates, a
+> comparison of the three decision policies, the relevant historical
+> evidence, any confirmed errors and your recommended action.
+>
+> Give the strongest argument against your own preferred policy.
+>
+> ------------------------------------------------------------
+> AGENT B — Cohort, sparse evidence and market transfer
+> ------------------------------------------------------------
+>
+> Your role is to investigate whether the existing data contain
+> decision-relevant evidence that has not been fully used in the
+> final recommendation.
+>
+> Do not undertake another unrestricted model search.
+>
+> 1. Cohort composition
+>
+> Distinguish mathematically and empirically between:
+>
+> A. The official cross-sectional mature-user mean.
+> B. The chained paired-increment estimate in recommend.py.
+> C. A genuinely fixed-cohort curve evaluated on the same users
+>    throughout the chosen window.
+>
+> Explain whether the current description of same-user estimates
+> is technically accurate.
+>
+> For aurora, borealis, cobalt and dune, compare the three curves at
+> meaningful horizons.
+>
+> Use fixed cohorts defined only by maturity.
+>
+> Where possible, compare both the official maturity rule and the
+> settled sensitivity rule.
+>
+> Quantify how much of the apparent curve movement is attributable
+> to changes in the eligible population and how much is attributable
+> to within-user value changes.
+>
+> Pay particular attention to aurora D120 and D180.
+>
+> Do not claim that these data identify age effects separately from
+> all calendar or cohort effects.
+>
+> Explain the implications for:
+>
+> - Describing historical mature users.
+> - Estimating the average Market C FTD user.
+> - Applying a curve to future acquisitions.
+>
+> Preserve the assignment's official observed values.
+>
+> 2. Evidence below the production threshold
+>
+> The production threshold is 500 FTDs.
+>
+> Do not lower or redefine it.
+>
+> However, investigate whether observations below 500 provide useful
+> diagnostic evidence about the assumptions behind the planning
+> estimates.
+>
+> In particular, dune has:
+>
+> - 477 mature users at D240.
+> - 183 mature users at D330.
+> - 116 mature users at D360.
+>
+> For unsupported horizons with available users, calculate:
+>
+> - Official observed mean.
+> - Mean at the last supported horizon for those same users.
+> - Paired increment to the target horizon.
+> - The increment implied by the current planning assumption.
+> - The influence of the largest positive and negative contributors.
+> - Appropriate uncertainty diagnostics.
+> - The difference between official and settled results.
+>
+> Explain whether these observations are consistent with, challenge,
+> or are too imprecise to distinguish the planning assumptions.
+>
+> Do not call them independent validation.
+> Do not promote them to supported observations.
+> Do not use future information to construct earlier predictions.
+>
+> 3. Market A and Market B
+>
+> Reassess the role of mature-market evidence in the final decision.
+>
+> The existing anchored comparison for aurora reports very similar
+> retrospective errors for Market A growth and Market C log growth.
+>
+> Investigate:
+>
+> - Whether the difference is meaningful.
+> - Whether the apparent similarity survives changes in origin,
+>   lead, cohort and influential users.
+> - Whether A/B smoothing affects the interpretation.
+> - Whether the references contain incremental information beyond
+>   Market C's own curve.
+> - Whether a supported Market A cell is a defensible eligibility
+>   condition for planning estimates.
+> - What recommendations would change if Market A were unavailable.
+> - What risks would arise if Market C behaved more like Market B.
+>
+> Only use reference cells which are observed, have at least 500
+> FTDs and have available VTD values at all required endpoints.
+>
+> Never use extrapolated reference values as evidence or truth.
+>
+> 4. Scenario construction
+>
+> Audit whether the published planning and scenario ranges include
+> the assumptions they claim to include.
+>
+> For example, aurora D210 has a planning estimate near 32, a
+> sensitivity range near 17 to 50 and a Market B scenario near 57.
+>
+> Explain whether excluding that scenario from the main range is
+> justified and how it should be communicated.
+>
+> Distinguish a central planning range from an adverse or alternative
+> stress scenario.
+>
+> Do not assign probabilities that cannot be estimated.
+>
+> 5. Final output
+>
+> Provide an evidence table by segment, the most important numerical
+> comparisons, the implications for the six planning estimates and
+> the limitations of your conclusions.
+>
+> Recommend only analyses or visualisations that materially improve
+> the final business decision.
+>
+> ------------------------------------------------------------
+> AGENT C — Independent reviewer, hiring manager and reproducibility
+> ------------------------------------------------------------
+>
+> You are the independent reviewer.
+>
+> First read the original assignment without relying on the previous
+> agents' conclusions.
+>
+> Evaluate the submitted work as if you were the hiring manager
+> reviewing a take-home assignment.
+>
+> Then read Agent A and Agent B's findings and independently verify
+> their most important numerical claims.
+>
+> 1. Assignment compliance
+>
+> Create a requirement-by-requirement audit covering all six analysis
+> requirements and all three deliverables.
+>
+> For each requirement, identify:
+>
+> - Where it is addressed.
+> - The evidence supporting it.
+> - What remains unclear or unsupported.
+> - Whether it passes, needs clarification or needs correction.
+>
+> Check all 136 cells.
+>
+> 2. Independent numerical checks
+>
+> Recompute the most consequential results from the supplied raw
+> data without calling the recommendation functions being checked.
+>
+> Verify at least:
+>
+> - Mature-user counts and observed means.
+> - The six sign-fragile observations.
+> - The six planning estimates.
+> - The longest-lead backtest coverage.
+> - The tolerance calculations.
+> - Aurora's cohort comparisons.
+> - Dune's unsupported paired increments.
+> - The Market A/B eligibility conditions.
+> - The construction of planning and scenario ranges.
+>
+> Check for leakage, incorrect denominators, accidental selection of
+> favourable evidence, inappropriate claims of independence and
+> inconsistent definitions across files.
+>
+> 3. Business interpretation
+>
+> Assume you are a business stakeholder receiving this analysis.
+>
+> Can you determine:
+>
+> - Which numbers can be used directly?
+> - Which numbers depend on explicit assumptions?
+> - Which numbers are historical observations only?
+> - Which numbers should not be used?
+> - What could materially change each decision?
+> - When the analysis should be refreshed?
+>
+> Identify misleading wording, false precision and conclusions that
+> are stronger than the evidence.
+>
+> Challenge the usefulness of extremely wide ranges.
+>
+> Explain whether a range adds information or merely creates the
+> appearance of completeness.
+>
+> 4. Reproducibility and submission audit
+>
+> Inspect the actual dependencies of notebooks/market_c_ltv.ipynb.
+>
+> Determine whether the notebook can be executed from the three
+> deliverables alone.
+>
+> Identify all required scripts, data files, precomputed CSVs,
+> environment files and commands.
+>
+> Distinguish:
+>
+> - Re-executing the final notebook using saved results.
+> - Rebuilding the recommendation table.
+> - Reproducing the underlying research results from raw inputs.
+>
+> Test the intended submission from a clean temporary directory.
+>
+> Separately test what happens when precomputed results are absent.
+>
+> Check that the final summary renders to no more than two readable
+> pages, including tables.
+>
+> Review whether the repository contains obsolete notebooks or
+> intermediate results that could confuse an evaluator.
+>
+> Do not delete historical research.
+>
+> 5. Adversarial interview
+>
+> Write the ten strongest technical and business questions that a
+> skeptical interviewer could ask about this work.
+>
+> For each question, provide:
+>
+> - Why the concern is legitimate.
+> - The strongest evidence-based answer.
+> - What remains unknown.
+> - Whether the submission should be changed before the interview.
+>
+> 6. Final output
+>
+> Rank confirmed issues by severity:
+>
+> - Submission blocker.
+> - Material analytical weakness.
+> - Communication issue.
+> - Optional improvement.
+>
+> Give file names and line numbers wherever possible.
+>
+> Do not simply endorse the earlier agents' conclusions.
+>
+> ------------------------------------------------------------
+> RULES FOR ALL AGENTS
+> ------------------------------------------------------------
+>
+> Use only the supplied data.
+>
+> Follow AGENTS.md, OBJECTIVE.md and PROTOCOL.md.
+>
+> The official maturity rule is days_observed >= n.
+>
+> Keep the 13-day settled definition as the established sensitivity
+> and backtest convention.
+>
+> Do not silently remove, cap or alter extreme users.
+>
+> Do not interpret VTD changes as betting volume, deposits,
+> withdrawals, engagement or cash-outs.
+>
+> Do not change the frozen validation rules.
+>
+> Do not select thresholds by looking for more attractive results.
+>
+> Distinguish established observations, hypotheses, assumptions and
+> business judgements.
+>
+> Distinguish a retrospective diagnostic from a genuinely new
+> predictive experiment.
+>
+> Use existing experiments wherever possible.
+>
+> If a genuinely new candidate is proposed, explain:
+>
+> - What existing recommendation it could change.
+> - Why previous experiments do not answer the question.
+> - The exact estimator and assumptions.
+> - The baseline.
+> - The failure criterion.
+> - Whether sufficient information exists to evaluate it.
+>
+> Register any new candidate in experiments.md before running it,
+> and follow the existing amendment procedure.
+>
+> No unrestricted model competition.
+>
+> All agents should write separate scripts, findings and results.
+> Avoid concurrent edits to shared deliverables.
+>
+> Use uv, fixed random seeds and reproducible commands.
+>
+> Do not publish anything or modify the supplied data.
+>
+> ------------------------------------------------------------
+> LEAD AGENT — SYNTHESIS AND IMPLEMENTATION
+> ------------------------------------------------------------
+>
+> After receiving the three reports, independently verify the most
+> important findings.
+>
+> Do not decide by majority vote.
+>
+> Resolve disagreements using the assignment, the estimand,
+> the quality of evidence and the consequences of the decision.
+>
+> For each substantive finding, state:
+>
+> - What was discovered.
+> - Whether it changes a number, a status, an assumption or wording.
+> - What action you took.
+> - Why that action is justified.
+>
+> Then implement the necessary improvements.
+>
+> 1. Recommendation
+>
+> Reconsider all six planning estimates individually.
+>
+> Retain, downgrade or remove them according to the evidence.
+>
+> Do not force a change.
+>
+> Keep the distinction between observed evidence, conditional
+> planning estimates, historical reports, scenarios and unavailable
+> values explicit.
+>
+> Ensure every cell has a defensible reason.
+>
+> Reconcile the objective, protocol, recommendation code and
+> documentation without rewriting historical validation outcomes.
+>
+> 2. Final notebook
+>
+> Make notebooks/market_c_ltv.ipynb a coherent, self-contained
+> analytical narrative for an evaluator.
+>
+> Prioritise the assignment's six questions.
+>
+> Include only visualisations that improve understanding or affect
+> a decision.
+>
+> Consider:
+>
+> - A segment-by-horizon support and recommendation map.
+> - Observed curves with uncertainty and conditional extensions.
+> - A cohort-composition comparison.
+> - A forecast-lead and backtest-coverage diagnostic.
+> - A comparison of Market C growth and supported reference growth.
+> - An extreme-user sensitivity comparison.
+>
+> Do not include every research experiment in the final notebook.
+>
+> Keep the main recommendation visible before the technical details.
+>
+> 3. Written summary
+>
+> Revise docs/SUMMARY.md for a business reader.
+>
+> Use at most two rendered pages.
+>
+> Include:
+>
+> - The recommendation by segment.
+> - Which horizons can be used and for what purpose.
+> - The assumptions behind conditional estimates.
+> - The most consequential risks.
+> - Why Market A/B were or were not used.
+> - What would cause the recommendation to change.
+> - Practical refresh and monitoring guidance.
+>
+> Avoid technical detail that does not affect a decision.
+>
+> Do not present sensitivity ranges as forecast probabilities.
+>
+> Generate and inspect a readable PDF version.
+>
+> 4. Submission package
+>
+> Prepare a concise README with:
+>
+> - What the assignment asks.
+> - Which files to read first.
+> - Environment setup.
+> - Expected data locations.
+> - Exact reproduction commands.
+> - Dependencies on precomputed results.
+> - Where to find the final recommendation table.
+> - Which files belong to historical research.
+>
+> Provide a minimal submission manifest or submission directory
+> containing everything needed for the evaluator to reproduce the
+> final work, without including the supplied data.
+>
+> Preserve the original research repository.
+>
+> 5. Verification
+>
+> Run the existing acceptance suite and add regression tests for
+> confirmed issues.
+>
+> Verify the final notebook from a clean kernel.
+>
+> Verify the intended submission in a clean temporary directory.
+>
+> Where possible, rebuild the necessary research outputs from raw
+> inputs and compare them with the submitted outputs.
+>
+> Verify that the summary and notebook agree with recommendation.csv.
+>
+> Render the summary and verify the actual page count.
+>
+> Update docs/AI_PROMPTS.md with this round's prompts, delegated
+> prompts, checks, corrections and rejected suggestions.
+>
+> Do not commit until all required tests pass.
+> Do not push or publish anything.
+>
+> ------------------------------------------------------------
+> FINAL RESPONSE
+> ------------------------------------------------------------
+>
+> Answer the following clearly and concisely.
+>
+> 1. What were the strongest weaknesses in the previous submission?
+>
+> 2. Which of the six planning estimates survived the review, and
+>    what specific evidence supports each one?
+>
+> 3. Did the cohort and below-threshold observations materially
+>    change our conclusions?
+>
+> 4. Is the role of Market A and Market B now defensible?
+>
+> 5. Were any uncertainty or tolerance calculations misleading?
+>
+> 6. What has changed in the recommendation table, notebook and
+>    summary?
+>
+> 7. Can an evaluator reproduce the submitted analysis from a clean
+>    environment? What still depends on saved results?
+>
+> 8. What are the five hardest interview questions I should prepare
+>    for?
+>
+> 9. What remains fundamentally unknowable with the supplied data?
+>
+> 10. Is there any further analysis that would materially improve
+>     this assignment? If not, say so and stop.
+>
+> Give the final submission file list, verification results and any
+> remaining limitations.
+>
+> The goal is a submission that a skeptical senior data scientist
+> can inspect, reproduce and defend, while a business stakeholder
+> can understand and use.
+
+**Delegation:** three agents. Each received its own section of the prompt above, word for word, plus the instructions below. C started after A and B reported.
+
+### Final review A: decisions and extrapolation
+
+> You are Agent A in the final review of a take-home assignment at <project>. Work directly; do not delegate.
+>
+> Your full brief, in the user's own words, is <scratch>/round6/brief_A.md. Read it first and answer every numbered item in it, including the rules at the end. Another agent covers cohorts, sparse evidence and market transfer; do not coordinate with it.
+>
+> Read before analysing: docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, OBJECTIVE.md, PROTOCOL.md (sections 10 and 11), experiments.md, note.md, docs/SUMMARY.md, notebooks/market_c_ltv.ipynb (text cells), research/recommend.py, validation.py, models.py, backtest.py, agent_b.py (experiment X1), and results/recommendation.csv, recommendation_tolerance.csv, e1_cells.csv, x1_anchored.csv.
+>
+> Facts to save you time (verify what you rely on):
+> - The 37 backtest tests are in results/e1_cells.csv with segment, days_back, base, horizon and lead. They use settled users (days_observed >= n + 13); recommendations use official users (days_observed >= n).
+> - The six planning estimates are aurora D210 and D240 (from D180) and dune D240, D270, D300, D330 (from D210). Their value is the official last mean plus k*ln(h/last), with k fitted from D7 to the last horizon on the same users.
+> - The longest tested leads, 100 and 120 days, are in LEAD in recommend.py. Check whether lead there is measured the same way as for the six estimates, and whether "100 days" for aurora matches the actual horizon gaps.
+>
+> Report for each estimate the tests at the same lead, and separately those at the same or later starting age. Where nothing comparable exists, say so plainly. Show errors cell by cell for the long leads, not only as an RMSE.
+>
+> Constraints: no new forecasting candidate and no change to the frozen rules. Do not edit existing files, use git, install packages or publish anything. Write only research/final_review_a.py, research/final_review_a_findings.md and results/review_a_*.csv. Scratch work goes in <scratch>/round6/A/. Seed everything, run from the project root with `uv run python`, keep each script under a minute and use at most 3 processes.
+>
+> Final reply, concise but complete: the table for the six estimates with a verdict on each; the three policies compared and your choice; the tolerance table computed both ways; confirmed errors with file and line; the strongest argument against your own choice; what can't be determined.
+
+### Final review B: cohorts, sparse data, transfer
+
+> You are Agent B in the final review of a take-home assignment at <project>. Work directly; do not delegate.
+>
+> Your full brief, in the user's own words, is <scratch>/round6/brief_B.md. Read it first and answer every numbered item in it, including the rules at the end. Another agent covers decision policy, backtest coverage and tolerance; do not coordinate with it.
+>
+> Read before analysing: docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, AGENTS.md, PROTOCOL.md (sections 10 and 11), experiments.md (E4, E6, X1-X3 and the behavioural section), note.md, docs/SUMMARY.md, notebooks/market_c_ltv.ipynb (text cells), research/recommend.py, validation.py, agent_b.py, agent_b_findings.md, behaviour_estimators_findings.md, and results/recommendation.csv, x1_anchored.csv, e4_cohort.csv.
+>
+> Points to settle precisely:
+> - recommend.py's `same_user_steps` adds, for each interval, the mean change among users mature at that interval's end. The users therefore differ between steps. The summary and notebook call this "following the same users". Say whether that is accurate and give exact replacement wording.
+> - For a fixed cohort, use users mature at the window's end and compute their mean at every earlier horizon. Decompose the movement of the official curve between two horizons into change within the same users and change in who is eligible, with an identity that sums exactly, and check it numerically.
+> - Dune below 500 users: report the paired change since D210 at D240, D270, D300, D330 and D360 under both maturity rules, with intervals, the largest positive and negative contributors, and the result without each. State what the planning assumption implies for the same interval and whether the data can tell it apart from no growth, Market A's growth, Market B's growth and a straight line.
+> - Aurora: no users reach D210, so say what, if anything, below-threshold data can tell us there.
+> - Market A versus log growth: compare errors by origin and lead, then without the most influential users. Judge whether needing a supported Market A cell does any real work as an eligibility rule.
+>
+> Constraints: no new forecasting candidate, no change to the 500 threshold or the frozen rules, and no A/B cell that is extrapolated, has fewer than 500 FTDs or lacks a value. Do not edit existing files, use git, install packages or publish anything. Write only research/final_review_b.py, research/final_review_b_findings.md and results/review_b_*.csv. Scratch work goes in <scratch>/round6/B/. Seed everything, run from the project root with `uv run python`, keep each script under a minute and use at most 3 processes.
+>
+> Final reply, concise but complete: the evidence table by segment; the cohort decomposition for aurora D120 and D180; the dune table; the verdict on Market A's and B's role; whether the ranges include what they claim, with a recommended way to show Market B for aurora; what this means for each planning estimate; which charts are worth adding; and the limits of your conclusions.
+
+### Final review C: hiring manager and reproducibility
+
+> You are Agent C, the independent reviewer of a take-home assignment at <project>. Work directly; do not delegate.
+>
+> Your full brief, in the user's own words, is <scratch>/round6/brief_C.md. Read it first and answer every numbered item in it, including the rules at the end.
+>
+> Order matters. First read docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md, then the three deliverables (notebooks/market_c_ltv.ipynb, docs/SUMMARY.md, docs/AI_PROMPTS.md) and results/recommendation.csv, and write down your own judgement as a hiring manager. Only then read AGENTS.md, OBJECTIVE.md, PROTOCOL.md, experiments.md, research/recommend.py, and the two reports to challenge: research/final_review_a_findings.md and research/final_review_b_findings.md (tables in results/review_a_*.csv and results/review_b_*.csv).
+>
+> The two agents disagree. A would turn all six planning estimates (aurora D210, D240; dune D240, D270, D300, D330) into scenarios. B would keep all six with warnings. Give your own verdict on each of the six with its strongest reason, and say whether the evidence separates them from one another. Don't split the difference for its own sake.
+>
+> Numerical checks: write your own code from the raw parquet files and don't call functions in research/. Include the checks in your brief, plus these from A and B:
+> - aurora's past error is 3.8 for growth but about 11.0 for the full value;
+> - the recommended growth rate (one fixed group) differs from the backtested one (chained steps);
+> - the settled backtest starting aurora at D150 would give a lower value than the official start at D180;
+> - dune's result depends on user_07420;
+> - "following the same users" is not what the 25.1 for aurora measures;
+> - planning ranges and scenario ranges use different rules.
+>
+> Reproducibility: copy with `git clone` or cp into <scratch>/round6/C/ and test there. Never modify or run the notebook in place in the project. Test at least: (1) the three deliverables alone; (2) the notebook with its real dependencies and saved results; (3) the same without results/*.csv, then the shortest command sequence that rebuilds what it needs from raw data; (4) which files that minimal package needs. The data folder is ignored by git, so copy data/ separately. List exact commands and errors. Run independent checks in parallel (at most 3 processes) and keep each script under about a minute.
+>
+> Summary length: render with `uv run --with pymupdf python <scratch>/pdf.py docs/SUMMARY.md <your scratch folder>/summary.pdf`. It prints the page count and saves page images beside the PDF. Look at the pages and judge readability.
+>
+> For the ten interview questions, aim for what a sceptical senior data scientist would really ask, with numbers in the answers.
+>
+> Constraints: no new forecasting candidate and no change to the frozen rules. Do not edit existing files, commit, install packages into the project or publish anything. Write only research/final_review_c.py, research/final_review_c_findings.md and results/review_c_*.csv in the project.
+>
+> Final reply, concise but complete: issues ranked as submission blocker, material analytical weakness, communication issue or optional improvement, with file and line; your verdict on each of the six estimates; the compliance table; which of A's and B's claims you confirmed or rejected; the minimal file list and commands for reproduction; the ten questions in one line each (full answers in the findings file); and what you could not check.
+
+**Output used:** `research/recommend.py`, `results/recommendation.csv`, the final notebook and summary, `README.md`, and the agents' findings in `research/final_review_*_findings.md`.
+
+**Checks**
+- The lead recomputed from the raw file: A's error figures, B's dune and aurora groups, and C's D240 argument and refresh dates.
+- C rebuilt all 136 counts, means and statuses with its own code.
+- The submission folder was run from a clean directory, with and without saved results.
+
+**Corrected**
+- Six planning estimates withdrawn; the reasons are in `note.md`.
+- The growth rate, tolerance measure and range rule.
+- Four misleading statements in the summary and notebook.
+
+**Suggestions not followed**
+- B: keep all six estimates with warnings.
+- C: add a `just` recipe as the evaluator's main route. The README uses plain `uv` commands, so `just` isn't needed.

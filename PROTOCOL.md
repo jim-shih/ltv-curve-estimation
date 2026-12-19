@@ -218,13 +218,14 @@ These were written after seeing the results. They decide what is useful for plan
 | Observed | 500 users with `days_observed >= n`, and the mean keeps its sign without its most influential user | Official mean |
 | Observed, one user sets the sign | 500 users, but the sign flips without one | None; official mean reported |
 | Observed, low support | 100-499 users, at least 95% of the segment mature, sign stable. Describes existing users only | None; official mean reported |
-| Planning estimate | Aurora and dune: official last mean plus log growth, where a supported Market A cell exists and the lead is no longer than tested | Yes, conditional |
-| Scenario range | Some evidence, but the level or growth can't be settled | None; range only |
+| Scenario range | Some evidence, but the level or growth can't be settled | None; named cases and a range |
 | Unavailable | None of the above | None; reason stated |
 
+- **Nothing beyond the data gets a recommended value**, because no growth model was adopted. This agrees with section 10 and with criterion 6 in `OBJECTIVE.md`.
+- **One range rule for every scenario.** `case_low` and `case_high` span the named cases. `range_low` and `range_high` add the cell's own interval and the starting interval. Neither has a probability.
+- **The slowing case uses chained steps**, the same rate the backtest scored.
+- **Market A or B** enters only as a named case, from observed cells with 500 FTDs. Cases for aurora and dune stop at the longest tested lead unless a supported reference goes further.
 - The 13-day settled rule is a sensitivity. It stays inside the backtests, which were frozen with it.
-- **Ranges.** Observed cells carry a 90% bootstrap interval. Planning estimates carry a sensitivity range: the starting interval plus the larger of log and Market A growth. Scenario ranges span the cases plus sampling error. Only the first is a statistical interval.
-- **Choice of log growth.** It failed the frozen adoption rules overall. Its use for aurora and dune is a retrospective judgement.
 
 ## Amendment log
 
@@ -251,3 +252,6 @@ These were written after seeing the results. They decide what is useful for plan
 | 2026-12-19 | Section 11: ember D7-D60 becomes low-support history, with no recommended value | Reviewer: covering today's users says nothing about future ones |
 | 2026-12-19 | Section 11: scenario ranges now include sampling error | Independent validator: 13 of 14 checkable ranges were narrower than the cell's own 90% interval |
 | 2026-12-19 | Behavioural features: none adopted, no extra experiment run | They predict activity and size of movement, not the mean |
+| 2026-12-19 | Section 11: the status "Planning estimate" is withdrawn. Its six values become scenarios | Final review: no past test starts as late as these, aurora's growth is not identified, and dune's level is contradicted by users already past D240 |
+| 2026-12-19 | The slowing case uses chained steps, not one fixed group | Final review: the rate shown was not the rate tested. Values move by 0.5 or less |
+| 2026-12-19 | Tolerance counts distance to the farthest end of the interval, for observed values only | Final review: half-width understates it, and sensitivity ranges were mixed in |

@@ -1,7 +1,7 @@
-tolerance_vtd,observed,planning
-2,6,0
-5,16,0
-10,22,0
-15,34,0
-20,36,2
-30,37,6
+tolerance_vtd,farthest_end_within,half_width_within,recommended_values
+2,4,6,37
+5,16,16,37
+10,22,22,37
+15,32,34,37
+20,35,36,37
+30,37,37,37

@@ -1,0 +1,20 @@
+removed,segment,horizon,status,new_status,recommended,new_recommended,low,high,new_low,new_high
+without A,aurora,210,Planning estimate,Scenario range,31.9781,,17.0891,50.0591,17.0891,71.3191
+without A,aurora,240,Planning estimate,Scenario range,33.0758,,17.0891,56.8691,17.0891,53.8572
+without A,borealis,240,Scenario range,Unavailable,,,-55.1494,48.7229,,
+without A,borealis,270,Scenario range,Unavailable,,,-55.1494,64.8329,,
+without A,dune,240,Planning estimate,Scenario range,43.6399,,20.1082,70.9795,11.1339,76.0395
+without A,dune,270,Planning estimate,Scenario range,44.6039,,20.1082,71.4163,-14.6306,102.9619
+without A,dune,300,Planning estimate,Scenario range,45.4661,,20.1082,72.2786,-13.4177,100.1949
+without A,dune,330,Planning estimate,Scenario range,46.2462,,20.1082,73.0586,-16.9788,120.3306
+without A,ember,90,Scenario range,Scenario range,,,-12.0514,9.7200,-12.0514,8.4400
+without A,ember,120,Scenario range,Scenario range,,,-16.0062,12.7300,-16.0062,11.6826
+without A,ember,210,Scenario range,Scenario range,,,-16.0062,19.7700,-16.0062,17.9626
+without A,ember,240,Scenario range,Scenario range,,,-16.0062,21.4100,-16.0062,19.3326
+without B,ember,150,Scenario range,Scenario range,,,-16.0062,15.8326,-16.0062,15.0100
+without B,ember,180,Scenario range,Scenario range,,,-16.0062,17.9626,-16.0062,17.5700
+without B,ember,270,Scenario range,Scenario range,,,-16.0062,23.3126,-16.0062,23.1500
+without B,ember,300,Scenario range,Scenario range,,,-16.0062,26.3726,-16.0062,23.1500
+without B,ember,330,Scenario range,Scenario range,,,-16.0062,30.8226,-16.0062,23.1500
+without B,ember,360,Scenario range,Scenario range,,,-16.0062,32.0426,-16.0062,23.1500
+requirement for a Market A cell,aurora,270,Scenario range,Planning estimate,,34.0441,17.0891,58.4863,,

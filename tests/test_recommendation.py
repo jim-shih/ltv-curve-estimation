@@ -35,11 +35,39 @@ def test_supported_cells_are_observed_and_only_those(t):
     assert t.filter(pl.col("status") == rc.STATUS[2])["official_n"].is_between(100, 499).all()
 
 
-def test_planning_estimates_stay_within_the_tested_lead(t):
-    tested = dict(pl.read_csv(ROOT / "results/e1_cells.csv").group_by("segment").agg(pl.col("lead").max()).rows())
-    last = dict(t.filter(pl.col("meets_500")).group_by("segment").agg(pl.col("horizon").max()).rows())
+def test_no_value_is_recommended_beyond_the_data(t):
+    """Final review: no model passed the frozen rules, so nothing unobserved carries a recommended value."""
+    assert (t["recommended"].is_not_null() == (t["status"] == rc.STATUS[0])).all()
+    assert t.filter(pl.col("recommended").is_not_null())["official_n"].min() >= 500
+
+
+def test_growth_cases_use_the_backtested_rate(t):
+    """The slowing case must use chained steps, the rate that models.py tested, not a different estimator."""
+    for s, b in (("aurora", 180), ("dune", 210)):
+        d = raw(s)
+        g = sum((m[f"vtd_d{h}"] - m[f"vtd_d{p}"]).mean() for p, h in zip(HORIZONS, HORIZONS[1:]) if h <= b for m in [d.filter(pl.col("days_observed") >= h)])
+        r = t.filter((pl.col("segment") == s) & (pl.col("horizon") == b + 30)).row(0, named=True)
+        assert r["if_slowing"] - r["if_flat"] == pytest.approx(g * np.log((b + 30) / b) / np.log(b / 7))
+
+
+def test_scenario_cases_include_every_supported_reference(t):
     for r in t.filter(pl.col("status") == rc.STATUS[3]).to_dicts():
-        assert r["horizon"] - last[r["segment"]] <= tested[r["segment"]] and r["if_grows_like_A"] is not None
+        for c in ("if_flat", "if_slowing", "if_straight", "if_grows_like_A", "if_grows_like_B"):
+            if r[c] is not None and r["segment"] in rc.LEAD:
+                assert r["case_low"] - 1e-9 <= r[c] <= r["case_high"] + 1e-9
+
+
+def test_tolerance_uses_distance_from_the_recommended_value(t):
+    o = t.filter(pl.col("status") == rc.STATUS[0])
+    far = [max(r["range_high"] - r["recommended"], r["recommended"] - r["range_low"]) for r in o.to_dicts()]
+    for r in rc.tolerance(t).to_dicts():
+        assert r["farthest_end_within"] == sum(x <= r["tolerance_vtd"] for x in far)
+
+
+def test_removing_a_reference_curve_does_not_crash(monkeypatch):
+    real = rc.load_ref
+    monkeypatch.setattr(rc, "load_ref", lambda: real().filter(pl.col("segment") != "fjord"))
+    assert rc.recommend().height == 136
 
 
 def test_usable_values_are_the_official_mean(t):
@@ -47,10 +75,9 @@ def test_usable_values_are_the_official_mean(t):
     assert (o["recommended"] == o["official_mean"]).all() and not o["one_user_flips_sign"].any()
 
 
-def test_only_observed_and_planning_cells_carry_a_recommended_value(t):
+def test_every_range_is_labelled_and_ordered(t):
     has = t["recommended"].is_not_null()
-    assert (has == t["status"].is_in([rc.STATUS[0], rc.STATUS[3]])).all()
-    assert ((t["status"] == rc.STATUS[5]) == t["range_low"].is_null()).all() and (t["range_type"].is_null() == t["range_low"].is_null()).all()
+    assert ((t["status"] == rc.STATUS[4]) == t["range_low"].is_null()).all() and (t["range_type"].is_null() == t["range_low"].is_null()).all()
     r = t.filter(pl.col("range_low").is_not_null())
     assert (r["range_low"] <= r["range_high"]).all()
     v = t.filter(has)
@@ -58,7 +85,7 @@ def test_only_observed_and_planning_cells_carry_a_recommended_value(t):
 
 
 def test_ranges_include_sampling_error(t):
-    for r in t.filter(pl.col("range_low").is_not_null() & pl.col("lo90").is_not_null() & (pl.col("status") == rc.STATUS[4])).to_dicts():
+    for r in t.filter(pl.col("range_low").is_not_null() & pl.col("lo90").is_not_null() & (pl.col("status") == rc.STATUS[3])).to_dicts():
         assert r["range_low"] <= r["lo90"] and r["range_high"] >= r["hi90"], (r["segment"], r["horizon"])
 
 

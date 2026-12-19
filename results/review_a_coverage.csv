@@ -1,0 +1,7 @@
+segment,origin,target,lead,recommended,tests_same_lead,origins_same_lead,distinct_origins,distinct_targets,tests_same_or_later_origin,tests_same_lead_and_origin,oldest_origin_tested,latest_target_tested,days_past_latest_tested_target,errors_by_test,log_closer_than_flat,rmse_flat,rmse_log,rmse_linear,rmse_production,rmse_market_A,rmse_market_B
+aurora,180,210,30,31.9781,3,"D60, D90, D120",3,3,0,0,120,150,60,"D60-D90: log -1.3, flat -5.6; D90-D120: log -0.1, flat -2.6; D120-D150: log -0.1, flat -2.0",3,3.7663,0.7551,5.9185,25.3758,1.8537,16.6586
+aurora,180,240,60,33.0758,2,"D60, D90",2,2,0,0,120,150,90,"D60-D120: log -3.1, flat -10.5; D90-D150: log +0.2, flat -4.3",2,8.0061,2.2199,13.7841,28.7806,4.3029,28.8974
+dune,210,240,30,43.6399,4,"D90, D120, D150, D180",4,4,0,0,180,210,30,"D90-D120: log +0.7, flat -1.0; D120-D150: log +1.5, flat +0.2; D150-D180: log -1.3, flat -2.2; D180-D210: log -7.8, flat -8.6",3,4.4670,4.0460,4.3349,5.3717,4.2698,5.6144
+dune,210,270,60,44.6039,3,"D90, D120, D150",3,3,0,0,180,210,60,"D90-D150: log +2.4, flat -0.7; D120-D180: log +0.3, flat -2.1; D150-D210: log -9.3, flat -10.9",2,6.4278,5.5616,7.7089,7.6285,5.4669,10.8150
+dune,210,300,90,45.4661,2,"D90, D120",2,2,0,0,180,210,90,"D90-D180: log +1.3, flat -3.0; D120-D210: log -7.6, flat -10.9",2,7.9642,5.4820,9.9778,8.9976,4.9032,14.3085
+dune,210,330,120,46.2462,1,D90,1,1,0,0,180,210,120,"D90-D210: log -6.5, flat -11.7",1,11.6680,6.4922,10.8875,7.9282,3.4580,15.4320

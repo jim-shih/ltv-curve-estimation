@@ -247,7 +247,7 @@ The production curve is kept in the table as a baseline.
 
 # Final phase: behaviour and decision quality
 
-2026-12-19. Final notebook: `notebooks/market_c_ltv.ipynb`. Summary: `docs/SUMMARY.md`.
+2026-12-19. **The six planning values here were later withdrawn; see the final decision review below.**
 
 ## In plain words
 
@@ -296,4 +296,39 @@ The production curve is kept in the table as a baseline.
 
 ## Objective criteria that changed
 
-Criterion 6 in `OBJECTIVE.md` asked every non-observed value to pass the adoption rules. The six planning estimates don't. They are kept as practical judgement, labelled as not validated, following the reviewer's later instruction.
+Criterion 6 in `OBJECTIVE.md` asked every non-observed value to pass the adoption rules. The six planning estimates didn't. **The final decision review withdrew them, so the criterion is now met.**
+
+---
+
+# Final decision review
+
+2026-12-19. Current values: `results/recommendation.csv`.
+
+## What was found and done
+
+| Finding | Type of change | Action | Why |
+|---|---|---|---|
+| No past test starts as late as any of the six planning estimates | Status | All six became scenarios | "Within the tested lead" ignored the starting age |
+| Dune users already at D240 average 36.2; the plan said 43.6 | Status | Scenario; fact added to the summary | The other 166 users would each need +10 VTD; slowing growth implies +1 |
+| Aurora D240 is 33 or 43 under two equally accurate assumptions | Status | Scenario | The number was a choice, not evidence |
+| The growth rate shown was not the one tested | Number (up to 0.5) | Code and test fixed | Evidence must match what it supports |
+| "3.8 against 7.2" is error in growth, not in the value (11.0 against 13.8) | Wording | Corrected | It implied too much precision |
+| "Following the same users" was wrong for 25.1 | Wording, new chart | Now "chained steps"; fixed group shown too | The users differ at each step |
+| Tolerance used half-width and mixed two kinds of range | Number | Farthest end, observed values only | Intervals are lopsided |
+| The whole production method, not its straight line, overshot by 22 | Wording | Corrected; the line alone overshot by 5 | Wrong attribution |
+| Market A fitted no better than Market C's own curve, and other segments fitted as well | Assumption | Eligibility rule removed; A is a case only | It added no measurable information |
+| Planning ranges left out Market B and the cell's own interval | Number | One rule for every scenario | Same claim, same construction |
+| The notebook couldn't run from the three deliverables | Packaging | README, file list and package command | An evaluator must be able to run it |
+
+## Where the agents disagreed
+- **A** would withdraw all six, because of test coverage. **B** would keep all six with warnings. **C** would withdraw all six, because of the starting levels.
+- **Decision: withdraw.** C's dune evidence decided it: the published number disagreed with people already observed. In aurora nothing observed supports any growth rate past D200.
+- **Best argument against:** in dune, every modest growth case lies within about 4 VTD, so a single number would be convenient. The named cases keep that information without implying it was tested.
+
+## Rejected suggestions
+- Keep dune D270 and D300 only. Growth fits there, but the level problem is the same.
+- Drop the wide ranges altogether. They stay in the table, and the summary calls them undetermined.
+- Delete old notebooks. They are history; the README and `results/README.md` label them.
+
+## Interview preparation
+Ten questions with full answers are in `research/final_review_c_findings.md`. They were written before the six values were withdrawn.

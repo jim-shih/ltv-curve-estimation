@@ -1,0 +1,17 @@
+segment,market,last_supported,supported_cells,observed_under_500
+aurora,A,240,13,0
+aurora,B,210,12,0
+dune,A,360,17,0
+dune,B,360,17,0
+borealis,A,270,14,0
+borealis,B,,0,5
+cobalt,A,60,7,0
+cobalt,B,,0,0
+ember,A,360,17,0
+ember,B,360,17,0
+fjord,A,,0,0
+fjord,B,360,17,0
+grove,A,,0,9
+grove,B,,0,0
+harbor,A,,0,17
+harbor,B,270,14,0

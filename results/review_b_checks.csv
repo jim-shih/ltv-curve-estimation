@@ -1,0 +1,29 @@
+check,n,value,lo90,hi90,user_removed
+aurora D120-D150 change,1444,2.8082,0.6338,5.1422,
+aurora D120-D150 change without one user,1443,1.8230,0.1585,3.5357,user_10026
+aurora D150-D180 change,615,1.9485,-10.5205,13.5320,
+aurora D150-D180 change without one user,614,8.0368,1.4946,16.7359,user_02816
+dune D180-D210 change,643,7.9435,0.7607,19.3162,
+dune D180-D210 change without one user,642,2.0989,0.2146,4.4486,user_07420
+dune D210: mean,643,42.5471,20.9022,66.2231,
+dune D210: log slope k,643,8.1841,3.8778,13.1623,
+dune D210: planning value at D330,643,46.2462,21.9042,72.9262,
+dune D210 without user_07420: mean,642,31.6934,16.0863,48.2965,user_07420
+dune D210 without user_07420: log slope k,642,6.3569,3.0502,10.3244,user_07420
+dune D210 without user_07420: planning value at D330,642,34.5666,17.8713,51.2535,user_07420
+"aurora D30 mean, under 120 days old minus 120 or older",3043,-9.7627,-18.6486,-2.4683,
+"aurora D30, same gap with the top user of each group left out",3042,-5.1351,,,
+"aurora D60 mean, under 120 days old minus 120 or older",1607,-18.1671,-33.1149,-4.4486,
+"aurora D60, same gap with the top user of each group left out",1606,-9.1500,,,
+"borealis D30 mean, under 120 days old minus 120 or older",2249,-1.9380,-6.1919,1.8788,
+"borealis D30, same gap with the top user of each group left out",2248,-1.0644,,,
+"borealis D60 mean, under 120 days old minus 120 or older",1075,15.8274,-3.5967,44.3432,
+"borealis D60, same gap with the top user of each group left out",1074,0.0314,,,
+"cobalt D30 mean, under 120 days old minus 120 or older",560,-10.8347,-18.9202,-3.9298,
+"cobalt D30, same gap with the top user of each group left out",559,-6.6748,,,
+"cobalt D60 mean, under 120 days old minus 120 or older",351,-7.1014,-18.9473,5.0684,
+"cobalt D60, same gap with the top user of each group left out",350,-8.8779,,,
+"dune D30 mean, under 120 days old minus 120 or older",57,-41.9269,-89.7520,-6.9846,
+"dune D30, same gap with the top user of each group left out",56,-13.9208,,,
+"dune D60 mean, under 120 days old minus 120 or older",42,-44.5679,-99.4503,-1.9334,
+"dune D60, same gap with the top user of each group left out",41,-12.3854,,,

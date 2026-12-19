@@ -1,0 +1,7 @@
+tolerance_vtd,observed_half,observed_half_and_one_user,observed_far,observed_far_and_one_user,planning_half,planning_far
+2,6,6,4,4,0,0
+5,16,16,16,16,0,0
+10,22,22,22,22,0,0
+15,34,34,32,32,0,0
+20,36,36,35,35,2,1
+30,37,37,37,37,6,6

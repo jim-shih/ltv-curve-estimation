@@ -116,3 +116,24 @@ Three agents: A audited compliance, B ran X1 and X2, C ran X3. The lead recomput
 **Unregistered checks, disclosed.** The same-user dune growth (B and C) and log curves restarted from the official last horizon (lead). Both were seen before the final choice.
 
 **Why it stopped.** All three permitted experiments are used, and the open questions are decisions or missing data.
+
+---
+
+# Behavioural feature investigation (retrospective)
+
+Written before any agent ran. All Market C data has been inspected before, so nothing here is new independent validation. Frozen rules stay as they are.
+
+| | Hypothesis (proposed by the researcher) | What it implies in the data | Rejected if |
+|---|---|---|---|
+| B1 | Users with larger early value movements follow different paths | Early absolute VTD predicts later absolute change, and possibly later mean change | No relation among users who share the same early-activity status |
+| B2 | Some users contribute steadily, others in rare large events | Users differ in how often value changes and how concentrated it is, beyond chance | The spread matches one common process with heavy-tailed amounts |
+| B3 | Large gains and large losses come from different processes | Their frequency, timing, or early signs differ | Early features predict both tails alike |
+| B4 | High-value users persist differently | Early magnitude predicts later change frequency | No relation beyond early frequency |
+| B5 | User mix explains segment and cohort differences | Reweighting to a common mix shrinks the differences | Differences remain after reweighting |
+
+**Limits.** Horizons are 6 to 30 days apart, so a "change" means at least one net change in an interval. VTD is not betting volume, a negative value is not a cash-out, and a change is not a measure of engagement.
+
+**Rules**
+- A feature uses values up to its cutoff only. Outcomes start after it. Users must be mature for the whole window.
+- "New" information means beyond early VTD and the existing D7-D30 change split (E3).
+- Agents A and B explore and assess feasibility. At most three experiments (F1-F3) may follow, registered after that.

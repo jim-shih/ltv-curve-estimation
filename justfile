@@ -27,3 +27,7 @@ explore: setup check-data
 # Execute the final notebook top to bottom, in place (created after the research review)
 run: setup check-data
     uv run jupyter nbconvert --to notebook --execute --inplace {{notebook}}
+
+# Run the acceptance suite
+test: setup check-data
+    uv run pytest -q tests

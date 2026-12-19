@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: exploration complete 2026-12-19, waiting at the research review checkpoint.** No forecasting model is selected or fitted. Section 9 lists proposed changes that are not yet in force.
+**Status: model research approved 2026-12-19.** Section 10 is in force. Where sections 4-6 differ from it, section 10 applies.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -134,7 +134,7 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 4. Recommended table, intervals, charts.
 5. Summary and AI prompt record.
 
-## 9. Proposed changes awaiting review
+## 9. Changes proposed after exploration (approved with the conditions in section 10)
 
 **Candidate model families**, in the order they would be considered
 
@@ -173,6 +173,42 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 | Blank if interval wider than twice the estimate | Maximum width in currency units, set by the business | Current rule blanks precise values near zero |
 | Monotonic constraint (suspended) | Do not enforce | Adds 6 to 21 VTD at the last horizon if the truth is flat |
 
+## 10. Model research rules (frozen before any candidate was run on Market C)
+
+**Reviewer's conditions**
+- Official counts follow the assignment: `days_observed >= n`. Estimation uses settled users; other maturity rules are tested as sensitivity.
+- The raw mean stays the reference. No user is removed from any estimate.
+- The fragility rule is a diagnostic only. Its cutoff was chosen after seeing the data.
+- A/B curves are scenarios unless validation supports more. Monotonicity is not enforced.
+- **Unresolved external requirements:** the two extract dates, and the uncertainty the business can accept. Neither is assumed.
+
+**What counts as untouched data.** None of Market C is. Means, increments and cohort splits were seen during exploration. What had not been seen is how any candidate performs. Candidates therefore have no tuned settings, are listed in advance, and are each scored once.
+
+**Target.** For base horizon *b* (last with 500 settled users at the simulated cutoff) and later horizon *h*, the raw mean of V(h) − V(b) over users settled at *h* today. Every model is scored on this same quantity.
+
+**Candidates.** Daily growth c·t^−β, with c matched to the paired growth seen from D7 to the base.
+
+| Model | β | Why |
+|---|---|---|
+| flat | no growth | Baseline |
+| production | running maximum and straight line | Baseline |
+| linear, sqrt, log | 0, 0.5, 1 | Fixed shapes |
+| activity | decay rate of the share of users whose value changes | Tests whether activity alone explains slowing |
+| activity_winsor | same | Sensitivity only; changes the estimand |
+
+**Adoption.** The exact rules are in `RULES` in `research/validation.py`; a test checks their fingerprint. A candidate must have lower loss than both baselines, beat flat with a bootstrap interval, survive removing any segment or any of 40 influential users, and show no signed bias.
+
+**Rule calibration on synthetic data, before freezing.** The first draft almost never adopted the true model, so two criteria were loosened: the interval test now applies against flat only, and the bias test is corrected for four segments. The final rules adopt the activity model in 13-87% of runs where growth exists, and adopt nothing when there is none. They can't reliably tell neighbouring shapes apart.
+
+**Classes**
+
+| Class | Requires |
+|---|---|
+| Observed estimate | 500 users by the official count and 500 settled |
+| Validated extrapolation | Adopted model, tested lead, and at least 70% synthetic coverage of 80% intervals under every tail |
+| Conditional scenario | A supported base with a tested lead (up to 120 days) or a supported A/B cell at that horizon; or no base, a supported A/B cell and at least 100 settled users at D30 |
+| Unsupported | Everything else |
+
 ## Amendment log
 
 | Date | Change | Reason |
@@ -187,3 +223,4 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 | 2026-12-19 | Section 1: D7 cohort medians replaced by settled-user activity | The medians were distorted by the lag; cobalt's difference disappears |
 | 2026-12-19 | Section 3: hypothesis statuses added | Exploration results |
 | 2026-12-19 | Section 9 added: proposals only, sections 4-6 unchanged | Needs reviewer approval |
+| 2026-12-19 | Section 9 approved with conditions; section 10 added and frozen | Reviewer; calibrated on synthetic data only |

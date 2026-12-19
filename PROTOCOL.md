@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: draft for review.** No candidate model has been fitted to Market C.
+**Status: exploratory research approved 2026-12-19, with revisions.** The forecasting model is not selected or fitted. Work stops at the research review checkpoint.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -50,7 +50,7 @@ V_i(n) is a user's net cumulative value: many users with small, early-settling v
 | | Hypothesis | Mathematical implication | Model consequence | Falsified if |
 |---|---|---|---|---|
 | H1 | A few users dominate the mean | Dropping one user moves the mean materially | Influence gate and tail-adjusted alternative | Leave-one-out shifts stay under 25% |
-| H2 | Net VTD rises on average | E[V(n₂) − V(n₁)] ≥ 0 | Monotonic constraint is harmless | A paired increment interval lies below zero |
+| H2 | Net VTD rises on average | E[V(n₂) − V(n₁)] ≥ 0 | Needed before any monotonic constraint; its bias must be measured too | A paired increment interval lies below zero |
 | H3 | Cohorts are exchangeable | Older and newer users share the same early-horizon distribution | Mature-user mean represents all users | Permutation test on trimmed mean or median at D7/D30 rejects |
 | H4 | Growth is linear in days | Mean increment per day is constant | Production extrapolation | Backtest errors are one-sided, or it loses to a flat line |
 | H5 | Segment shape transfers across markets | log(θ_C(n)/θ_R(n)) is constant in n | Scale reference to Market C | Ratio trends with n, or a mismatched segment's shape predicts as well |
@@ -61,7 +61,8 @@ H5 counts as *supported* only if the interval for the ratio's drift across the o
 
 | | Method | Role |
 |---|---|---|
-| M0 | Market C mature-user mean | Default where supported |
+| M0 | Market C mature-user raw mean | Reference estimator where count-eligible |
+| M0w | Winsorised or other tail-adjusted mean | Candidate estimator only; must show lower error for the raw mean |
 | M0b | Sum of paired mean increments | Check on M0 for changing cohort mix |
 | M1 | Production linear extrapolation | Incumbent |
 | M2 | Last supported Market C value held flat | Baseline M1 must beat |
@@ -85,8 +86,9 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 ## 6. Adoption rules
 
 **Observed cells**
-- At least 500 mature users: use Market C.
-- *Influence gate*: if dropping the most influential user moves the mean by more than 25% or flips its sign, the cell is **fragile**.
+- *Count eligibility*: at least 500 mature users. This is the assignment's rule and is strict.
+- *Statistical reliability*: judged separately. If dropping the most influential user moves the mean by more than 25% or flips its sign, the cell is **fragile**. A fragile cell stays count-eligible.
+- The raw mean is the reference value for both.
 
 **Unsupported cells**
 - M1 is used only if it beats M2 in validations 1 and 2.
@@ -105,14 +107,14 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 
 **Evidence grades**: A observed, stable · B observed, fragile · C extrapolated, passed validation · D reference scenario · NA blank.
 
-## 7. Decisions for review
+## 7. Decisions
 
-| | Decision | Proposed default |
+| | Decision | Status after review, 2026-12-19 |
 |---|---|---|
-| D1 | Headline value for fragile cells | 0.5%/99.5% winsorised mean, labelled, with the raw mean beside it |
-| D2 | 500-FTD threshold | Strict, including borealis D180 at 496 |
-| D3 | Monotonic constraint | Apply to the final curve as production does; show the unconstrained curve and the size of the change |
-| D4 | Blanks versus complete curves | Allow blanks |
+| D1 | Headline value for fragile cells | Raw mean is the reference estimand. Winsorising is a candidate method, not a default |
+| D2 | 500-FTD threshold | Strict for count eligibility; reliability is assessed separately |
+| D3 | Monotonic constraint | Not enforced until its assumptions and bias are investigated |
+| D4 | Blanks versus complete curves | Blanks allowed. Estimates, scenarios and unsupported extrapolations are labelled separately |
 
 ## 8. Work plan
 
@@ -127,3 +129,8 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-19 | Initial draft | None |
+| 2026-12-19 | D1: winsorised headline withdrawn; raw mean is the reference | Reviewer: the objective is expected net value |
+| 2026-12-19 | D2: count eligibility and statistical reliability separated | Reviewer |
+| 2026-12-19 | D3: monotonic constraint suspended | Reviewer: assumptions and bias not yet investigated |
+| 2026-12-19 | D4: blanks confirmed | Reviewer |
+| 2026-12-19 | Exploratory phase added, with three workstreams and a review checkpoint | Reviewer |

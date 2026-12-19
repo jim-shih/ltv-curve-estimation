@@ -225,7 +225,7 @@ The production curve is kept in the table as a baseline.
 
 | Requirement | Status |
 |---|---|
-| 1. Observed VTD and user count, `days_observed >= n` | Met for all 136 cells; 10 have no mature users, so no mean |
+| 1. Observed VTD and user count, `days_observed >= n` | Met for all 136 cells; 37 have no mature users, so no mean |
 | 2. Support and sparsity | Met: 43 cells reach 500 |
 | 3. Evidence from A and B | Met: only observed cells with 500+ users are used |
 | 4. How each value is produced | Met as a draft |

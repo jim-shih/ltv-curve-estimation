@@ -60,3 +60,10 @@ package: setup
     mkdir -p dist/market-c-ltv
     rsync -a --files-from=SUBMISSION_FILES.txt ./ dist/market-c-ltv/
     @echo "Built dist/market-c-ltv"
+
+# Rerun the data-generating process research and its notebook
+mechanism: setup check-data
+    uv run python research/mechanism_a.py
+    uv run python research/mechanism_b.py
+    uv run python research/mechanism_c.py
+    uv run jupyter nbconvert --to notebook --execute --inplace notebooks/data_generating_process.ipynb

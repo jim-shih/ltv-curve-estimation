@@ -1,0 +1,97 @@
+segment,cohort_end,n,includes_D7_D30,true_shape,tested_shape,power_at_5pct
+aurora,150,1170,false,log,sqrt,0.18575
+aurora,150,1170,false,log,linear,0.53670
+aurora,150,1170,false,log,"free to D60, steady after",0.10555
+aurora,150,1170,false,sqrt,log,0.16750
+aurora,150,1170,false,sqrt,linear,0.13920
+aurora,150,1170,false,sqrt,"free to D60, steady after",0.06560
+aurora,150,1170,false,linear,log,0.36475
+aurora,150,1170,false,linear,sqrt,0.11470
+aurora,150,1170,false,linear,"free to D60, steady after",0.05000
+aurora,150,1170,false,"free to D60, steady after",log,0.14580
+aurora,150,1170,false,"free to D60, steady after",sqrt,0.43525
+aurora,150,1170,false,"free to D60, steady after",linear,0.75945
+aurora,150,1170,true,log,sqrt,0.32290
+aurora,150,1170,true,log,linear,0.71545
+aurora,150,1170,true,log,"free to D60, steady after",0.05980
+aurora,150,1170,true,sqrt,log,0.42970
+aurora,150,1170,true,sqrt,linear,0.28915
+aurora,150,1170,true,sqrt,"free to D60, steady after",0.06060
+aurora,150,1170,true,linear,log,0.69970
+aurora,150,1170,true,linear,sqrt,0.20685
+aurora,150,1170,true,linear,"free to D60, steady after",0.05000
+aurora,150,1170,true,"free to D60, steady after",log,0.73825
+aurora,150,1170,true,"free to D60, steady after",sqrt,0.41755
+aurora,150,1170,true,"free to D60, steady after",linear,0.77400
+dune,150,737,false,log,sqrt,0.06730
+dune,150,737,false,log,linear,0.09700
+dune,150,737,false,log,"free to D60, steady after",0.07030
+dune,150,737,false,sqrt,log,0.05640
+dune,150,737,false,sqrt,linear,0.05225
+dune,150,737,false,sqrt,"free to D60, steady after",0.05260
+dune,150,737,false,linear,log,0.05230
+dune,150,737,false,linear,sqrt,0.04990
+dune,150,737,false,linear,"free to D60, steady after",0.05000
+dune,150,737,false,"free to D60, steady after",log,0.06510
+dune,150,737,false,"free to D60, steady after",sqrt,0.07105
+dune,150,737,false,"free to D60, steady after",linear,0.07710
+dune,150,737,true,log,sqrt,0.13505
+dune,150,737,true,log,linear,0.27545
+dune,150,737,true,log,"free to D60, steady after",0.08565
+dune,150,737,true,sqrt,log,0.08870
+dune,150,737,true,sqrt,linear,0.06655
+dune,150,737,true,sqrt,"free to D60, steady after",0.05545
+dune,150,737,true,linear,log,0.07510
+dune,150,737,true,linear,sqrt,0.05305
+dune,150,737,true,linear,"free to D60, steady after",0.05000
+dune,150,737,true,"free to D60, steady after",log,0.15875
+dune,150,737,true,"free to D60, steady after",sqrt,0.33195
+dune,150,737,true,"free to D60, steady after",linear,0.43140
+dune,210,553,false,log,sqrt,0.08610
+dune,210,553,false,log,linear,0.13845
+dune,210,553,false,log,"free to D60, steady after",0.06550
+dune,210,553,false,sqrt,log,0.06700
+dune,210,553,false,sqrt,linear,0.06490
+dune,210,553,false,sqrt,"free to D60, steady after",0.05460
+dune,210,553,false,linear,log,0.05135
+dune,210,553,false,linear,sqrt,0.04995
+dune,210,553,false,linear,"free to D60, steady after",0.05000
+dune,210,553,false,"free to D60, steady after",log,0.05810
+dune,210,553,false,"free to D60, steady after",sqrt,0.07890
+dune,210,553,false,"free to D60, steady after",linear,0.10165
+dune,210,553,true,log,sqrt,0.13895
+dune,210,553,true,log,linear,0.37070
+dune,210,553,true,log,"free to D60, steady after",0.08325
+dune,210,553,true,sqrt,log,0.10295
+dune,210,553,true,sqrt,linear,0.10365
+dune,210,553,true,sqrt,"free to D60, steady after",0.06275
+dune,210,553,true,linear,log,0.06955
+dune,210,553,true,linear,sqrt,0.05730
+dune,210,553,true,linear,"free to D60, steady after",0.05000
+dune,210,553,true,"free to D60, steady after",log,0.11660
+dune,210,553,true,"free to D60, steady after",sqrt,0.23515
+dune,210,553,true,"free to D60, steady after",linear,0.39480
+pooled,150,2940,false,log,sqrt,0.05745
+pooled,150,2940,false,log,linear,0.08820
+pooled,150,2940,false,log,"free to D60, steady after",0.09560
+pooled,150,2940,false,sqrt,log,0.06080
+pooled,150,2940,false,sqrt,linear,0.05925
+pooled,150,2940,false,sqrt,"free to D60, steady after",0.06265
+pooled,150,2940,false,linear,log,0.09580
+pooled,150,2940,false,linear,sqrt,0.06265
+pooled,150,2940,false,linear,"free to D60, steady after",0.05000
+pooled,150,2940,false,"free to D60, steady after",log,0.17345
+pooled,150,2940,false,"free to D60, steady after",sqrt,0.11870
+pooled,150,2940,false,"free to D60, steady after",linear,0.09210
+pooled,150,2940,true,log,sqrt,0.34280
+pooled,150,2940,true,log,linear,0.89770
+pooled,150,2940,true,log,"free to D60, steady after",0.07695
+pooled,150,2940,true,sqrt,log,0.33675
+pooled,150,2940,true,sqrt,linear,0.42710
+pooled,150,2940,true,sqrt,"free to D60, steady after",0.07775
+pooled,150,2940,true,linear,log,0.67980
+pooled,150,2940,true,linear,sqrt,0.26820
+pooled,150,2940,true,linear,"free to D60, steady after",0.05000
+pooled,150,2940,true,"free to D60, steady after",log,0.19535
+pooled,150,2940,true,"free to D60, steady after",sqrt,0.22295
+pooled,150,2940,true,"free to D60, steady after",linear,0.79240

@@ -1,0 +1,1210 @@
+cohort,horizon,segment,n,metric,value,lo90,hi90
+settled,30,aurora,4224,days_observed_p10,55.0,,
+settled,30,aurora,4224,days_observed_p50,118.0,,
+settled,30,aurora,4224,days_observed_p90,185.0,,
+settled,30,aurora,4224,vtd_D7_p10,-1.07591,,
+settled,30,aurora,4224,vtd_D7_p25,1.13537,,
+settled,30,aurora,4224,vtd_D7_p50,4.4393,,
+settled,30,aurora,4224,vtd_D7_p75,6.9214,,
+settled,30,aurora,4224,vtd_D7_p90,14.31987,,
+settled,30,aurora,4224,share_zero_D7,0.00947,0.0071,0.01184
+settled,30,aurora,4224,share_negative_D7,0.11458,0.10677,0.12287
+settled,30,aurora,4224,mean_vtd_D7,2.60253,0.89167,4.09094
+settled,30,aurora,4224,clipped_mean_vtd_D7,3.96998,3.45414,4.45661
+settled,30,aurora,4224,vtd_D30_p10,-0.46326,,
+settled,30,aurora,4224,vtd_D30_p25,1.6342,,
+settled,30,aurora,4224,vtd_D30_p50,4.68105,,
+settled,30,aurora,4224,vtd_D30_p75,9.35004,,
+settled,30,aurora,4224,vtd_D30_p90,21.56259,,
+settled,30,aurora,4224,share_zero_D30,0.00545,0.00378,0.00734
+settled,30,aurora,4224,share_negative_D30,0.1063,0.09872,0.11435
+settled,30,aurora,4224,mean_vtd_D30,7.81471,4.08213,12.0748
+settled,30,aurora,4224,clipped_mean_vtd_D30,5.90506,5.3129,6.48172
+settled,30,aurora,4224,share_no_change_after_D7,0.68916,0.67708,0.70052
+settled,30,aurora,4224,share_1_changed_intervals,0.13826,0.12973,0.14678
+settled,30,aurora,4224,share_2_changed_intervals,0.07315,0.06676,0.07978
+settled,30,aurora,4224,share_3plus_changed_intervals,0.09943,0.09209,0.10748
+settled,30,aurora,4224,share_changed_in_last_interval,0.15767,0.14867,0.16714
+settled,30,aurora,4224,changers_median_last_change_horizon,30.0,,
+settled,30,aurora,4224,changers_median_movement,7.99395,,
+settled,30,aurora,4224,mean_movement_D7_to_h,18.78985,12.73708,26.49327
+settled,30,aurora,4224,mean_net_D7_to_h,5.21218,1.84904,8.78303
+settled,30,aurora,4224,mean_gains,12.00101,7.81445,17.24486
+settled,30,aurora,4224,mean_losses,6.78884,4.20099,9.99699
+settled,30,aurora,4224,share_users_gain_100plus,0.01255,0.00971,0.01539
+settled,30,aurora,4224,share_users_loss_100plus,0.0071,0.00497,0.00924
+settled,30,aurora,4224,movement_share_top_1pct,0.61571,,
+settled,30,aurora,4224,movement_share_top_user,0.20087,,
+settled,30,aurora,4224,mean_vtd_without_top_user,6.24743,,
+settled,30,aurora,4224,top_user_effect_on_mean,1.56728,,
+settled,30,aurora,4224,top_user_variance_share,0.39776,,
+settled,30,borealis,3587,days_observed_p10,53.0,,
+settled,30,borealis,3587,days_observed_p50,126.0,,
+settled,30,borealis,3587,days_observed_p90,210.0,,
+settled,30,borealis,3587,vtd_D7_p10,0.31377,,
+settled,30,borealis,3587,vtd_D7_p25,0.96687,,
+settled,30,borealis,3587,vtd_D7_p50,2.77756,,
+settled,30,borealis,3587,vtd_D7_p75,4.8425,,
+settled,30,borealis,3587,vtd_D7_p90,11.87109,,
+settled,30,borealis,3587,share_zero_D7,0.00502,0.00307,0.00697
+settled,30,borealis,3587,share_negative_D7,0.09256,0.08447,0.10008
+settled,30,borealis,3587,mean_vtd_D7,1.30914,-0.04132,2.64155
+settled,30,borealis,3587,clipped_mean_vtd_D7,3.24956,2.7702,3.72804
+settled,30,borealis,3587,vtd_D30_p10,0.0,,
+settled,30,borealis,3587,vtd_D30_p25,1.04554,,
+settled,30,borealis,3587,vtd_D30_p50,3.81253,,
+settled,30,borealis,3587,vtd_D30_p75,7.24245,,
+settled,30,borealis,3587,vtd_D30_p90,18.09777,,
+settled,30,borealis,3587,share_zero_D30,0.00446,0.00279,0.00641
+settled,30,borealis,3587,share_negative_D30,0.09869,0.09033,0.10677
+settled,30,borealis,3587,mean_vtd_D30,4.3083,1.99237,6.84058
+settled,30,borealis,3587,clipped_mean_vtd_D30,4.74658,4.10934,5.40094
+settled,30,borealis,3587,share_no_change_after_D7,0.66992,0.6571,0.68274
+settled,30,borealis,3587,share_1_changed_intervals,0.1419,0.1327,0.15167
+settled,30,borealis,3587,share_2_changed_intervals,0.06997,0.06273,0.07694
+settled,30,borealis,3587,share_3plus_changed_intervals,0.1182,0.10956,0.12713
+settled,30,borealis,3587,share_changed_in_last_interval,0.17814,0.16783,0.18846
+settled,30,borealis,3587,changers_median_last_change_horizon,30.0,,
+settled,30,borealis,3587,changers_median_movement,7.03463,,
+settled,30,borealis,3587,mean_movement_D7_to_h,15.30159,10.3684,22.03987
+settled,30,borealis,3587,mean_net_D7_to_h,2.99915,1.21965,4.95945
+settled,30,borealis,3587,mean_gains,9.15037,6.36209,12.55889
+settled,30,borealis,3587,mean_losses,6.15122,3.59654,9.86405
+settled,30,borealis,3587,share_users_gain_100plus,0.01115,0.00836,0.01422
+settled,30,borealis,3587,share_users_loss_100plus,0.00641,0.00446,0.00864
+settled,30,borealis,3587,movement_share_top_1pct,0.57667,,
+settled,30,borealis,3587,movement_share_top_user,0.23555,,
+settled,30,borealis,3587,mean_vtd_without_top_user,3.43619,,
+settled,30,borealis,3587,top_user_effect_on_mean,0.8721,,
+settled,30,borealis,3587,top_user_variance_share,0.37175,,
+settled,30,cobalt,1336,days_observed_p10,63.0,,
+settled,30,cobalt,1336,days_observed_p50,147.5,,
+settled,30,cobalt,1336,days_observed_p90,215.0,,
+settled,30,cobalt,1336,vtd_D7_p10,-2.46582,,
+settled,30,cobalt,1336,vtd_D7_p25,0.95897,,
+settled,30,cobalt,1336,vtd_D7_p50,4.08051,,
+settled,30,cobalt,1336,vtd_D7_p75,7.00761,,
+settled,30,cobalt,1336,vtd_D7_p90,14.46016,,
+settled,30,cobalt,1336,share_zero_D7,0.00524,0.00225,0.00898
+settled,30,cobalt,1336,share_negative_D7,0.12575,0.11078,0.13997
+settled,30,cobalt,1336,mean_vtd_D7,5.9301,3.24282,8.68114
+settled,30,cobalt,1336,clipped_mean_vtd_D7,4.28537,3.40124,5.14125
+settled,30,cobalt,1336,vtd_D30_p10,-2.26421,,
+settled,30,cobalt,1336,vtd_D30_p25,1.38696,,
+settled,30,cobalt,1336,vtd_D30_p50,4.68499,,
+settled,30,cobalt,1336,vtd_D30_p75,9.44439,,
+settled,30,cobalt,1336,vtd_D30_p90,26.07732,,
+settled,30,cobalt,1336,share_zero_D30,0.00374,0.0015,0.00674
+settled,30,cobalt,1336,share_negative_D30,0.11078,0.09656,0.125
+settled,30,cobalt,1336,mean_vtd_D30,11.65347,7.19948,16.30717
+settled,30,cobalt,1336,clipped_mean_vtd_D30,6.91722,5.73857,8.08338
+settled,30,cobalt,1336,share_no_change_after_D7,0.60629,0.58458,0.62799
+settled,30,cobalt,1336,share_1_changed_intervals,0.14596,0.12949,0.16168
+settled,30,cobalt,1336,share_2_changed_intervals,0.08383,0.07111,0.09656
+settled,30,cobalt,1336,share_3plus_changed_intervals,0.16392,0.14671,0.17964
+settled,30,cobalt,1336,share_changed_in_last_interval,0.23802,0.21781,0.25749
+settled,30,cobalt,1336,changers_median_last_change_horizon,30.0,,
+settled,30,cobalt,1336,changers_median_movement,10.1741,,
+settled,30,cobalt,1336,mean_movement_D7_to_h,15.71954,12.68516,18.97077
+settled,30,cobalt,1336,mean_net_D7_to_h,5.72336,3.17777,8.36715
+settled,30,cobalt,1336,mean_gains,10.72145,8.31401,13.35148
+settled,30,cobalt,1336,mean_losses,4.99809,3.66708,6.50471
+settled,30,cobalt,1336,share_users_gain_100plus,0.01347,0.00823,0.01871
+settled,30,cobalt,1336,share_users_loss_100plus,0.00973,0.00524,0.01422
+settled,30,cobalt,1336,movement_share_top_1pct,0.36747,,
+settled,30,cobalt,1336,movement_share_top_user,0.06694,,
+settled,30,cobalt,1336,mean_vtd_without_top_user,9.9756,,
+settled,30,cobalt,1336,top_user_effect_on_mean,1.67787,,
+settled,30,cobalt,1336,top_user_variance_share,0.36257,,
+settled,30,dune,887,days_observed_p10,135.6,,
+settled,30,dune,887,days_observed_p50,244.0,,
+settled,30,dune,887,days_observed_p90,371.4,,
+settled,30,dune,887,vtd_D7_p10,0.60287,,
+settled,30,dune,887,vtd_D7_p25,2.29584,,
+settled,30,dune,887,vtd_D7_p50,4.52915,,
+settled,30,dune,887,vtd_D7_p75,8.75609,,
+settled,30,dune,887,vtd_D7_p90,18.91406,,
+settled,30,dune,887,share_zero_D7,0.00225,0.0,0.00564
+settled,30,dune,887,share_negative_D7,0.09132,0.07554,0.1071
+settled,30,dune,887,mean_vtd_D7,14.57032,5.55145,23.81372
+settled,30,dune,887,clipped_mean_vtd_D7,7.63253,6.30935,8.98266
+settled,30,dune,887,vtd_D30_p10,0.01454,,
+settled,30,dune,887,vtd_D30_p25,2.32959,,
+settled,30,dune,887,vtd_D30_p50,4.61809,,
+settled,30,dune,887,vtd_D30_p75,9.33364,,
+settled,30,dune,887,vtd_D30_p90,27.98549,,
+settled,30,dune,887,share_zero_D30,0.00225,0.0,0.00564
+settled,30,dune,887,share_negative_D30,0.09696,0.08005,0.11387
+settled,30,dune,887,mean_vtd_D30,21.08729,10.42963,32.67522
+settled,30,dune,887,clipped_mean_vtd_D30,9.79415,8.2509,11.32911
+settled,30,dune,887,share_no_change_after_D7,0.69109,0.66404,0.71702
+settled,30,dune,887,share_1_changed_intervals,0.15558,0.13529,0.17587
+settled,30,dune,887,share_2_changed_intervals,0.0575,0.0451,0.07103
+settled,30,dune,887,share_3plus_changed_intervals,0.09583,0.08005,0.11274
+settled,30,dune,887,share_changed_in_last_interval,0.17362,0.1522,0.19391
+settled,30,dune,887,changers_median_last_change_horizon,30.0,,
+settled,30,dune,887,changers_median_movement,4.99871,,
+settled,30,dune,887,mean_movement_D7_to_h,17.10613,10.91244,24.23389
+settled,30,dune,887,mean_net_D7_to_h,6.51697,1.46329,12.52947
+settled,30,dune,887,mean_gains,11.81155,7.43975,17.51325
+settled,30,dune,887,mean_losses,5.29458,2.12861,8.96811
+settled,30,dune,887,share_users_gain_100plus,0.01804,0.01127,0.02593
+settled,30,dune,887,share_users_loss_100plus,0.00225,0.0,0.00451
+settled,30,dune,887,movement_share_top_1pct,0.60114,,
+settled,30,dune,887,movement_share_top_user,0.15183,,
+settled,30,dune,887,mean_vtd_without_top_user,17.73308,,
+settled,30,dune,887,top_user_effect_on_mean,3.35421,,
+settled,30,dune,887,top_user_variance_share,0.2414,,
+settled,30,ember,388,days_observed_p10,73.7,,
+settled,30,ember,388,days_observed_p50,118.0,,
+settled,30,ember,388,days_observed_p90,152.0,,
+settled,30,ember,388,vtd_D7_p10,0.91778,,
+settled,30,ember,388,vtd_D7_p25,0.95336,,
+settled,30,ember,388,vtd_D7_p50,2.40611,,
+settled,30,ember,388,vtd_D7_p75,4.7855,,
+settled,30,ember,388,vtd_D7_p90,9.56512,,
+settled,30,ember,388,share_zero_D7,0.00515,0.0,0.01289
+settled,30,ember,388,share_negative_D7,0.0799,0.0567,0.10309
+settled,30,ember,388,mean_vtd_D7,3.45577,1.62279,5.30009
+settled,30,ember,388,clipped_mean_vtd_D7,3.65114,2.21783,5.14819
+settled,30,ember,388,vtd_D30_p10,-0.75959,,
+settled,30,ember,388,vtd_D30_p25,0.95192,,
+settled,30,ember,388,vtd_D30_p50,3.04969,,
+settled,30,ember,388,vtd_D30_p75,5.88616,,
+settled,30,ember,388,vtd_D30_p90,14.72114,,
+settled,30,ember,388,share_zero_D30,0.00258,0.0,0.00773
+settled,30,ember,388,share_negative_D30,0.11082,0.08505,0.1366
+settled,30,ember,388,mean_vtd_D30,0.50636,-5.84963,6.07949
+settled,30,ember,388,clipped_mean_vtd_D30,3.75003,1.93477,5.69706
+settled,30,ember,388,share_no_change_after_D7,0.67784,0.63918,0.71649
+settled,30,ember,388,share_1_changed_intervals,0.11856,0.09265,0.14433
+settled,30,ember,388,share_2_changed_intervals,0.07474,0.05412,0.09794
+settled,30,ember,388,share_3plus_changed_intervals,0.12887,0.10296,0.15722
+settled,30,ember,388,share_changed_in_last_interval,0.19588,0.16495,0.22938
+settled,30,ember,388,changers_median_last_change_horizon,30.0,,
+settled,30,ember,388,changers_median_movement,6.21659,,
+settled,30,ember,388,mean_movement_D7_to_h,13.78952,7.6017,21.23659
+settled,30,ember,388,mean_net_D7_to_h,-2.94941,-8.27431,1.73395
+settled,30,ember,388,mean_gains,5.42005,3.26197,7.79002
+settled,30,ember,388,mean_losses,8.36946,3.45388,14.60272
+settled,30,ember,388,share_users_gain_100plus,0.01031,0.00258,0.01804
+settled,30,ember,388,share_users_loss_100plus,0.01031,0.00258,0.01804
+settled,30,ember,388,movement_share_top_1pct,0.57419,,
+settled,30,ember,388,movement_share_top_user,0.17681,,
+settled,30,ember,388,mean_vtd_without_top_user,3.32207,,
+settled,30,ember,388,top_user_effect_on_mean,-2.81571,,
+settled,30,ember,388,top_user_variance_share,0.55858,,
+settled,30,fjord,254,days_observed_p10,52.0,,
+settled,30,fjord,254,days_observed_p50,83.0,,
+settled,30,fjord,254,days_observed_p90,124.0,,
+settled,30,fjord,254,vtd_D7_p10,-15.71235,,
+settled,30,fjord,254,vtd_D7_p25,0.95768,,
+settled,30,fjord,254,vtd_D7_p50,4.73973,,
+settled,30,fjord,254,vtd_D7_p75,9.55816,,
+settled,30,fjord,254,vtd_D7_p90,23.25325,,
+settled,30,fjord,254,share_zero_D7,0.02362,0.00787,0.03937
+settled,30,fjord,254,share_negative_D7,0.17717,0.1378,0.21654
+settled,30,fjord,254,mean_vtd_D7,-0.6912,-8.85475,6.89324
+settled,30,fjord,254,clipped_mean_vtd_D7,3.30552,0.22209,6.60979
+settled,30,fjord,254,vtd_D30_p10,-15.37382,,
+settled,30,fjord,254,vtd_D30_p25,0.96201,,
+settled,30,fjord,254,vtd_D30_p50,4.78164,,
+settled,30,fjord,254,vtd_D30_p75,13.81489,,
+settled,30,fjord,254,vtd_D30_p90,47.44729,,
+settled,30,fjord,254,share_zero_D30,0.01181,0.00394,0.02362
+settled,30,fjord,254,share_negative_D30,0.17717,0.1378,0.21654
+settled,30,fjord,254,mean_vtd_D30,8.98766,-0.91666,19.7532
+settled,30,fjord,254,clipped_mean_vtd_D30,6.83803,2.99393,10.75479
+settled,30,fjord,254,share_no_change_after_D7,0.55512,0.50394,0.6063
+settled,30,fjord,254,share_1_changed_intervals,0.1811,0.14173,0.22047
+settled,30,fjord,254,share_2_changed_intervals,0.11024,0.07874,0.14567
+settled,30,fjord,254,share_3plus_changed_intervals,0.15354,0.11811,0.19291
+settled,30,fjord,254,share_changed_in_last_interval,0.23228,0.18898,0.27559
+settled,30,fjord,254,changers_median_last_change_horizon,30.0,,
+settled,30,fjord,254,changers_median_movement,10.45062,,
+settled,30,fjord,254,mean_movement_D7_to_h,23.30826,13.60609,35.35984
+settled,30,fjord,254,mean_net_D7_to_h,9.67886,3.11436,17.27399
+settled,30,fjord,254,mean_gains,16.49356,8.89708,25.55993
+settled,30,fjord,254,mean_losses,6.8147,3.57576,10.76221
+settled,30,fjord,254,share_users_gain_100plus,0.02362,0.00787,0.03937
+settled,30,fjord,254,share_users_loss_100plus,0.00787,0.0,0.01969
+settled,30,fjord,254,movement_share_top_1pct,0.45272,,
+settled,30,fjord,254,movement_share_top_user,0.21832,,
+settled,30,fjord,254,mean_vtd_without_top_user,5.64209,,
+settled,30,fjord,254,top_user_effect_on_mean,3.34557,,
+settled,30,fjord,254,top_user_variance_share,0.27809,,
+settled,30,grove,67,days_observed_p10,65.2,,
+settled,30,grove,67,days_observed_p50,80.0,,
+settled,30,grove,67,days_observed_p90,98.4,,
+settled,30,grove,67,vtd_D7_p10,-3.77882,,
+settled,30,grove,67,vtd_D7_p25,0.95687,,
+settled,30,grove,67,vtd_D7_p50,2.40847,,
+settled,30,grove,67,vtd_D7_p75,4.8014,,
+settled,30,grove,67,vtd_D7_p90,8.99236,,
+settled,30,grove,67,share_zero_D7,0.0,0.0,0.0
+settled,30,grove,67,share_negative_D7,0.1791,0.10448,0.25373
+settled,30,grove,67,mean_vtd_D7,1.90782,-0.26103,3.69061
+settled,30,grove,67,clipped_mean_vtd_D7,1.90782,-0.26103,3.69061
+settled,30,grove,67,vtd_D30_p10,-2.51048,,
+settled,30,grove,67,vtd_D30_p25,1.24869,,
+settled,30,grove,67,vtd_D30_p50,2.87597,,
+settled,30,grove,67,vtd_D30_p75,4.82411,,
+settled,30,grove,67,vtd_D30_p90,11.52562,,
+settled,30,grove,67,share_zero_D30,0.0,0.0,0.0
+settled,30,grove,67,share_negative_D30,0.1194,0.0597,0.19403
+settled,30,grove,67,mean_vtd_D30,3.37875,1.16276,5.39879
+settled,30,grove,67,clipped_mean_vtd_D30,3.37875,1.16276,5.39879
+settled,30,grove,67,share_no_change_after_D7,0.76119,0.67164,0.83582
+settled,30,grove,67,share_1_changed_intervals,0.08955,0.04478,0.14925
+settled,30,grove,67,share_2_changed_intervals,0.08955,0.02985,0.14925
+settled,30,grove,67,share_3plus_changed_intervals,0.0597,0.01493,0.1194
+settled,30,grove,67,share_changed_in_last_interval,0.10448,0.04478,0.1791
+settled,30,grove,67,changers_median_last_change_horizon,20.0,,
+settled,30,grove,67,changers_median_movement,5.32251,,
+settled,30,grove,67,mean_movement_D7_to_h,2.2269,0.82488,4.2898
+settled,30,grove,67,mean_net_D7_to_h,1.47092,0.74562,2.39785
+settled,30,grove,67,mean_gains,1.84891,0.80459,3.33281
+settled,30,grove,67,mean_losses,0.37799,0.00445,0.97102
+settled,30,grove,67,share_users_gain_100plus,0.0,0.0,0.0
+settled,30,grove,67,share_users_loss_100plus,0.0,0.0,0.0
+settled,30,grove,67,movement_share_top_1pct,0.43887,,
+settled,30,grove,67,movement_share_top_user,0.43887,,
+settled,30,grove,67,mean_vtd_without_top_user,4.17264,,
+settled,30,grove,67,top_user_effect_on_mean,-0.79389,,
+settled,30,grove,67,top_user_variance_share,0.38074,,
+settled,30,harbor,17,days_observed_p10,57.8,,
+settled,30,harbor,17,days_observed_p50,192.0,,
+settled,30,harbor,17,days_observed_p90,405.4,,
+settled,30,harbor,17,vtd_D7_p10,-23.49895,,
+settled,30,harbor,17,vtd_D7_p25,0.0,,
+settled,30,harbor,17,vtd_D7_p50,2.32544,,
+settled,30,harbor,17,vtd_D7_p75,7.09273,,
+settled,30,harbor,17,vtd_D7_p90,18.64205,,
+settled,30,harbor,17,share_zero_D7,0.05882,0.0,0.17647
+settled,30,harbor,17,share_negative_D7,0.23529,0.05882,0.41176
+settled,30,harbor,17,mean_vtd_D7,-20.45761,-67.87726,6.8727
+settled,30,harbor,17,clipped_mean_vtd_D7,-2.9553,-15.8314,6.8727
+settled,30,harbor,17,vtd_D30_p10,-17.22612,,
+settled,30,harbor,17,vtd_D30_p25,0.9639,,
+settled,30,harbor,17,vtd_D30_p50,6.63278,,
+settled,30,harbor,17,vtd_D30_p75,17.32248,,
+settled,30,harbor,17,vtd_D30_p90,49.03057,,
+settled,30,harbor,17,share_zero_D30,0.05882,0.0,0.17647
+settled,30,harbor,17,share_negative_D30,0.11765,0.0,0.23529
+settled,30,harbor,17,mean_vtd_D30,-4.57225,-53.94963,31.64663
+settled,30,harbor,17,clipped_mean_vtd_D30,9.23264,-7.54231,25.41085
+settled,30,harbor,17,share_no_change_after_D7,0.47059,0.29412,0.64706
+settled,30,harbor,17,share_1_changed_intervals,0.17647,0.05882,0.35294
+settled,30,harbor,17,share_2_changed_intervals,0.05882,0.0,0.17647
+settled,30,harbor,17,share_3plus_changed_intervals,0.29412,0.11765,0.47059
+settled,30,harbor,17,share_changed_in_last_interval,0.29412,0.11765,0.47059
+settled,30,harbor,17,changers_median_last_change_horizon,30.0,,
+settled,30,harbor,17,changers_median_movement,16.43119,,
+settled,30,harbor,17,mean_movement_D7_to_h,17.63927,5.38586,34.44072
+settled,30,harbor,17,mean_net_D7_to_h,15.88536,3.89013,32.80147
+settled,30,harbor,17,mean_gains,16.76231,4.77469,33.47178
+settled,30,harbor,17,mean_losses,0.87695,0.06625,1.97332
+settled,30,harbor,17,share_users_gain_100plus,0.05882,0.0,0.17647
+settled,30,harbor,17,share_users_loss_100plus,0.0,0.0,0.0
+settled,30,harbor,17,movement_share_top_1pct,0.52352,,
+settled,30,harbor,17,movement_share_top_user,0.52352,,
+settled,30,harbor,17,mean_vtd_without_top_user,19.98819,,
+settled,30,harbor,17,top_user_effect_on_mean,-24.56044,,
+settled,30,harbor,17,top_user_variance_share,0.79632,,
+settled,60,aurora,3326,days_observed_p10,86.0,,
+settled,60,aurora,3326,days_observed_p50,130.0,,
+settled,60,aurora,3326,days_observed_p90,187.0,,
+settled,60,aurora,3326,vtd_D7_p10,-0.95674,,
+settled,60,aurora,3326,vtd_D7_p25,1.176,,
+settled,60,aurora,3326,vtd_D7_p50,4.53724,,
+settled,60,aurora,3326,vtd_D7_p75,7.02533,,
+settled,60,aurora,3326,vtd_D7_p90,14.32435,,
+settled,60,aurora,3326,share_zero_D7,0.01022,0.00752,0.01323
+settled,60,aurora,3326,share_negative_D7,0.11455,0.10553,0.12357
+settled,60,aurora,3326,mean_vtd_D7,2.66303,0.64509,4.39468
+settled,60,aurora,3326,clipped_mean_vtd_D7,4.06863,3.50835,4.62075
+settled,60,aurora,3326,vtd_D60_p10,-0.04971,,
+settled,60,aurora,3326,vtd_D60_p25,1.85709,,
+settled,60,aurora,3326,vtd_D60_p50,4.70903,,
+settled,60,aurora,3326,vtd_D60_p75,9.53236,,
+settled,60,aurora,3326,vtd_D60_p90,23.91761,,
+settled,60,aurora,3326,share_zero_D60,0.00541,0.00361,0.00752
+settled,60,aurora,3326,share_negative_D60,0.10313,0.09439,0.11185
+settled,60,aurora,3326,mean_vtd_D60,16.52952,8.28157,26.43904
+settled,60,aurora,3326,clipped_mean_vtd_D60,7.27944,6.51915,8.04999
+settled,60,aurora,3326,share_no_change_after_D7,0.6362,0.62267,0.64973
+settled,60,aurora,3326,share_1_changed_intervals,0.13349,0.12387,0.14342
+settled,60,aurora,3326,share_2_changed_intervals,0.07096,0.06374,0.07817
+settled,60,aurora,3326,share_3plus_changed_intervals,0.15935,0.14853,0.16957
+settled,60,aurora,3326,share_changed_in_last_interval,0.11034,0.10132,0.11996
+settled,60,aurora,3326,changers_median_last_change_horizon,40.0,,
+settled,60,aurora,3326,changers_median_movement,10.0589,,
+settled,60,aurora,3326,mean_movement_D7_to_h,38.52786,23.96923,57.01699
+settled,60,aurora,3326,mean_net_D7_to_h,13.8665,6.10474,22.91569
+settled,60,aurora,3326,mean_gains,26.19718,15.3192,39.71175
+settled,60,aurora,3326,mean_losses,12.33068,8.14766,17.58136
+settled,60,aurora,3326,share_users_gain_100plus,0.02345,0.01924,0.02796
+settled,60,aurora,3326,share_users_loss_100plus,0.00962,0.00692,0.01233
+settled,60,aurora,3326,movement_share_top_1pct,0.62141,,
+settled,60,aurora,3326,movement_share_top_user,0.1886,,
+settled,60,aurora,3326,mean_vtd_without_top_user,12.50309,,
+settled,60,aurora,3326,top_user_effect_on_mean,4.02643,,
+settled,60,aurora,3326,top_user_variance_share,0.53016,,
+settled,60,borealis,2777,days_observed_p10,90.0,,
+settled,60,borealis,2777,days_observed_p50,141.0,,
+settled,60,borealis,2777,days_observed_p90,216.0,,
+settled,60,borealis,2777,vtd_D7_p10,0.71196,,
+settled,60,borealis,2777,vtd_D7_p25,1.04814,,
+settled,60,borealis,2777,vtd_D7_p50,3.30487,,
+settled,60,borealis,2777,vtd_D7_p75,5.26269,,
+settled,60,borealis,2777,vtd_D7_p90,11.93055,,
+settled,60,borealis,2777,share_zero_D7,0.00504,0.00288,0.00756
+settled,60,borealis,2777,share_negative_D7,0.08822,0.07958,0.09689
+settled,60,borealis,2777,mean_vtd_D7,1.79253,0.24493,3.13607
+settled,60,borealis,2777,clipped_mean_vtd_D7,3.59157,3.05747,4.14408
+settled,60,borealis,2777,vtd_D60_p10,0.0,,
+settled,60,borealis,2777,vtd_D60_p25,1.40897,,
+settled,60,borealis,2777,vtd_D60_p50,4.56977,,
+settled,60,borealis,2777,vtd_D60_p75,8.74071,,
+settled,60,borealis,2777,vtd_D60_p90,22.71688,,
+settled,60,borealis,2777,share_zero_D60,0.00432,0.00216,0.00648
+settled,60,borealis,2777,share_negative_D60,0.09939,0.09003,0.10875
+settled,60,borealis,2777,mean_vtd_D60,-3.9251,-24.31334,9.29386
+settled,60,borealis,2777,clipped_mean_vtd_D60,5.56841,4.77,6.39745
+settled,60,borealis,2777,share_no_change_after_D7,0.63342,0.61829,0.64782
+settled,60,borealis,2777,share_1_changed_intervals,0.12892,0.11883,0.14008
+settled,60,borealis,2777,share_2_changed_intervals,0.06014,0.05293,0.06734
+settled,60,borealis,2777,share_3plus_changed_intervals,0.17753,0.16565,0.19013
+settled,60,borealis,2777,share_changed_in_last_interval,0.12351,0.11343,0.1336
+settled,60,borealis,2777,changers_median_last_change_horizon,40.0,,
+settled,60,borealis,2777,changers_median_movement,9.51289,,
+settled,60,borealis,2777,mean_movement_D7_to_h,43.29509,25.59633,65.79434
+settled,60,borealis,2777,mean_net_D7_to_h,-5.71763,-26.10371,7.29194
+settled,60,borealis,2777,mean_gains,18.78873,13.67692,24.97862
+settled,60,borealis,2777,mean_losses,24.50636,10.07348,44.21434
+settled,60,borealis,2777,share_users_gain_100plus,0.02269,0.01837,0.02737
+settled,60,borealis,2777,share_users_loss_100plus,0.01512,0.01152,0.01909
+settled,60,borealis,2777,movement_share_top_1pct,0.63743,,
+settled,60,borealis,2777,movement_share_top_user,0.23066,,
+settled,60,borealis,2777,mean_vtd_without_top_user,6.03623,,
+settled,60,borealis,2777,top_user_effect_on_mean,-9.96133,,
+settled,60,borealis,2777,top_user_variance_share,0.90957,,
+settled,60,cobalt,1127,days_observed_p10,91.0,,
+settled,60,cobalt,1127,days_observed_p50,157.0,,
+settled,60,cobalt,1127,days_observed_p90,219.0,,
+settled,60,cobalt,1127,vtd_D7_p10,-2.35394,,
+settled,60,cobalt,1127,vtd_D7_p25,0.95224,,
+settled,60,cobalt,1127,vtd_D7_p50,4.28589,,
+settled,60,cobalt,1127,vtd_D7_p75,6.84925,,
+settled,60,cobalt,1127,vtd_D7_p90,14.96142,,
+settled,60,cobalt,1127,share_zero_D7,0.00621,0.00266,0.01065
+settled,60,cobalt,1127,share_negative_D7,0.12511,0.10914,0.14108
+settled,60,cobalt,1127,mean_vtd_D7,6.5394,3.40338,10.12843
+settled,60,cobalt,1127,clipped_mean_vtd_D7,4.5619,3.56801,5.54963
+settled,60,cobalt,1127,vtd_D60_p10,-4.72293,,
+settled,60,cobalt,1127,vtd_D60_p25,1.19772,,
+settled,60,cobalt,1127,vtd_D60_p50,4.6857,,
+settled,60,cobalt,1127,vtd_D60_p75,9.46516,,
+settled,60,cobalt,1127,vtd_D60_p90,37.76698,,
+settled,60,cobalt,1127,share_zero_D60,0.00444,0.00177,0.00799
+settled,60,cobalt,1127,share_negative_D60,0.12067,0.1047,0.13576
+settled,60,cobalt,1127,mean_vtd_D60,14.625,8.73021,21.04062
+settled,60,cobalt,1127,clipped_mean_vtd_D60,7.40171,5.93076,8.93583
+settled,60,cobalt,1127,share_no_change_after_D7,0.5732,0.54836,0.59716
+settled,60,cobalt,1127,share_1_changed_intervals,0.14286,0.12689,0.1606
+settled,60,cobalt,1127,share_2_changed_intervals,0.063,0.05146,0.07542
+settled,60,cobalt,1127,share_3plus_changed_intervals,0.22094,0.20053,0.24135
+settled,60,cobalt,1127,share_changed_in_last_interval,0.17125,0.15173,0.18988
+settled,60,cobalt,1127,changers_median_last_change_horizon,40.0,,
+settled,60,cobalt,1127,changers_median_movement,14.38254,,
+settled,60,cobalt,1127,mean_movement_D7_to_h,36.36494,27.36166,47.89618
+settled,60,cobalt,1127,mean_net_D7_to_h,8.0856,3.67685,12.61512
+settled,60,cobalt,1127,mean_gains,22.22527,16.31396,29.45072
+settled,60,cobalt,1127,mean_losses,14.13967,10.08552,18.8844
+settled,60,cobalt,1127,share_users_gain_100plus,0.02573,0.01863,0.03372
+settled,60,cobalt,1127,share_users_loss_100plus,0.01952,0.01331,0.02662
+settled,60,cobalt,1127,movement_share_top_1pct,0.41016,,
+settled,60,cobalt,1127,movement_share_top_user,0.13733,,
+settled,60,cobalt,1127,mean_vtd_without_top_user,12.64653,,
+settled,60,cobalt,1127,top_user_effect_on_mean,1.97847,,
+settled,60,cobalt,1127,top_user_variance_share,0.27232,,
+settled,60,dune,872,days_observed_p10,142.1,,
+settled,60,dune,872,days_observed_p50,244.0,,
+settled,60,dune,872,days_observed_p90,372.0,,
+settled,60,dune,872,vtd_D7_p10,0.59291,,
+settled,60,dune,872,vtd_D7_p25,2.3006,,
+settled,60,dune,872,vtd_D7_p50,4.54351,,
+settled,60,dune,872,vtd_D7_p75,8.76715,,
+settled,60,dune,872,vtd_D7_p90,18.93577,,
+settled,60,dune,872,share_zero_D7,0.00229,0.0,0.00573
+settled,60,dune,872,share_negative_D7,0.09174,0.07683,0.10786
+settled,60,dune,872,mean_vtd_D7,14.70004,5.57176,24.78151
+settled,60,dune,872,clipped_mean_vtd_D7,7.64291,6.32767,9.02976
+settled,60,dune,872,vtd_D60_p10,0.03811,,
+settled,60,dune,872,vtd_D60_p25,2.33596,,
+settled,60,dune,872,vtd_D60_p50,4.62879,,
+settled,60,dune,872,vtd_D60_p75,10.73277,,
+settled,60,dune,872,vtd_D60_p90,35.24209,,
+settled,60,dune,872,share_zero_D60,0.00229,0.0,0.00573
+settled,60,dune,872,share_negative_D60,0.09633,0.08028,0.11353
+settled,60,dune,872,mean_vtd_D60,25.32477,13.7799,38.15788
+settled,60,dune,872,clipped_mean_vtd_D60,11.01559,9.40321,12.59657
+settled,60,dune,872,share_no_change_after_D7,0.64679,0.62041,0.67317
+settled,60,dune,872,share_1_changed_intervals,0.1422,0.12385,0.1617
+settled,60,dune,872,share_2_changed_intervals,0.06766,0.0539,0.08142
+settled,60,dune,872,share_3plus_changed_intervals,0.14335,0.12385,0.1617
+settled,60,dune,872,share_changed_in_last_interval,0.10665,0.08945,0.12271
+settled,60,dune,872,changers_median_last_change_horizon,40.0,,
+settled,60,dune,872,changers_median_movement,7.85711,,
+settled,60,dune,872,mean_movement_D7_to_h,24.59887,16.27077,33.79993
+settled,60,dune,872,mean_net_D7_to_h,10.62473,4.8644,17.54551
+settled,60,dune,872,mean_gains,17.6118,11.36182,24.84732
+settled,60,dune,872,mean_losses,6.98707,3.70504,10.94402
+settled,60,dune,872,share_users_gain_100plus,0.02408,0.01606,0.03211
+settled,60,dune,872,share_users_loss_100plus,0.00229,0.0,0.00573
+settled,60,dune,872,movement_share_top_1pct,0.54403,,
+settled,60,dune,872,movement_share_top_user,0.11753,,
+settled,60,dune,872,mean_vtd_without_top_user,21.91766,,
+settled,60,dune,872,top_user_effect_on_mean,3.40711,,
+settled,60,dune,872,top_user_variance_share,0.22689,,
+settled,60,ember,355,days_observed_p10,84.0,,
+settled,60,ember,355,days_observed_p50,123.0,,
+settled,60,ember,355,days_observed_p90,153.0,,
+settled,60,ember,355,vtd_D7_p10,0.9247,,
+settled,60,ember,355,vtd_D7_p25,0.95203,,
+settled,60,ember,355,vtd_D7_p50,2.39401,,
+settled,60,ember,355,vtd_D7_p75,4.77372,,
+settled,60,ember,355,vtd_D7_p90,9.53906,,
+settled,60,ember,355,share_zero_D7,0.00282,0.0,0.00845
+settled,60,ember,355,share_negative_D7,0.07887,0.05634,0.10141
+settled,60,ember,355,mean_vtd_D7,3.15948,1.25117,5.01884
+settled,60,ember,355,clipped_mean_vtd_D7,3.37302,1.92102,4.83129
+settled,60,ember,355,vtd_D60_p10,-1.12483,,
+settled,60,ember,355,vtd_D60_p25,0.95096,,
+settled,60,ember,355,vtd_D60_p50,2.84766,,
+settled,60,ember,355,vtd_D60_p75,5.78074,,
+settled,60,ember,355,vtd_D60_p90,15.41094,,
+settled,60,ember,355,share_zero_D60,0.0,0.0,0.0
+settled,60,ember,355,share_negative_D60,0.11268,0.08451,0.14085
+settled,60,ember,355,mean_vtd_D60,3.91325,-2.01277,9.15314
+settled,60,ember,355,clipped_mean_vtd_D60,3.78342,1.83637,5.83016
+settled,60,ember,355,share_no_change_after_D7,0.67042,0.63099,0.71268
+settled,60,ember,355,share_1_changed_intervals,0.11831,0.09014,0.1493
+settled,60,ember,355,share_2_changed_intervals,0.04225,0.02535,0.05915
+settled,60,ember,355,share_3plus_changed_intervals,0.16901,0.13521,0.2
+settled,60,ember,355,share_changed_in_last_interval,0.10704,0.08169,0.13239
+settled,60,ember,355,changers_median_last_change_horizon,40.0,,
+settled,60,ember,355,changers_median_movement,8.10928,,
+settled,60,ember,355,mean_movement_D7_to_h,17.91572,9.27955,28.12654
+settled,60,ember,355,mean_net_D7_to_h,0.75376,-4.01553,5.20711
+settled,60,ember,355,mean_gains,9.33474,4.53707,15.2021
+settled,60,ember,355,mean_losses,8.58098,3.91135,14.11665
+settled,60,ember,355,share_users_gain_100plus,0.01408,0.00563,0.02535
+settled,60,ember,355,share_users_loss_100plus,0.00845,0.00282,0.0169
+settled,60,ember,355,movement_share_top_1pct,0.5678,,
+settled,60,ember,355,movement_share_top_user,0.25738,,
+settled,60,ember,355,mean_vtd_without_top_user,6.6581,,
+settled,60,ember,355,top_user_effect_on_mean,-2.74485,,
+settled,60,ember,355,top_user_variance_share,0.6257,,
+settled,60,fjord,160,days_observed_p10,79.8,,
+settled,60,fjord,160,days_observed_p50,94.0,,
+settled,60,fjord,160,days_observed_p90,130.1,,
+settled,60,fjord,160,vtd_D7_p10,-4.58112,,
+settled,60,fjord,160,vtd_D7_p25,0.95911,,
+settled,60,fjord,160,vtd_D7_p50,4.74836,,
+settled,60,fjord,160,vtd_D7_p75,9.55221,,
+settled,60,fjord,160,vtd_D7_p90,24.1034,,
+settled,60,fjord,160,share_zero_D7,0.025,0.00625,0.04375
+settled,60,fjord,160,share_negative_D7,0.1375,0.09375,0.18156
+settled,60,fjord,160,mean_vtd_D7,4.4782,-2.6858,11.11878
+settled,60,fjord,160,clipped_mean_vtd_D7,5.67102,2.07176,9.13801
+settled,60,fjord,160,vtd_D60_p10,-5.55899,,
+settled,60,fjord,160,vtd_D60_p25,1.18687,,
+settled,60,fjord,160,vtd_D60_p50,4.78693,,
+settled,60,fjord,160,vtd_D60_p75,14.35817,,
+settled,60,fjord,160,vtd_D60_p90,47.86358,,
+settled,60,fjord,160,share_zero_D60,0.0125,0.0,0.025
+settled,60,fjord,160,share_negative_D60,0.14375,0.1,0.1875
+settled,60,fjord,160,mean_vtd_D60,14.8528,4.83647,25.12195
+settled,60,fjord,160,clipped_mean_vtd_D60,10.72199,6.33773,15.21291
+settled,60,fjord,160,share_no_change_after_D7,0.5375,0.475,0.60625
+settled,60,fjord,160,share_1_changed_intervals,0.11875,0.075,0.1625
+settled,60,fjord,160,share_2_changed_intervals,0.1,0.0625,0.14375
+settled,60,fjord,160,share_3plus_changed_intervals,0.24375,0.1875,0.3
+settled,60,fjord,160,share_changed_in_last_interval,0.15,0.10625,0.2
+settled,60,fjord,160,changers_median_last_change_horizon,45.0,,
+settled,60,fjord,160,changers_median_movement,16.30971,,
+settled,60,fjord,160,mean_movement_D7_to_h,34.24818,19.27929,51.47657
+settled,60,fjord,160,mean_net_D7_to_h,10.3746,5.06321,16.2125
+settled,60,fjord,160,mean_gains,22.31139,12.69454,33.24989
+settled,60,fjord,160,mean_losses,11.93679,6.11646,18.37255
+settled,60,fjord,160,share_users_gain_100plus,0.0375,0.0125,0.0625
+settled,60,fjord,160,share_users_loss_100plus,0.0,0.0,0.0
+settled,60,fjord,160,movement_share_top_1pct,0.38524,,
+settled,60,fjord,160,movement_share_top_user,0.19952,,
+settled,60,fjord,160,mean_vtd_without_top_user,11.5705,,
+settled,60,fjord,160,top_user_effect_on_mean,3.2823,,
+settled,60,fjord,160,top_user_variance_share,0.29168,,
+settled,60,grove,44,days_observed_p10,76.0,,
+settled,60,grove,44,days_observed_p50,87.0,,
+settled,60,grove,44,days_observed_p90,132.8,,
+settled,60,grove,44,vtd_D7_p10,-3.03001,,
+settled,60,grove,44,vtd_D7_p25,0.95609,,
+settled,60,grove,44,vtd_D7_p50,2.40741,,
+settled,60,grove,44,vtd_D7_p75,4.787,,
+settled,60,grove,44,vtd_D7_p90,9.28069,,
+settled,60,grove,44,share_zero_D7,0.0,0.0,0.0
+settled,60,grove,44,share_negative_D7,0.18182,0.09091,0.27273
+settled,60,grove,44,mean_vtd_D7,1.49364,-1.60249,4.15903
+settled,60,grove,44,clipped_mean_vtd_D7,1.49364,-1.60249,4.15903
+settled,60,grove,44,vtd_D60_p10,-2.69403,,
+settled,60,grove,44,vtd_D60_p25,1.13432,,
+settled,60,grove,44,vtd_D60_p50,2.7052,,
+settled,60,grove,44,vtd_D60_p75,4.79055,,
+settled,60,grove,44,vtd_D60_p90,13.03573,,
+settled,60,grove,44,share_zero_D60,0.0,0.0,0.0
+settled,60,grove,44,share_negative_D60,0.13636,0.06818,0.22727
+settled,60,grove,44,mean_vtd_D60,-3.90881,-20.17473,6.05143
+settled,60,grove,44,clipped_mean_vtd_D60,1.87583,-3.11409,6.07562
+settled,60,grove,44,share_no_change_after_D7,0.75,0.63636,0.86364
+settled,60,grove,44,share_1_changed_intervals,0.04545,0.0,0.09091
+settled,60,grove,44,share_2_changed_intervals,0.06818,0.02273,0.13636
+settled,60,grove,44,share_3plus_changed_intervals,0.13636,0.06818,0.22727
+settled,60,grove,44,share_changed_in_last_interval,0.06818,0.02273,0.13636
+settled,60,grove,44,changers_median_last_change_horizon,40.0,,
+settled,60,grove,44,changers_median_movement,6.56641,,
+settled,60,grove,44,mean_movement_D7_to_h,10.54344,1.41333,24.26495
+settled,60,grove,44,mean_net_D7_to_h,-5.40245,-19.13484,2.25426
+settled,60,grove,44,mean_gains,2.5705,0.81818,4.78995
+settled,60,grove,44,mean_losses,7.97294,0.23351,21.72839
+settled,60,grove,44,share_users_gain_100plus,0.0,0.0,0.0
+settled,60,grove,44,share_users_loss_100plus,0.02273,0.0,0.06818
+settled,60,grove,44,movement_share_top_1pct,0.69512,,
+settled,60,grove,44,movement_share_top_user,0.69512,,
+settled,60,grove,44,mean_vtd_without_top_user,4.24503,,
+settled,60,grove,44,top_user_effect_on_mean,-8.15384,,
+settled,60,grove,44,top_user_variance_share,0.94513,,
+settled,60,harbor,14,days_observed_p10,90.7,,
+settled,60,harbor,14,days_observed_p50,221.0,,
+settled,60,harbor,14,days_observed_p90,405.7,,
+settled,60,harbor,14,vtd_D7_p10,-31.41712,,
+settled,60,harbor,14,vtd_D7_p25,-0.19787,,
+settled,60,harbor,14,vtd_D7_p50,1.64467,,
+settled,60,harbor,14,vtd_D7_p75,6.97774,,
+settled,60,harbor,14,vtd_D7_p90,13.31582,,
+settled,60,harbor,14,share_zero_D7,0.07143,0.0,0.21429
+settled,60,harbor,14,share_negative_D7,0.28571,0.07143,0.5
+settled,60,harbor,14,mean_vtd_D7,-27.0209,-81.47733,6.11643
+settled,60,harbor,14,clipped_mean_vtd_D7,-5.7681,-19.67377,6.11643
+settled,60,harbor,14,vtd_D60_p10,-46.58816,,
+settled,60,harbor,14,vtd_D60_p25,0.24098,,
+settled,60,harbor,14,vtd_D60_p50,5.48326,,
+settled,60,harbor,14,vtd_D60_p75,14.69698,,
+settled,60,harbor,14,vtd_D60_p90,24.32094,,
+settled,60,harbor,14,share_zero_D60,0.07143,0.0,0.21429
+settled,60,harbor,14,share_negative_D60,0.21429,0.07143,0.42857
+settled,60,harbor,14,mean_vtd_D60,-25.20244,-79.2265,10.27988
+settled,60,harbor,14,clipped_mean_vtd_D60,-3.94963,-19.85621,10.30948
+settled,60,harbor,14,share_no_change_after_D7,0.42857,0.21429,0.64286
+settled,60,harbor,14,share_1_changed_intervals,0.14286,0.0,0.28571
+settled,60,harbor,14,share_2_changed_intervals,0.07143,0.0,0.21429
+settled,60,harbor,14,share_3plus_changed_intervals,0.35714,0.14286,0.57143
+settled,60,harbor,14,share_changed_in_last_interval,0.35714,0.14286,0.57143
+settled,60,harbor,14,changers_median_last_change_horizon,60.0,,
+settled,60,harbor,14,changers_median_movement,23.24498,,
+settled,60,harbor,14,mean_movement_D7_to_h,22.30857,9.07262,38.15179
+settled,60,harbor,14,mean_net_D7_to_h,1.81846,-7.28486,9.73286
+settled,60,harbor,14,mean_gains,12.06351,4.78563,20.59188
+settled,60,harbor,14,mean_losses,10.24505,1.60356,19.72215
+settled,60,harbor,14,share_users_gain_100plus,0.0,0.0,0.0
+settled,60,harbor,14,share_users_loss_100plus,0.0,0.0,0.0
+settled,60,harbor,14,movement_share_top_1pct,0.38499,,
+settled,60,harbor,14,movement_share_top_user,0.38499,,
+settled,60,harbor,14,mean_vtd_without_top_user,3.43886,,
+settled,60,harbor,14,top_user_effect_on_mean,-28.6413,,
+settled,60,harbor,14,top_user_variance_share,0.88629,,
+settled,120,aurora,1635,days_observed_p10,146.0,,
+settled,120,aurora,1635,days_observed_p50,173.0,,
+settled,120,aurora,1635,days_observed_p90,191.0,,
+settled,120,aurora,1635,vtd_D7_p10,-2.36024,,
+settled,120,aurora,1635,vtd_D7_p25,0.95494,,
+settled,120,aurora,1635,vtd_D7_p50,4.52026,,
+settled,120,aurora,1635,vtd_D7_p75,7.04909,,
+settled,120,aurora,1635,vtd_D7_p90,14.36875,,
+settled,120,aurora,1635,share_zero_D7,0.01162,0.00734,0.0159
+settled,120,aurora,1635,share_negative_D7,0.12355,0.11128,0.13639
+settled,120,aurora,1635,mean_vtd_D7,1.70322,-2.01642,5.00376
+settled,120,aurora,1635,clipped_mean_vtd_D7,3.96415,3.13784,4.78975
+settled,120,aurora,1635,vtd_D120_p10,-0.92854,,
+settled,120,aurora,1635,vtd_D120_p25,1.86427,,
+settled,120,aurora,1635,vtd_D120_p50,4.68081,,
+settled,120,aurora,1635,vtd_D120_p75,11.29129,,
+settled,120,aurora,1635,vtd_D120_p90,38.21215,,
+settled,120,aurora,1635,share_zero_D120,0.00673,0.00367,0.00979
+settled,120,aurora,1635,share_negative_D120,0.1107,0.09847,0.12355
+settled,120,aurora,1635,mean_vtd_D120,38.42584,16.95478,65.3856
+settled,120,aurora,1635,clipped_mean_vtd_D120,8.75715,7.44074,10.02327
+settled,120,aurora,1635,share_no_change_after_D7,0.55535,0.53578,0.57431
+settled,120,aurora,1635,share_1_changed_intervals,0.14679,0.13211,0.16086
+settled,120,aurora,1635,share_2_changed_intervals,0.07706,0.06667,0.08807
+settled,120,aurora,1635,share_3plus_changed_intervals,0.2208,0.20428,0.23853
+settled,120,aurora,1635,share_changed_in_last_interval,0.15596,0.14067,0.17064
+settled,120,aurora,1635,changers_median_last_change_horizon,60.0,,
+settled,120,aurora,1635,changers_median_movement,14.39326,,
+settled,120,aurora,1635,mean_movement_D7_to_h,83.72733,48.89815,128.57395
+settled,120,aurora,1635,mean_net_D7_to_h,36.72262,16.771,62.00935
+settled,120,aurora,1635,mean_gains,60.22498,32.98584,95.48481
+settled,120,aurora,1635,mean_losses,23.50236,15.50766,33.25841
+settled,120,aurora,1635,share_users_gain_100plus,0.03914,0.03119,0.04709
+settled,120,aurora,1635,share_users_loss_100plus,0.01651,0.01162,0.02202
+settled,120,aurora,1635,movement_share_top_1pct,0.6066,,
+settled,120,aurora,1635,movement_share_top_user,0.22121,,
+settled,120,aurora,1635,mean_vtd_without_top_user,26.50403,,
+settled,120,aurora,1635,top_user_effect_on_mean,11.92181,,
+settled,120,aurora,1635,top_user_variance_share,0.6714,,
+settled,120,borealis,1628,days_observed_p10,138.0,,
+settled,120,borealis,1628,days_observed_p50,157.0,,
+settled,120,borealis,1628,days_observed_p90,224.0,,
+settled,120,borealis,1628,vtd_D7_p10,-0.00001,,
+settled,120,borealis,1628,vtd_D7_p25,0.96382,,
+settled,120,borealis,1628,vtd_D7_p50,4.37817,,
+settled,120,borealis,1628,vtd_D7_p75,6.6022,,
+settled,120,borealis,1628,vtd_D7_p90,14.11549,,
+settled,120,borealis,1628,share_zero_D7,0.00553,0.00246,0.0086
+settled,120,borealis,1628,share_negative_D7,0.10012,0.08784,0.11302
+settled,120,borealis,1628,mean_vtd_D7,1.92527,-0.33695,3.91272
+settled,120,borealis,1628,clipped_mean_vtd_D7,3.94683,3.17092,4.71802
+settled,120,borealis,1628,vtd_D120_p10,-0.55638,,
+settled,120,borealis,1628,vtd_D120_p25,1.48519,,
+settled,120,borealis,1628,vtd_D120_p50,4.67013,,
+settled,120,borealis,1628,vtd_D120_p75,10.15688,,
+settled,120,borealis,1628,vtd_D120_p90,32.59575,,
+settled,120,borealis,1628,share_zero_D120,0.0043,0.00184,0.00676
+settled,120,borealis,1628,share_negative_D120,0.10565,0.09337,0.11855
+settled,120,borealis,1628,mean_vtd_D120,-4.89963,-39.95017,18.41815
+settled,120,borealis,1628,clipped_mean_vtd_D120,8.21795,6.90723,9.5354
+settled,120,borealis,1628,share_no_change_after_D7,0.58047,0.55958,0.60074
+settled,120,borealis,1628,share_1_changed_intervals,0.13759,0.12405,0.15172
+settled,120,borealis,1628,share_2_changed_intervals,0.05651,0.04668,0.06572
+settled,120,borealis,1628,share_3plus_changed_intervals,0.22543,0.20885,0.24324
+settled,120,borealis,1628,share_changed_in_last_interval,0.15725,0.14251,0.17199
+settled,120,borealis,1628,changers_median_last_change_horizon,60.0,,
+settled,120,borealis,1628,changers_median_movement,14.12752,,
+settled,120,borealis,1628,mean_movement_D7_to_h,84.83831,53.25099,125.60493
+settled,120,borealis,1628,mean_net_D7_to_h,-6.8249,-41.92758,16.08576
+settled,120,borealis,1628,mean_gains,39.00671,27.74222,53.37172
+settled,120,borealis,1628,mean_losses,45.83161,21.28593,80.94287
+settled,120,borealis,1628,share_users_gain_100plus,0.04054,0.03256,0.04853
+settled,120,borealis,1628,share_users_loss_100plus,0.02334,0.0172,0.0301
+settled,120,borealis,1628,movement_share_top_1pct,0.60526,,
+settled,120,borealis,1628,movement_share_top_user,0.20301,,
+settled,120,borealis,1628,mean_vtd_without_top_user,12.28415,,
+settled,120,borealis,1628,top_user_effect_on_mean,-17.18378,,
+settled,120,borealis,1628,top_user_variance_share,0.89515,,
+settled,120,cobalt,808,days_observed_p10,141.0,,
+settled,120,cobalt,808,days_observed_p50,175.0,,
+settled,120,cobalt,808,days_observed_p90,233.0,,
+settled,120,cobalt,808,vtd_D7_p10,-1.96985,,
+settled,120,cobalt,808,vtd_D7_p25,0.94507,,
+settled,120,cobalt,808,vtd_D7_p50,4.4823,,
+settled,120,cobalt,808,vtd_D7_p75,6.99949,,
+settled,120,cobalt,808,vtd_D7_p90,15.70431,,
+settled,120,cobalt,808,share_zero_D7,0.00495,0.00124,0.0099
+settled,120,cobalt,808,share_negative_D7,0.12376,0.10396,0.14356
+settled,120,cobalt,808,mean_vtd_D7,7.64208,4.07517,12.14743
+settled,120,cobalt,808,clipped_mean_vtd_D7,4.37582,3.27303,5.58597
+settled,120,cobalt,808,vtd_D120_p10,-7.9322,,
+settled,120,cobalt,808,vtd_D120_p25,1.13494,,
+settled,120,cobalt,808,vtd_D120_p50,4.68688,,
+settled,120,cobalt,808,vtd_D120_p75,10.55146,,
+settled,120,cobalt,808,vtd_D120_p90,42.30553,,
+settled,120,cobalt,808,share_zero_D120,0.00371,0.00124,0.00743
+settled,120,cobalt,808,share_negative_D120,0.12748,0.10767,0.14728
+settled,120,cobalt,808,mean_vtd_D120,-6.81718,-40.21257,19.06192
+settled,120,cobalt,808,clipped_mean_vtd_D120,7.72463,5.78782,9.80711
+settled,120,cobalt,808,share_no_change_after_D7,0.55817,0.52847,0.58787
+settled,120,cobalt,808,share_1_changed_intervals,0.12871,0.11015,0.14851
+settled,120,cobalt,808,share_2_changed_intervals,0.05817,0.04455,0.07178
+settled,120,cobalt,808,share_3plus_changed_intervals,0.25495,0.2302,0.28094
+settled,120,cobalt,808,share_changed_in_last_interval,0.19431,0.17079,0.21782
+settled,120,cobalt,808,changers_median_last_change_horizon,90.0,,
+settled,120,cobalt,808,changers_median_movement,22.74751,,
+settled,120,cobalt,808,mean_movement_D7_to_h,80.15959,44.62891,127.08201
+settled,120,cobalt,808,mean_net_D7_to_h,-14.45926,-48.38412,11.40752
+settled,120,cobalt,808,mean_gains,32.85016,23.59482,43.38586
+settled,120,cobalt,808,mean_losses,47.30942,17.06199,87.41894
+settled,120,cobalt,808,share_users_gain_100plus,0.04455,0.03335,0.05693
+settled,120,cobalt,808,share_users_loss_100plus,0.03094,0.02104,0.04084
+settled,120,cobalt,808,movement_share_top_1pct,0.57407,,
+settled,120,cobalt,808,movement_share_top_user,0.26321,,
+settled,120,cobalt,808,mean_vtd_without_top_user,4.81209,,
+settled,120,cobalt,808,top_user_effect_on_mean,-11.62927,,
+settled,120,cobalt,808,top_user_variance_share,0.44993,,
+settled,120,dune,804,days_observed_p10,169.0,,
+settled,120,dune,804,days_observed_p50,247.0,,
+settled,120,dune,804,days_observed_p90,373.7,,
+settled,120,dune,804,vtd_D7_p10,0.88233,,
+settled,120,dune,804,vtd_D7_p25,2.31922,,
+settled,120,dune,804,vtd_D7_p50,4.55558,,
+settled,120,dune,804,vtd_D7_p75,8.78669,,
+settled,120,dune,804,vtd_D7_p90,19.30717,,
+settled,120,dune,804,share_zero_D7,0.00249,0.0,0.00622
+settled,120,dune,804,share_negative_D7,0.08209,0.06716,0.09826
+settled,120,dune,804,mean_vtd_D7,15.78825,5.40757,26.80514
+settled,120,dune,804,clipped_mean_vtd_D7,8.23487,6.84871,9.59091
+settled,120,dune,804,vtd_D120_p10,0.86839,,
+settled,120,dune,804,vtd_D120_p25,2.36125,,
+settled,120,dune,804,vtd_D120_p50,4.65504,,
+settled,120,dune,804,vtd_D120_p75,13.03562,,
+settled,120,dune,804,vtd_D120_p90,42.4371,,
+settled,120,dune,804,share_zero_D120,0.00249,0.0,0.00622
+settled,120,dune,804,share_negative_D120,0.08706,0.0709,0.10448
+settled,120,dune,804,mean_vtd_D120,32.33943,19.36963,46.17495
+settled,120,dune,804,clipped_mean_vtd_D120,12.29989,10.57115,14.03584
+settled,120,dune,804,share_no_change_after_D7,0.61816,0.58949,0.64558
+settled,120,dune,804,share_1_changed_intervals,0.15672,0.13433,0.1791
+settled,120,dune,804,share_2_changed_intervals,0.06592,0.05218,0.08085
+settled,120,dune,804,share_3plus_changed_intervals,0.1592,0.13682,0.18159
+settled,120,dune,804,share_changed_in_last_interval,0.13433,0.11567,0.15547
+settled,120,dune,804,changers_median_last_change_horizon,60.0,,
+settled,120,dune,804,changers_median_movement,9.34771,,
+settled,120,dune,804,mean_movement_D7_to_h,31.74246,22.17329,43.21456
+settled,120,dune,804,mean_net_D7_to_h,16.55119,9.88413,24.688
+settled,120,dune,804,mean_gains,24.14682,16.25388,33.64981
+settled,120,dune,804,mean_losses,7.59564,5.15782,10.66446
+settled,120,dune,804,share_users_gain_100plus,0.03109,0.02114,0.04229
+settled,120,dune,804,share_users_loss_100plus,0.00498,0.00124,0.00995
+settled,120,dune,804,movement_share_top_1pct,0.47548,,
+settled,120,dune,804,movement_share_top_user,0.12231,,
+settled,120,dune,804,mean_vtd_without_top_user,28.65254,,
+settled,120,dune,804,top_user_effect_on_mean,3.6869,,
+settled,120,dune,804,top_user_variance_share,0.21054,,
+settled,120,ember,129,days_observed_p10,135.0,,
+settled,120,ember,129,days_observed_p50,144.0,,
+settled,120,ember,129,days_observed_p90,167.0,,
+settled,120,ember,129,vtd_D7_p10,0.86599,,
+settled,120,ember,129,vtd_D7_p25,0.94651,,
+settled,120,ember,129,vtd_D7_p50,2.36147,,
+settled,120,ember,129,vtd_D7_p75,4.73134,,
+settled,120,ember,129,vtd_D7_p90,9.40162,,
+settled,120,ember,129,share_zero_D7,0.0,0.0,0.0
+settled,120,ember,129,share_negative_D7,0.07752,0.03876,0.11628
+settled,120,ember,129,mean_vtd_D7,3.58312,2.08055,5.20706
+settled,120,ember,129,clipped_mean_vtd_D7,3.58312,2.08055,5.20706
+settled,120,ember,129,vtd_D120_p10,0.38342,,
+settled,120,ember,129,vtd_D120_p25,0.94729,,
+settled,120,ember,129,vtd_D120_p50,2.83454,,
+settled,120,ember,129,vtd_D120_p75,7.06283,,
+settled,120,ember,129,vtd_D120_p90,22.27078,,
+settled,120,ember,129,share_zero_D120,0.0,0.0,0.0
+settled,120,ember,129,share_negative_D120,0.10078,0.06202,0.14729
+settled,120,ember,129,mean_vtd_D120,4.04743,-11.39578,16.09898
+settled,120,ember,129,clipped_mean_vtd_D120,6.11179,2.65829,9.66203
+settled,120,ember,129,share_no_change_after_D7,0.62016,0.55039,0.68992
+settled,120,ember,129,share_1_changed_intervals,0.13178,0.08527,0.17829
+settled,120,ember,129,share_2_changed_intervals,0.03876,0.0155,0.06977
+settled,120,ember,129,share_3plus_changed_intervals,0.2093,0.14729,0.27132
+settled,120,ember,129,share_changed_in_last_interval,0.14729,0.09302,0.20155
+settled,120,ember,129,changers_median_last_change_horizon,90.0,,
+settled,120,ember,129,changers_median_movement,8.56952,,
+settled,120,ember,129,mean_movement_D7_to_h,25.32735,10.79767,43.16026
+settled,120,ember,129,mean_net_D7_to_h,0.46431,-14.69741,12.0314
+settled,120,ember,129,mean_gains,12.89583,5.68632,21.2562
+settled,120,ember,129,mean_losses,12.43152,2.86733,27.80099
+settled,120,ember,129,share_users_gain_100plus,0.0155,0.0,0.03101
+settled,120,ember,129,share_users_loss_100plus,0.00775,0.0,0.02326
+settled,120,ember,129,movement_share_top_1pct,0.32812,,
+settled,120,ember,129,movement_share_top_user,0.32812,,
+settled,120,ember,129,mean_vtd_without_top_user,11.36907,,
+settled,120,ember,129,top_user_effect_on_mean,-7.32164,,
+settled,120,ember,129,top_user_variance_share,0.72132,,
+settled,120,fjord,14,days_observed_p10,133.6,,
+settled,120,fjord,14,days_observed_p50,137.0,,
+settled,120,fjord,14,days_observed_p90,138.4,,
+settled,120,fjord,14,vtd_D7_p10,-14.6134,,
+settled,120,fjord,14,vtd_D7_p25,-0.38064,,
+settled,120,fjord,14,vtd_D7_p50,2.9553,,
+settled,120,fjord,14,vtd_D7_p75,8.9831,,
+settled,120,fjord,14,vtd_D7_p90,20.99535,,
+settled,120,fjord,14,share_zero_D7,0.07143,0.0,0.21429
+settled,120,fjord,14,share_negative_D7,0.28571,0.07143,0.5
+settled,120,fjord,14,mean_vtd_D7,13.12711,-2.39018,37.43372
+settled,120,fjord,14,clipped_mean_vtd_D7,8.27348,-2.39018,22.9683
+settled,120,fjord,14,vtd_D120_p10,-21.0245,,
+settled,120,fjord,14,vtd_D120_p25,-3.86864,,
+settled,120,fjord,14,vtd_D120_p50,13.59685,,
+settled,120,fjord,14,vtd_D120_p75,23.89418,,
+settled,120,fjord,14,vtd_D120_p90,40.79867,,
+settled,120,fjord,14,share_zero_D120,0.0,0.0,0.0
+settled,120,fjord,14,share_negative_D120,0.28571,0.07143,0.5
+settled,120,fjord,14,mean_vtd_D120,105.99719,1.97385,300.04687
+settled,120,fjord,14,clipped_mean_vtd_D120,14.61271,1.63672,29.23794
+settled,120,fjord,14,share_no_change_after_D7,0.21429,0.07143,0.42857
+settled,120,fjord,14,share_1_changed_intervals,0.07143,0.0,0.21429
+settled,120,fjord,14,share_2_changed_intervals,0.21429,0.07143,0.42857
+settled,120,fjord,14,share_3plus_changed_intervals,0.5,0.28571,0.71429
+settled,120,fjord,14,share_changed_in_last_interval,0.35714,0.14286,0.57143
+settled,120,fjord,14,changers_median_last_change_horizon,60.0,,
+settled,120,fjord,14,changers_median_movement,41.63297,,
+settled,120,fjord,14,mean_movement_D7_to_h,166.55399,24.09656,427.23475
+settled,120,fjord,14,mean_net_D7_to_h,92.87008,-0.40994,262.71291
+settled,120,fjord,14,mean_gains,129.71204,14.47115,346.02467
+settled,120,fjord,14,mean_losses,36.84196,7.94503,81.9171
+settled,120,fjord,14,share_users_gain_100plus,0.07143,0.0,0.21429
+settled,120,fjord,14,share_users_loss_100plus,0.0,0.0,0.0
+settled,120,fjord,14,movement_share_top_1pct,0.79783,,
+settled,120,fjord,14,movement_share_top_user,0.79783,,
+settled,120,fjord,14,mean_vtd_without_top_user,8.04446,,
+settled,120,fjord,14,top_user_effect_on_mean,97.95273,,
+settled,120,fjord,14,top_user_variance_share,0.92557,,
+settled,120,grove,5,days_observed_p10,134.4,,
+settled,120,grove,5,days_observed_p50,135.0,,
+settled,120,grove,5,days_observed_p90,148.6,,
+settled,120,grove,5,vtd_D7_p10,-0.5579,,
+settled,120,grove,5,vtd_D7_p25,1.41471,,
+settled,120,grove,5,vtd_D7_p50,2.33459,,
+settled,120,grove,5,vtd_D7_p75,3.07745,,
+settled,120,grove,5,vtd_D7_p90,4.07435,,
+settled,120,grove,5,share_zero_D7,0.0,0.0,0.0
+settled,120,grove,5,share_negative_D7,0.2,0.0,0.6
+settled,120,grove,5,mean_vtd_D7,1.93854,0.28361,3.4449
+settled,120,grove,5,clipped_mean_vtd_D7,1.93854,0.28361,3.4449
+settled,120,grove,5,vtd_D120_p10,1.78266,,
+settled,120,grove,5,vtd_D120_p25,2.33459,,
+settled,120,grove,5,vtd_D120_p50,3.10245,,
+settled,120,grove,5,vtd_D120_p75,4.69343,,
+settled,120,grove,5,vtd_D120_p90,4.72074,,
+settled,120,grove,5,share_zero_D120,0.0,0.0,0.0
+settled,120,grove,5,share_negative_D120,0.0,0.0,0.0
+settled,120,grove,5,mean_vtd_D120,3.25682,2.27378,4.24897
+settled,120,grove,5,clipped_mean_vtd_D120,3.25682,2.27378,4.24897
+settled,120,grove,5,share_no_change_after_D7,0.6,0.2,1.0
+settled,120,grove,5,share_1_changed_intervals,0.0,0.0,0.0
+settled,120,grove,5,share_2_changed_intervals,0.4,0.0,0.8
+settled,120,grove,5,share_3plus_changed_intervals,0.0,0.0,0.0
+settled,120,grove,5,share_changed_in_last_interval,0.0,0.0,0.0
+settled,120,grove,5,changers_median_last_change_horizon,20.0,,
+settled,120,grove,5,changers_median_movement,3.35665,,
+settled,120,grove,5,mean_movement_D7_to_h,1.34266,0.0,3.93984
+settled,120,grove,5,mean_net_D7_to_h,1.31828,0.0,3.93984
+settled,120,grove,5,mean_gains,1.33047,0.0,3.93984
+settled,120,grove,5,mean_losses,0.01219,0.0,0.02499
+settled,120,grove,5,share_users_gain_100plus,0.0,0.0,0.0
+settled,120,grove,5,share_users_loss_100plus,0.0,0.0,0.0
+settled,120,grove,5,movement_share_top_1pct,0.97812,,
+settled,120,grove,5,movement_share_top_user,0.97812,,
+settled,120,grove,5,mean_vtd_without_top_user,3.71735,,
+settled,120,grove,5,top_user_effect_on_mean,-0.46053,,
+settled,120,grove,5,top_user_variance_share,0.3979,,
+settled,120,harbor,11,days_observed_p10,162.0,,
+settled,120,harbor,11,days_observed_p50,233.0,,
+settled,120,harbor,11,days_observed_p90,406.0,,
+settled,120,harbor,11,vtd_D7_p10,-39.3353,,
+settled,120,harbor,11,vtd_D7_p25,-0.13191,,
+settled,120,harbor,11,vtd_D7_p50,2.32544,,
+settled,120,harbor,11,vtd_D7_p75,8.22469,,
+settled,120,harbor,11,vtd_D7_p90,15.0126,,
+settled,120,harbor,11,share_zero_D7,0.09091,0.0,0.27273
+settled,120,harbor,11,share_negative_D7,0.27273,0.09091,0.45455
+settled,120,harbor,11,mean_vtd_D7,-33.69535,-103.83874,7.75996
+settled,120,harbor,11,clipped_mean_vtd_D7,-6.64633,-24.45336,7.80431
+settled,120,harbor,11,vtd_D120_p10,-43.32674,,
+settled,120,harbor,11,vtd_D120_p25,-21.53265,,
+settled,120,harbor,11,vtd_D120_p50,6.63278,,
+settled,120,harbor,11,vtd_D120_p75,13.79333,,
+settled,120,harbor,11,vtd_D120_p90,26.2685,,
+settled,120,harbor,11,share_zero_D120,0.09091,0.0,0.27273
+settled,120,harbor,11,share_negative_D120,0.27273,0.09091,0.45455
+settled,120,harbor,11,mean_vtd_D120,-31.76893,-102.40989,14.13547
+settled,120,harbor,11,clipped_mean_vtd_D120,-4.7199,-25.11922,14.90065
+settled,120,harbor,11,share_no_change_after_D7,0.36364,0.18182,0.63636
+settled,120,harbor,11,share_1_changed_intervals,0.18182,0.0,0.36364
+settled,120,harbor,11,share_2_changed_intervals,0.09091,0.0,0.27273
+settled,120,harbor,11,share_3plus_changed_intervals,0.36364,0.18182,0.63636
+settled,120,harbor,11,share_changed_in_last_interval,0.18182,0.0,0.36364
+settled,120,harbor,11,changers_median_last_change_horizon,90.0,,
+settled,120,harbor,11,changers_median_movement,25.58455,,
+settled,120,harbor,11,mean_movement_D7_to_h,29.10361,8.88753,55.50578
+settled,120,harbor,11,mean_net_D7_to_h,1.92642,-8.93621,12.01997
+settled,120,harbor,11,mean_gains,15.51502,4.31681,31.50252
+settled,120,harbor,11,mean_losses,13.58859,2.49737,26.48015
+settled,120,harbor,11,share_users_gain_100plus,0.0,0.0,0.0
+settled,120,harbor,11,share_users_loss_100plus,0.0,0.0,0.0
+settled,120,harbor,11,movement_share_top_1pct,0.4926,,
+settled,120,harbor,11,movement_share_top_user,0.4926,,
+settled,120,harbor,11,mean_vtd_without_top_user,4.80811,,
+settled,120,harbor,11,top_user_effect_on_mean,-36.57704,,
+settled,120,harbor,11,top_user_variance_share,0.85857,,
+"settled, 133-200 days observed",120,aurora,1635,days_observed_p10,146.0,,
+"settled, 133-200 days observed",120,aurora,1635,days_observed_p50,173.0,,
+"settled, 133-200 days observed",120,aurora,1635,days_observed_p90,191.0,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D7_p10,-2.36024,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D7_p25,0.95494,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D7_p50,4.52026,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D7_p75,7.04909,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D7_p90,14.36875,,
+"settled, 133-200 days observed",120,aurora,1635,share_zero_D7,0.01162,0.00795,0.0159
+"settled, 133-200 days observed",120,aurora,1635,share_negative_D7,0.12355,0.11131,0.13761
+"settled, 133-200 days observed",120,aurora,1635,mean_vtd_D7,1.70322,-2.31332,4.99625
+"settled, 133-200 days observed",120,aurora,1635,clipped_mean_vtd_D7,3.96415,3.15213,4.73888
+"settled, 133-200 days observed",120,aurora,1635,vtd_D120_p10,-0.92854,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D120_p25,1.86427,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D120_p50,4.68081,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D120_p75,11.29129,,
+"settled, 133-200 days observed",120,aurora,1635,vtd_D120_p90,38.21215,,
+"settled, 133-200 days observed",120,aurora,1635,share_zero_D120,0.00673,0.00367,0.0104
+"settled, 133-200 days observed",120,aurora,1635,share_negative_D120,0.1107,0.09786,0.12294
+"settled, 133-200 days observed",120,aurora,1635,mean_vtd_D120,38.42584,18.22555,63.35289
+"settled, 133-200 days observed",120,aurora,1635,clipped_mean_vtd_D120,8.75715,7.42361,10.03027
+"settled, 133-200 days observed",120,aurora,1635,share_no_change_after_D7,0.55535,0.53456,0.57676
+"settled, 133-200 days observed",120,aurora,1635,share_1_changed_intervals,0.14679,0.13211,0.16147
+"settled, 133-200 days observed",120,aurora,1635,share_2_changed_intervals,0.07706,0.06664,0.08746
+"settled, 133-200 days observed",120,aurora,1635,share_3plus_changed_intervals,0.2208,0.20425,0.23792
+"settled, 133-200 days observed",120,aurora,1635,share_changed_in_last_interval,0.15596,0.14128,0.17003
+"settled, 133-200 days observed",120,aurora,1635,changers_median_last_change_horizon,60.0,,
+"settled, 133-200 days observed",120,aurora,1635,changers_median_movement,14.39326,,
+"settled, 133-200 days observed",120,aurora,1635,mean_movement_D7_to_h,83.72733,49.32299,125.49765
+"settled, 133-200 days observed",120,aurora,1635,mean_net_D7_to_h,36.72262,17.20607,60.86116
+"settled, 133-200 days observed",120,aurora,1635,mean_gains,60.22498,33.46295,92.68226
+"settled, 133-200 days observed",120,aurora,1635,mean_losses,23.50236,15.51799,32.67421
+"settled, 133-200 days observed",120,aurora,1635,share_users_gain_100plus,0.03914,0.0318,0.04771
+"settled, 133-200 days observed",120,aurora,1635,share_users_loss_100plus,0.01651,0.01162,0.02141
+"settled, 133-200 days observed",120,aurora,1635,movement_share_top_1pct,0.6066,,
+"settled, 133-200 days observed",120,aurora,1635,movement_share_top_user,0.22121,,
+"settled, 133-200 days observed",120,aurora,1635,mean_vtd_without_top_user,26.50403,,
+"settled, 133-200 days observed",120,aurora,1635,top_user_effect_on_mean,11.92181,,
+"settled, 133-200 days observed",120,aurora,1635,top_user_variance_share,0.6714,,
+"settled, 133-200 days observed",120,borealis,1161,days_observed_p10,137.0,,
+"settled, 133-200 days observed",120,borealis,1161,days_observed_p50,150.0,,
+"settled, 133-200 days observed",120,borealis,1161,days_observed_p90,162.0,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D7_p10,0.0,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D7_p25,1.04005,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D7_p50,4.37267,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D7_p75,7.01605,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D7_p90,14.20155,,
+"settled, 133-200 days observed",120,borealis,1161,share_zero_D7,0.00689,0.00345,0.0112
+"settled, 133-200 days observed",120,borealis,1161,share_negative_D7,0.09905,0.08613,0.1137
+"settled, 133-200 days observed",120,borealis,1161,mean_vtd_D7,1.74778,-0.74814,3.87925
+"settled, 133-200 days observed",120,borealis,1161,clipped_mean_vtd_D7,4.24124,3.29052,5.1097
+"settled, 133-200 days observed",120,borealis,1161,vtd_D120_p10,-0.43039,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D120_p25,1.42039,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D120_p50,4.71603,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D120_p75,11.62066,,
+"settled, 133-200 days observed",120,borealis,1161,vtd_D120_p90,38.76416,,
+"settled, 133-200 days observed",120,borealis,1161,share_zero_D120,0.00517,0.00172,0.00861
+"settled, 133-200 days observed",120,borealis,1161,share_negative_D120,0.10594,0.09216,0.12145
+"settled, 133-200 days observed",120,borealis,1161,mean_vtd_D120,10.11069,1.46867,19.16832
+"settled, 133-200 days observed",120,borealis,1161,clipped_mean_vtd_D120,8.76321,7.17833,10.33026
+"settled, 133-200 days observed",120,borealis,1161,share_no_change_after_D7,0.57537,0.55297,0.59862
+"settled, 133-200 days observed",120,borealis,1161,share_1_changed_intervals,0.12575,0.11025,0.14212
+"settled, 133-200 days observed",120,borealis,1161,share_2_changed_intervals,0.06202,0.05082,0.07321
+"settled, 133-200 days observed",120,borealis,1161,share_3plus_changed_intervals,0.23686,0.21705,0.25754
+"settled, 133-200 days observed",120,borealis,1161,share_changed_in_last_interval,0.15418,0.13695,0.17145
+"settled, 133-200 days observed",120,borealis,1161,changers_median_last_change_horizon,60.0,,
+"settled, 133-200 days observed",120,borealis,1161,changers_median_movement,16.17373,,
+"settled, 133-200 days observed",120,borealis,1161,mean_movement_D7_to_h,55.39518,44.36386,67.64385
+"settled, 133-200 days observed",120,borealis,1161,mean_net_D7_to_h,8.36291,-0.04854,16.97083
+"settled, 133-200 days observed",120,borealis,1161,mean_gains,31.87904,24.82402,40.56114
+"settled, 133-200 days observed",120,borealis,1161,mean_losses,23.51613,17.50335,30.83682
+"settled, 133-200 days observed",120,borealis,1161,share_users_gain_100plus,0.04651,0.03704,0.05685
+"settled, 133-200 days observed",120,borealis,1161,share_users_loss_100plus,0.02498,0.01809,0.03273
+"settled, 133-200 days observed",120,borealis,1161,movement_share_top_1pct,0.38551,,
+"settled, 133-200 days observed",120,borealis,1161,movement_share_top_user,0.06293,,
+"settled, 133-200 days observed",120,borealis,1161,mean_vtd_without_top_user,6.74766,,
+"settled, 133-200 days observed",120,borealis,1161,top_user_effect_on_mean,3.36304,,
+"settled, 133-200 days observed",120,borealis,1161,top_user_variance_share,0.39103,,
+"settled, 133-200 days observed",120,cobalt,603,days_observed_p10,139.0,,
+"settled, 133-200 days observed",120,cobalt,603,days_observed_p50,161.0,,
+"settled, 133-200 days observed",120,cobalt,603,days_observed_p90,192.0,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D7_p10,-2.55899,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D7_p25,0.94531,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D7_p50,4.61842,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D7_p75,7.08937,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D7_p90,18.56483,,
+"settled, 133-200 days observed",120,cobalt,603,share_zero_D7,0.00498,0.00166,0.00995
+"settled, 133-200 days observed",120,cobalt,603,share_negative_D7,0.13101,0.10779,0.15423
+"settled, 133-200 days observed",120,cobalt,603,mean_vtd_D7,9.15146,4.43489,14.73268
+"settled, 133-200 days observed",120,cobalt,603,clipped_mean_vtd_D7,4.70628,3.23058,6.16813
+"settled, 133-200 days observed",120,cobalt,603,vtd_D120_p10,-13.21206,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D120_p25,1.05976,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D120_p50,4.71451,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D120_p75,11.61512,,
+"settled, 133-200 days observed",120,cobalt,603,vtd_D120_p90,46.78741,,
+"settled, 133-200 days observed",120,cobalt,603,share_zero_D120,0.00332,0.0,0.00829
+"settled, 133-200 days observed",120,cobalt,603,share_negative_D120,0.1393,0.11609,0.16252
+"settled, 133-200 days observed",120,cobalt,603,mean_vtd_D120,1.08045,-28.88987,24.55147
+"settled, 133-200 days observed",120,cobalt,603,clipped_mean_vtd_D120,8.1581,5.72585,10.56116
+"settled, 133-200 days observed",120,cobalt,603,share_no_change_after_D7,0.54229,0.50746,0.57546
+"settled, 133-200 days observed",120,cobalt,603,share_1_changed_intervals,0.12272,0.10116,0.14594
+"settled, 133-200 days observed",120,cobalt,603,share_2_changed_intervals,0.06633,0.04975,0.08292
+"settled, 133-200 days observed",120,cobalt,603,share_3plus_changed_intervals,0.26866,0.23881,0.29685
+"settled, 133-200 days observed",120,cobalt,603,share_changed_in_last_interval,0.20564,0.17745,0.23217
+"settled, 133-200 days observed",120,cobalt,603,changers_median_last_change_horizon,90.0,,
+"settled, 133-200 days observed",120,cobalt,603,changers_median_movement,23.41658,,
+"settled, 133-200 days observed",120,cobalt,603,mean_movement_D7_to_h,80.49112,44.32227,133.50954
+"settled, 133-200 days observed",120,cobalt,603,mean_net_D7_to_h,-8.071,-40.34463,14.97809
+"settled, 133-200 days observed",120,cobalt,603,mean_gains,36.21006,25.52064,49.18146
+"settled, 133-200 days observed",120,cobalt,603,mean_losses,44.28106,16.70088,87.50361
+"settled, 133-200 days observed",120,cobalt,603,share_users_gain_100plus,0.04975,0.03648,0.06468
+"settled, 133-200 days observed",120,cobalt,603,share_users_loss_100plus,0.03151,0.0199,0.04312
+"settled, 133-200 days observed",120,cobalt,603,movement_share_top_1pct,0.52775,,
+"settled, 133-200 days observed",120,cobalt,603,movement_share_top_user,0.35124,,
+"settled, 133-200 days observed",120,cobalt,603,mean_vtd_without_top_user,16.68297,,
+"settled, 133-200 days observed",120,cobalt,603,top_user_effect_on_mean,-15.60252,,
+"settled, 133-200 days observed",120,cobalt,603,top_user_variance_share,0.84852,,
+"settled, 133-200 days observed",120,dune,143,days_observed_p10,138.2,,
+"settled, 133-200 days observed",120,dune,143,days_observed_p50,166.0,,
+"settled, 133-200 days observed",120,dune,143,days_observed_p90,194.0,,
+"settled, 133-200 days observed",120,dune,143,vtd_D7_p10,0.9273,,
+"settled, 133-200 days observed",120,dune,143,vtd_D7_p25,1.8803,,
+"settled, 133-200 days observed",120,dune,143,vtd_D7_p50,4.64559,,
+"settled, 133-200 days observed",120,dune,143,vtd_D7_p75,7.75669,,
+"settled, 133-200 days observed",120,dune,143,vtd_D7_p90,18.82964,,
+"settled, 133-200 days observed",120,dune,143,share_zero_D7,0.0,0.0,0.0
+"settled, 133-200 days observed",120,dune,143,share_negative_D7,0.08392,0.04895,0.11888
+"settled, 133-200 days observed",120,dune,143,mean_vtd_D7,22.44089,11.33261,37.069
+"settled, 133-200 days observed",120,dune,143,clipped_mean_vtd_D7,9.08751,5.87025,12.62466
+"settled, 133-200 days observed",120,dune,143,vtd_D120_p10,0.93161,,
+"settled, 133-200 days observed",120,dune,143,vtd_D120_p25,2.34506,,
+"settled, 133-200 days observed",120,dune,143,vtd_D120_p50,4.70694,,
+"settled, 133-200 days observed",120,dune,143,vtd_D120_p75,13.94941,,
+"settled, 133-200 days observed",120,dune,143,vtd_D120_p90,115.1647,,
+"settled, 133-200 days observed",120,dune,143,share_zero_D120,0.0,0.0,0.0
+"settled, 133-200 days observed",120,dune,143,share_negative_D120,0.09091,0.04895,0.13287
+"settled, 133-200 days observed",120,dune,143,mean_vtd_D120,36.28052,22.57072,53.02663
+"settled, 133-200 days observed",120,dune,143,clipped_mean_vtd_D120,15.23978,10.57328,20.24852
+"settled, 133-200 days observed",120,dune,143,share_no_change_after_D7,0.55944,0.48951,0.62937
+"settled, 133-200 days observed",120,dune,143,share_1_changed_intervals,0.15385,0.1049,0.2028
+"settled, 133-200 days observed",120,dune,143,share_2_changed_intervals,0.05594,0.02797,0.09091
+"settled, 133-200 days observed",120,dune,143,share_3plus_changed_intervals,0.23077,0.17483,0.29371
+"settled, 133-200 days observed",120,dune,143,share_changed_in_last_interval,0.2028,0.14685,0.25874
+"settled, 133-200 days observed",120,dune,143,changers_median_last_change_horizon,90.0,,
+"settled, 133-200 days observed",120,dune,143,changers_median_movement,14.29393,,
+"settled, 133-200 days observed",120,dune,143,mean_movement_D7_to_h,31.2933,21.61357,42.49354
+"settled, 133-200 days observed",120,dune,143,mean_net_D7_to_h,13.83963,7.14568,21.6155
+"settled, 133-200 days observed",120,dune,143,mean_gains,22.56647,14.82018,31.12312
+"settled, 133-200 days observed",120,dune,143,mean_losses,8.72683,5.32552,12.73583
+"settled, 133-200 days observed",120,dune,143,share_users_gain_100plus,0.05594,0.02797,0.09091
+"settled, 133-200 days observed",120,dune,143,share_users_loss_100plus,0.0,0.0,0.0
+"settled, 133-200 days observed",120,dune,143,movement_share_top_1pct,0.1034,,
+"settled, 133-200 days observed",120,dune,143,movement_share_top_user,0.1034,,
+"settled, 133-200 days observed",120,dune,143,mean_vtd_without_top_user,31.27007,,
+"settled, 133-200 days observed",120,dune,143,top_user_effect_on_mean,5.01045,,
+"settled, 133-200 days observed",120,dune,143,top_user_variance_share,0.30247,,
+"settled, 133-200 days observed",120,ember,129,days_observed_p10,135.0,,
+"settled, 133-200 days observed",120,ember,129,days_observed_p50,144.0,,
+"settled, 133-200 days observed",120,ember,129,days_observed_p90,167.0,,
+"settled, 133-200 days observed",120,ember,129,vtd_D7_p10,0.86599,,
+"settled, 133-200 days observed",120,ember,129,vtd_D7_p25,0.94651,,
+"settled, 133-200 days observed",120,ember,129,vtd_D7_p50,2.36147,,
+"settled, 133-200 days observed",120,ember,129,vtd_D7_p75,4.73134,,
+"settled, 133-200 days observed",120,ember,129,vtd_D7_p90,9.40162,,
+"settled, 133-200 days observed",120,ember,129,share_zero_D7,0.0,0.0,0.0
+"settled, 133-200 days observed",120,ember,129,share_negative_D7,0.07752,0.03876,0.11628
+"settled, 133-200 days observed",120,ember,129,mean_vtd_D7,3.58312,2.07379,5.22273
+"settled, 133-200 days observed",120,ember,129,clipped_mean_vtd_D7,3.58312,2.07379,5.22273
+"settled, 133-200 days observed",120,ember,129,vtd_D120_p10,0.38342,,
+"settled, 133-200 days observed",120,ember,129,vtd_D120_p25,0.94729,,
+"settled, 133-200 days observed",120,ember,129,vtd_D120_p50,2.83454,,
+"settled, 133-200 days observed",120,ember,129,vtd_D120_p75,7.06283,,
+"settled, 133-200 days observed",120,ember,129,vtd_D120_p90,22.27078,,
+"settled, 133-200 days observed",120,ember,129,share_zero_D120,0.0,0.0,0.0
+"settled, 133-200 days observed",120,ember,129,share_negative_D120,0.10078,0.06163,0.14729
+"settled, 133-200 days observed",120,ember,129,mean_vtd_D120,4.04743,-11.36222,16.48322
+"settled, 133-200 days observed",120,ember,129,clipped_mean_vtd_D120,6.11179,2.8374,9.61806
+"settled, 133-200 days observed",120,ember,129,share_no_change_after_D7,0.62016,0.55039,0.68992
+"settled, 133-200 days observed",120,ember,129,share_1_changed_intervals,0.13178,0.08527,0.17829
+"settled, 133-200 days observed",120,ember,129,share_2_changed_intervals,0.03876,0.0155,0.06977
+"settled, 133-200 days observed",120,ember,129,share_3plus_changed_intervals,0.2093,0.15504,0.27132
+"settled, 133-200 days observed",120,ember,129,share_changed_in_last_interval,0.14729,0.10078,0.20155
+"settled, 133-200 days observed",120,ember,129,changers_median_last_change_horizon,90.0,,
+"settled, 133-200 days observed",120,ember,129,changers_median_movement,8.56952,,
+"settled, 133-200 days observed",120,ember,129,mean_movement_D7_to_h,25.32735,10.71731,43.488
+"settled, 133-200 days observed",120,ember,129,mean_net_D7_to_h,0.46431,-14.44872,12.33951
+"settled, 133-200 days observed",120,ember,129,mean_gains,12.89583,5.9283,21.40013
+"settled, 133-200 days observed",120,ember,129,mean_losses,12.43152,2.79858,27.52099
+"settled, 133-200 days observed",120,ember,129,share_users_gain_100plus,0.0155,0.0,0.0314
+"settled, 133-200 days observed",120,ember,129,share_users_loss_100plus,0.00775,0.0,0.02326
+"settled, 133-200 days observed",120,ember,129,movement_share_top_1pct,0.32812,,
+"settled, 133-200 days observed",120,ember,129,movement_share_top_user,0.32812,,
+"settled, 133-200 days observed",120,ember,129,mean_vtd_without_top_user,11.36907,,
+"settled, 133-200 days observed",120,ember,129,top_user_effect_on_mean,-7.32164,,
+"settled, 133-200 days observed",120,ember,129,top_user_variance_share,0.72132,,
+"settled, 133-200 days observed",120,fjord,14,days_observed_p10,133.6,,
+"settled, 133-200 days observed",120,fjord,14,days_observed_p50,137.0,,
+"settled, 133-200 days observed",120,fjord,14,days_observed_p90,138.4,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D7_p10,-14.6134,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D7_p25,-0.38064,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D7_p50,2.9553,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D7_p75,8.9831,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D7_p90,20.99535,,
+"settled, 133-200 days observed",120,fjord,14,share_zero_D7,0.07143,0.0,0.21429
+"settled, 133-200 days observed",120,fjord,14,share_negative_D7,0.28571,0.07143,0.5
+"settled, 133-200 days observed",120,fjord,14,mean_vtd_D7,13.12711,-2.6929,36.02193
+"settled, 133-200 days observed",120,fjord,14,clipped_mean_vtd_D7,8.27348,-2.70139,21.75948
+"settled, 133-200 days observed",120,fjord,14,vtd_D120_p10,-21.0245,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D120_p25,-3.86864,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D120_p50,13.59685,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D120_p75,23.89418,,
+"settled, 133-200 days observed",120,fjord,14,vtd_D120_p90,40.79867,,
+"settled, 133-200 days observed",120,fjord,14,share_zero_D120,0.0,0.0,0.0
+"settled, 133-200 days observed",120,fjord,14,share_negative_D120,0.28571,0.07143,0.5
+"settled, 133-200 days observed",120,fjord,14,mean_vtd_D120,105.99719,1.63391,299.71316
+"settled, 133-200 days observed",120,fjord,14,clipped_mean_vtd_D120,14.61271,1.45588,28.71072
+"settled, 133-200 days observed",120,fjord,14,share_no_change_after_D7,0.21429,0.07143,0.42857
+"settled, 133-200 days observed",120,fjord,14,share_1_changed_intervals,0.07143,0.0,0.21429
+"settled, 133-200 days observed",120,fjord,14,share_2_changed_intervals,0.21429,0.07143,0.42857
+"settled, 133-200 days observed",120,fjord,14,share_3plus_changed_intervals,0.5,0.28571,0.71429
+"settled, 133-200 days observed",120,fjord,14,share_changed_in_last_interval,0.35714,0.14286,0.57143
+"settled, 133-200 days observed",120,fjord,14,changers_median_last_change_horizon,60.0,,
+"settled, 133-200 days observed",120,fjord,14,changers_median_movement,41.63297,,
+"settled, 133-200 days observed",120,fjord,14,mean_movement_D7_to_h,166.55399,25.61229,423.71228
+"settled, 133-200 days observed",120,fjord,14,mean_net_D7_to_h,92.87008,-0.98062,262.30305
+"settled, 133-200 days observed",120,fjord,14,mean_gains,129.71204,15.55885,343.61748
+"settled, 133-200 days observed",120,fjord,14,mean_losses,36.84196,7.99932,79.4232
+"settled, 133-200 days observed",120,fjord,14,share_users_gain_100plus,0.07143,0.0,0.21429
+"settled, 133-200 days observed",120,fjord,14,share_users_loss_100plus,0.0,0.0,0.0
+"settled, 133-200 days observed",120,fjord,14,movement_share_top_1pct,0.79783,,
+"settled, 133-200 days observed",120,fjord,14,movement_share_top_user,0.79783,,
+"settled, 133-200 days observed",120,fjord,14,mean_vtd_without_top_user,8.04446,,
+"settled, 133-200 days observed",120,fjord,14,top_user_effect_on_mean,97.95273,,
+"settled, 133-200 days observed",120,fjord,14,top_user_variance_share,0.92557,,
+"settled, 133-200 days observed",120,grove,5,days_observed_p10,134.4,,
+"settled, 133-200 days observed",120,grove,5,days_observed_p50,135.0,,
+"settled, 133-200 days observed",120,grove,5,days_observed_p90,148.6,,
+"settled, 133-200 days observed",120,grove,5,vtd_D7_p10,-0.5579,,
+"settled, 133-200 days observed",120,grove,5,vtd_D7_p25,1.41471,,
+"settled, 133-200 days observed",120,grove,5,vtd_D7_p50,2.33459,,
+"settled, 133-200 days observed",120,grove,5,vtd_D7_p75,3.07745,,
+"settled, 133-200 days observed",120,grove,5,vtd_D7_p90,4.07435,,
+"settled, 133-200 days observed",120,grove,5,share_zero_D7,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,share_negative_D7,0.2,0.0,0.6
+"settled, 133-200 days observed",120,grove,5,mean_vtd_D7,1.93854,0.28361,3.4449
+"settled, 133-200 days observed",120,grove,5,clipped_mean_vtd_D7,1.93854,0.28361,3.4449
+"settled, 133-200 days observed",120,grove,5,vtd_D120_p10,1.78266,,
+"settled, 133-200 days observed",120,grove,5,vtd_D120_p25,2.33459,,
+"settled, 133-200 days observed",120,grove,5,vtd_D120_p50,3.10245,,
+"settled, 133-200 days observed",120,grove,5,vtd_D120_p75,4.69343,,
+"settled, 133-200 days observed",120,grove,5,vtd_D120_p90,4.72074,,
+"settled, 133-200 days observed",120,grove,5,share_zero_D120,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,share_negative_D120,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,mean_vtd_D120,3.25682,2.27378,4.23987
+"settled, 133-200 days observed",120,grove,5,clipped_mean_vtd_D120,3.25682,2.27378,4.23987
+"settled, 133-200 days observed",120,grove,5,share_no_change_after_D7,0.6,0.2,1.0
+"settled, 133-200 days observed",120,grove,5,share_1_changed_intervals,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,share_2_changed_intervals,0.4,0.0,0.8
+"settled, 133-200 days observed",120,grove,5,share_3plus_changed_intervals,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,share_changed_in_last_interval,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,changers_median_last_change_horizon,20.0,,
+"settled, 133-200 days observed",120,grove,5,changers_median_movement,3.35665,,
+"settled, 133-200 days observed",120,grove,5,mean_movement_D7_to_h,1.34266,0.0,3.93984
+"settled, 133-200 days observed",120,grove,5,mean_net_D7_to_h,1.31828,0.0,3.93984
+"settled, 133-200 days observed",120,grove,5,mean_gains,1.33047,0.0,3.93984
+"settled, 133-200 days observed",120,grove,5,mean_losses,0.01219,0.0,0.03657
+"settled, 133-200 days observed",120,grove,5,share_users_gain_100plus,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,share_users_loss_100plus,0.0,0.0,0.0
+"settled, 133-200 days observed",120,grove,5,movement_share_top_1pct,0.97812,,
+"settled, 133-200 days observed",120,grove,5,movement_share_top_user,0.97812,,
+"settled, 133-200 days observed",120,grove,5,mean_vtd_without_top_user,3.71735,,
+"settled, 133-200 days observed",120,grove,5,top_user_effect_on_mean,-0.46053,,
+"settled, 133-200 days observed",120,grove,5,top_user_variance_share,0.3979,,

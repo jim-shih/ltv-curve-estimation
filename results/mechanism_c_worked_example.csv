@@ -1,0 +1,6 @@
+case,newest_user_slope,all_user_slope,slope_published_curve,slope_same_user_steps,mean_D210,newest_user_D210
+"A no user grows, older users start 10 higher",0,0.00000,1.26311,-0.00000,14.35622,5.00000
+"B every user grows 5 ln(h/7), same start",5,5.00000,5.00000,5.00000,22.00599,22.00599
+"C as B, older users start 10 higher",5,5.00000,6.26311,5.00000,31.36221,22.00599
+"D as B, values stop 13 days early",5,5.00000,5.01237,4.81632,21.93455,22.00599
+"E older users grow twice as fast, same start",5,7.50000,9.57557,8.15231,37.91717,22.00599

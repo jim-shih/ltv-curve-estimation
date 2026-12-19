@@ -202,3 +202,39 @@ No new candidate was run. Three agents audited the decisions; the lead recompute
 | Tolerance | By farthest end, 4, 16, 22, 32, 35 and 37 of 37 values fit 2, 5, 10, 15, 20 and 30 VTD |
 
 **Outcome.** The frozen rules and results are unchanged. The six planning estimates are withdrawn. No further experiment is proposed: the open questions need more time or records.
+
+---
+
+# Data-generating process review (registered 2026-12-19, before it was run)
+
+**Question.** Which parts of the value process behind Market C's curves are stable and identifiable enough to extrapolate? This is diagnostic work. **No new predictive candidate is registered.**
+
+| Already known | Tested, not adopted | Only hypothesised | Open, and looked at here |
+|---|---|---|---|
+| 13-day lag; heavy tails; few users decide each mean | Log, square-root, linear, activity and production growth; A/B anchoring | Meaning of round amounts; cause of the extremes | Whether segments differ in mix, in value within groups, or only by noise |
+| Share changing falls slowly; early activity predicts later activity | Pairing, reweighting, tail borrowing | Fixed user types against momentum | Signed frequency and size of change, by segment and interval |
+| Aurora's D120 peak is mostly composition | Behavioural groups as an estimator | Whether cohort drift reaches later value | Composition against growth, for every segment and step |
+
+| ID | Diagnostic | Could change |
+|---|---|---|
+| G1 | Segment profiles at common windows; label-permutation test of segment differences | How segment differences are explained |
+| G2 | Mix against within-group decomposition of segment gaps, early-observable groups only | Whether segments need different models |
+| G3 | Audit of every user beyond 5,000 in absolute VTD, and of the most influential users | Treatment of extremes |
+| G4 | Exact split of mean change into gain and loss frequency and size, per interval and per day | Whether slowing growth has a visible mechanism |
+| G5 | Official curve change split into who is counted and same-user change | Wording about growth |
+| G6 | Assumptions each growth model makes, set against G4 and G5 | Which cases stay in the table |
+
+### Results of the data-generating process review
+
+Three agents, then the lead's own recomputation from the raw file. **No candidate was run, and none is proposed.**
+
+| ID | Result |
+|---|---|
+| G1 | After correction for 162 tests, 14 of 90 body comparisons stand, all by D60. No raw mean gap does. A gap must reach 52-83 VTD to be found reliably; the largest seen is 45 |
+| G2 | Early-group mix explains 2 VTD or less of any segment's growth gap. Aurora's gap is 21.7, of which mix is 0.4 |
+| G3 | Eight users pass 5,000. Six were already large at D30; two looked like about 410 and 105 others. Direction was not visible |
+| G4 | The share changing per 30 days falls from 22% to 14%, by a third in every segment. Change size is undecided |
+| G5 | Aurora D7-D180: 22.5 same-user, 5.6 who is counted. D120-D150 falls 4.5 while the same users gain 2.8 |
+| G6 | Log growth fits aurora, but so does an early burst followed by steady growth. Separating them at D240 needs at least 900 settled users |
+
+**Why no experiment.** Every shape with support was already scored in E1. "Burst then steady" was suggested by these data, so they can't test it.

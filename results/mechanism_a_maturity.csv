@@ -1,0 +1,65 @@
+segment,rule,n,median_days_observed,metric,value,lo90,hi90
+aurora,ignored,6188,83.0,mean_vtd,13.3765,7.71472,20.47738
+aurora,ignored,6188,83.0,clipped_mean_vtd,6.13698,5.61622,6.66316
+aurora,ignored,6188,83.0,share_no_change_after_D7,0.7117,0.70217,0.72156
+aurora,ignored,6188,83.0,mean_changed_intervals,0.79315,0.75808,0.82774
+aurora,official D120,2016,166.0,mean_vtd,31.90415,14.74353,53.63465
+aurora,official D120,2016,166.0,clipped_mean_vtd,8.20609,7.0888,9.31899
+aurora,official D120,2016,166.0,share_no_change_after_D7,0.57242,0.55407,0.59028
+aurora,official D120,2016,166.0,mean_changed_intervals,1.41617,1.33132,1.50052
+aurora,settled D120,1635,173.0,mean_vtd,38.42584,17.61163,65.05299
+aurora,settled D120,1635,173.0,clipped_mean_vtd,8.75715,7.45605,9.96308
+aurora,settled D120,1635,173.0,share_no_change_after_D7,0.55535,0.53639,0.57554
+aurora,settled D120,1635,173.0,mean_changed_intervals,1.53884,1.4422,1.63792
+aurora,"settled D120, 133-200 days",1635,173.0,mean_vtd,38.42584,17.77681,64.36404
+aurora,"settled D120, 133-200 days",1635,173.0,clipped_mean_vtd,8.75715,7.45135,10.02004
+aurora,"settled D120, 133-200 days",1635,173.0,share_no_change_after_D7,0.55535,0.53456,0.57492
+aurora,"settled D120, 133-200 days",1635,173.0,mean_changed_intervals,1.53884,1.43976,1.63734
+borealis,ignored,5292,82.0,mean_vtd,1.50097,-9.34875,8.6897
+borealis,ignored,5292,82.0,clipped_mean_vtd,4.99293,4.4521,5.54087
+borealis,ignored,5292,82.0,share_no_change_after_D7,0.71939,0.70937,0.72921
+borealis,ignored,5292,82.0,mean_changed_intervals,0.84864,0.80894,0.8921
+borealis,official D120,1950,153.0,mean_vtd,-3.71837,-32.91759,16.33084
+borealis,official D120,1950,153.0,clipped_mean_vtd,7.60873,6.50497,8.72905
+borealis,official D120,1950,153.0,share_no_change_after_D7,0.59231,0.57485,0.61077
+borealis,official D120,1950,153.0,mean_changed_intervals,1.51744,1.42205,1.61282
+borealis,settled D120,1628,157.0,mean_vtd,-4.89963,-38.92775,19.05534
+borealis,settled D120,1628,157.0,clipped_mean_vtd,8.21795,6.97468,9.53436
+borealis,settled D120,1628,157.0,share_no_change_after_D7,0.58047,0.55958,0.60012
+borealis,settled D120,1628,157.0,mean_changed_intervals,1.56143,1.46434,1.67138
+borealis,"settled D120, 133-200 days",1161,150.0,mean_vtd,10.11069,1.59467,19.30511
+borealis,"settled D120, 133-200 days",1161,150.0,clipped_mean_vtd,8.76321,7.13688,10.34048
+borealis,"settled D120, 133-200 days",1161,150.0,share_no_change_after_D7,0.57537,0.55125,0.59776
+borealis,"settled D120, 133-200 days",1161,150.0,mean_changed_intervals,1.61326,1.49264,1.73902
+cobalt,ignored,1679,127.0,mean_vtd,1.16855,-14.16483,14.12978
+cobalt,ignored,1679,127.0,clipped_mean_vtd,6.26679,5.06086,7.47268
+cobalt,ignored,1679,127.0,share_no_change_after_D7,0.62299,0.60334,0.64145
+cobalt,ignored,1679,127.0,mean_changed_intervals,1.31864,1.23109,1.4092
+cobalt,official D120,874,168.0,mean_vtd,-5.98352,-35.80728,16.71269
+cobalt,official D120,874,168.0,clipped_mean_vtd,7.39401,5.49014,9.22997
+cobalt,official D120,874,168.0,share_no_change_after_D7,0.55492,0.52746,0.58124
+cobalt,official D120,874,168.0,mean_changed_intervals,1.77002,1.62929,1.9222
+cobalt,settled D120,808,175.0,mean_vtd,-6.81718,-35.7697,17.87779
+cobalt,settled D120,808,175.0,clipped_mean_vtd,7.72463,5.78015,9.75501
+cobalt,settled D120,808,175.0,share_no_change_after_D7,0.55817,0.5297,0.58787
+cobalt,settled D120,808,175.0,mean_changed_intervals,1.79332,1.63855,1.95173
+cobalt,"settled D120, 133-200 days",603,161.0,mean_vtd,1.08045,-31.9301,24.2346
+cobalt,"settled D120, 133-200 days",603,161.0,clipped_mean_vtd,8.1581,5.83553,10.61136
+cobalt,"settled D120, 133-200 days",603,161.0,share_no_change_after_D7,0.54229,0.50912,0.57546
+cobalt,"settled D120, 133-200 days",603,161.0,mean_changed_intervals,1.89884,1.70647,2.07637
+dune,ignored,912,242.0,mean_vtd,27.93562,16.7319,40.33883
+dune,ignored,912,242.0,clipped_mean_vtd,11.02642,9.2897,12.6917
+dune,ignored,912,242.0,share_no_change_after_D7,0.60965,0.58224,0.63596
+dune,ignored,912,242.0,mean_changed_intervals,1.16667,1.05367,1.2807
+dune,official D120,834,245.5,mean_vtd,31.40045,18.81085,44.11493
+dune,official D120,834,245.5,clipped_mean_vtd,11.97275,10.22484,13.70834
+dune,official D120,834,245.5,share_no_change_after_D7,0.61151,0.58273,0.64029
+dune,official D120,834,245.5,mean_changed_intervals,1.16187,1.04676,1.28177
+dune,settled D120,804,247.0,mean_vtd,32.33943,20.27369,45.83819
+dune,settled D120,804,247.0,clipped_mean_vtd,12.29989,10.49467,14.04998
+dune,settled D120,804,247.0,share_no_change_after_D7,0.61816,0.59073,0.64677
+dune,settled D120,804,247.0,mean_changed_intervals,1.14055,1.02114,1.25871
+dune,"settled D120, 133-200 days",143,166.0,mean_vtd,36.28052,21.89622,51.54154
+dune,"settled D120, 133-200 days",143,166.0,clipped_mean_vtd,15.23978,10.44468,19.82923
+dune,"settled D120, 133-200 days",143,166.0,share_no_change_after_D7,0.55944,0.4965,0.62937
+dune,"settled D120, 133-200 days",143,166.0,mean_changed_intervals,1.70629,1.33566,2.07692

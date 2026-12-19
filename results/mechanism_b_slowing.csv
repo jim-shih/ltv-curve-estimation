@@ -1,0 +1,1141 @@
+segment,rule,cohort_end,sizes,first,last,n,quantity,value,lo90,hi90,excludes_zero
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,net,-10.260625,-20.686582,-1.731688,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from p_pos,-3.158965,-5.170141,-1.669428,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from m_pos,-6.144656,-15.387199,0.780231,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from p_neg,1.578997,0.834034,2.539771,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from m_neg,-2.536001,-4.837290,-0.641983,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from frequency,-1.579967,-3.714622,0.349603,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,from size,-8.680657,-17.860242,-1.156936,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in log_size,-0.019768,-0.254685,0.213355,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in p_any,-0.070948,-0.086850,-0.058104,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in net_over_gross,-0.453176,-0.751213,-0.086148,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in p_pos,-0.048318,-0.065443,-0.032416,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in p_neg,-0.022630,-0.033028,-0.013456,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in m_pos,-40.922658,-102.452936,5.070285,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,change in m_neg,61.427587,15.069753,113.876781,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,"last minus D60-D90, net",-5.183186,-12.678436,1.012174,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,"last minus D60-D90, p_any",-0.011009,-0.023853,0.000642,false
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,"slope per window, net",-5.130312,-10.343291,-0.865844,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,"slope per window, p_any",-0.035474,-0.043425,-0.029052,true
+aurora,settled,120,all changes,D30-D60,D90-D120,1635,"slope per window, log_size",-0.009884,-0.127343,0.106677,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,net,-2.086549,-4.847672,0.434125,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from p_pos,-2.081720,-3.009670,-1.201850,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from m_pos,0.213690,-1.853691,2.456859,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from p_neg,1.353684,0.757852,2.122078,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from m_neg,-1.572203,-3.173270,-0.171302,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from frequency,-0.728036,-1.975783,0.600802,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,from size,-1.358513,-4.101780,1.349795,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in log_size,-0.003977,-0.230069,0.232679,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in p_any,-0.070336,-0.086239,-0.055627,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in net_over_gross,-0.144272,-0.424971,0.125533,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in p_pos,-0.047095,-0.062997,-0.029358,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in p_neg,-0.023242,-0.033028,-0.013456,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in m_pos,1.428972,-12.686316,16.194091,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,change in m_neg,38.366456,3.878750,76.800842,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,"last minus D60-D90, net",0.767109,-1.902476,3.433662,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,"last minus D60-D90, p_any",-0.010398,-0.023853,0.001223,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,"slope per window, net",-1.043274,-2.423836,0.217062,false
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,"slope per window, p_any",-0.035168,-0.043119,-0.027813,true
+aurora,settled,120,"changes under 1,000",D30-D60,D90-D120,1635,"slope per window, log_size",-0.001988,-0.115035,0.116340,false
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,net,-4.297708,-7.232123,-1.343758,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from p_pos,-2.813298,-3.890940,-1.865731,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from m_pos,-0.598571,-2.552967,1.785629,false
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from p_neg,1.451491,0.714263,2.341292,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from m_neg,-2.337330,-3.746718,-1.002652,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from frequency,-1.361807,-2.802427,0.085488,false
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,from size,-2.935901,-5.543524,-0.007468,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in log_size,0.304593,0.068100,0.557520,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in p_any,-0.089744,-0.107692,-0.070940,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in net_over_gross,-0.363420,-0.650028,-0.041680,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in p_pos,-0.066667,-0.083761,-0.047821,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in p_neg,-0.023077,-0.035043,-0.011966,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in m_pos,-3.979134,-17.045699,11.921040,false
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,change in m_neg,57.572127,24.970996,90.460210,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,"last minus D60-D90, net",0.612466,-2.678170,4.020097,false
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,"last minus D60-D90, p_any",-0.025641,-0.041026,-0.008547,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,"slope per window, net",-1.207991,-2.052844,-0.357514,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,"slope per window, p_any",-0.028376,-0.034017,-0.022303,true
+aurora,settled,150,all changes,D30-D60,D120-D150,1170,"slope per window, log_size",0.067290,-0.011405,0.148140,false
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,net,-4.297708,-7.278454,-1.217140,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from p_pos,-2.813298,-3.826625,-1.873582,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from m_pos,-0.598571,-2.820513,1.661648,false
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from p_neg,1.451491,0.693171,2.368252,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from m_neg,-2.337330,-3.717502,-1.112037,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from frequency,-1.361807,-2.808862,0.017553,false
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,from size,-2.935901,-5.861900,-0.010425,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in log_size,0.304593,0.069154,0.551690,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in p_any,-0.089744,-0.107692,-0.072650,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in net_over_gross,-0.363420,-0.664093,-0.043439,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in p_pos,-0.066667,-0.085470,-0.047863,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in p_neg,-0.023077,-0.035043,-0.011111,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in m_pos,-3.979134,-19.018010,11.159397,false
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,change in m_neg,57.572127,28.635317,91.275427,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,"last minus D60-D90, net",0.612466,-2.400179,3.760948,false
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,"last minus D60-D90, p_any",-0.025641,-0.041880,-0.008547,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,"slope per window, net",-1.104792,-1.968155,-0.235461,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,"slope per window, p_any",-0.028462,-0.034444,-0.022560,true
+aurora,settled,150,"changes under 1,000",D30-D60,D120-D150,1170,"slope per window, log_size",0.064671,-0.011325,0.144469,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,net,-5.983851,-10.854340,-2.156423,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from p_pos,-3.443828,-6.999031,-0.966716,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from m_pos,-1.079165,-4.105706,2.448158,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from p_neg,-0.799315,-2.105041,0.161035,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from m_neg,-0.661542,-2.592713,0.386989,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from frequency,-4.243143,-7.772122,-1.104063,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,from size,-1.740708,-5.703031,1.262855,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in log_size,-0.300949,-1.022487,0.439866,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in p_any,-0.094340,-0.160377,-0.028302,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in net_over_gross,-0.612731,-1.366866,0.042211,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in p_pos,-0.113208,-0.179245,-0.047170,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in p_neg,0.018868,-0.009434,0.047170,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in m_pos,-6.020607,-22.247720,13.754437,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,change in m_neg,35.061733,-16.702323,137.413805,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,"last minus D60-D90, net",3.793654,-3.220178,12.059980,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,"last minus D60-D90, p_any",-0.018868,-0.075472,0.047170,false
+aurora,settled,180,all changes,D30-D60,D150-D180,106,"slope per window, net",-1.164612,-2.121750,-0.310764,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,"slope per window, p_any",-0.021698,-0.038679,-0.003774,true
+aurora,settled,180,all changes,D30-D60,D150-D180,106,"slope per window, log_size",-0.034092,-0.210575,0.148583,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,net,-5.983851,-10.938987,-1.875413,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from p_pos,-3.443828,-6.805806,-0.994901,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from m_pos,-1.079165,-4.025981,2.314629,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from p_neg,-0.799315,-2.086785,0.161035,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from m_neg,-0.661542,-2.431208,0.439423,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from frequency,-4.243143,-7.410292,-1.144788,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,from size,-1.740708,-5.593964,1.742234,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in log_size,-0.300949,-1.045459,0.472703,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in p_any,-0.094340,-0.160377,-0.028302,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in net_over_gross,-0.612731,-1.427468,0.056854,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in p_pos,-0.113208,-0.188679,-0.047170,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in p_neg,0.018868,-0.009434,0.056604,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in m_pos,-6.020607,-22.256612,13.456736,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,change in m_neg,35.061733,-16.702323,137.413805,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,"last minus D60-D90, net",3.793654,-2.889916,11.643183,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,"last minus D60-D90, p_any",-0.018868,-0.084906,0.047170,false
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,"slope per window, net",-1.164612,-2.041925,-0.273788,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,"slope per window, p_any",-0.021698,-0.038679,-0.003774,true
+aurora,settled,180,"changes under 1,000",D30-D60,D150-D180,106,"slope per window, log_size",-0.034092,-0.212993,0.144891,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,net,-8.555173,-16.433051,-1.886763,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from p_pos,-2.854817,-4.462076,-1.606266,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from m_pos,-4.730209,-11.469955,0.668860,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from p_neg,1.365914,0.707620,2.089923,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from m_neg,-2.336061,-4.269173,-0.737281,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from frequency,-1.488903,-3.367963,0.005360,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,from size,-7.066270,-14.006665,-1.356154,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in log_size,0.032570,-0.181574,0.273795,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in p_any,-0.067956,-0.081845,-0.054563,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in net_over_gross,-0.483738,-0.771137,-0.130427,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in p_pos,-0.048611,-0.063492,-0.034226,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in p_neg,-0.019345,-0.027282,-0.010913,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in m_pos,-34.426359,-81.825250,4.718421,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,change in m_neg,64.958595,20.424940,119.027019,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,"last minus D60-D90, net",-4.371978,-10.613498,0.463328,false
+aurora,official,120,all changes,D30-D60,D90-D120,2016,"last minus D60-D90, p_any",-0.014385,-0.025794,-0.003943,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,"slope per window, net",-4.277587,-8.216526,-0.943381,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,"slope per window, p_any",-0.033978,-0.040923,-0.027282,true
+aurora,official,120,all changes,D30-D60,D90-D120,2016,"slope per window, log_size",0.016285,-0.090787,0.136898,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,net,-1.925900,-4.070418,0.402356,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from p_pos,-1.914331,-2.654191,-1.249999,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from m_pos,0.359658,-1.401831,2.351582,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from p_neg,1.190250,0.644270,1.860672,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from m_neg,-1.561477,-2.971834,-0.339967,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from frequency,-0.724081,-1.701755,0.335403,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,from size,-1.201819,-3.492462,1.316391,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in log_size,0.046540,-0.172053,0.260989,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in p_any,-0.067460,-0.080853,-0.054563,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in net_over_gross,-0.184815,-0.457709,0.104808,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in p_pos,-0.047619,-0.061533,-0.033234,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in p_neg,-0.019841,-0.028274,-0.011409,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in m_pos,2.627065,-10.508012,17.396839,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,change in m_neg,43.721361,10.014358,84.668501,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,"last minus D60-D90, net",0.453781,-1.959657,2.745266,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,"last minus D60-D90, p_any",-0.013889,-0.024802,-0.002951,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,"slope per window, net",-0.962950,-2.035209,0.201178,false
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,"slope per window, p_any",-0.033730,-0.040427,-0.027282,true
+aurora,official,120,"changes under 1,000",D30-D60,D90-D120,2016,"slope per window, log_size",0.023270,-0.086026,0.130495,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,net,-5.868379,-13.560796,-0.352375,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from p_pos,-3.407204,-5.095305,-2.031013,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from m_pos,-2.272683,-8.126086,2.423781,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from p_neg,1.842159,1.082665,2.680010,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from m_neg,-2.030652,-3.295713,-0.808030,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from frequency,-1.565044,-3.483290,0.129023,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,from size,-4.303335,-10.591799,0.839855,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in log_size,0.272305,0.012392,0.487947,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in p_any,-0.092798,-0.108726,-0.076177,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in net_over_gross,-0.293604,-0.592367,0.049001,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in p_pos,-0.063712,-0.078982,-0.046399,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in p_neg,-0.029086,-0.039474,-0.018698,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in m_pos,-15.853887,-57.555855,17.434445,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,change in m_neg,50.556230,20.691591,82.366087,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,"last minus D60-D90, net",0.510446,-2.489931,3.736752,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,"last minus D60-D90, p_any",-0.030471,-0.045014,-0.015928,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,"slope per window, net",-1.729337,-4.124980,0.006222,false
+aurora,official,150,all changes,D30-D60,D120-D150,1444,"slope per window, p_any",-0.029294,-0.034765,-0.023961,true
+aurora,official,150,all changes,D30-D60,D120-D150,1444,"slope per window, log_size",0.055878,-0.023714,0.126209,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,net,-3.129688,-5.589810,-0.657408,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from p_pos,-2.460409,-3.329677,-1.679189,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from m_pos,-0.480786,-2.295276,1.439716,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from p_neg,1.842159,1.098477,2.659000,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from m_neg,-2.030652,-3.205933,-0.807521,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from frequency,-0.618250,-1.935067,0.636501,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,from size,-2.511438,-5.039357,0.096484,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in log_size,0.267390,0.025717,0.482807,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in p_any,-0.092798,-0.108726,-0.076870,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in net_over_gross,-0.256878,-0.541303,0.046974,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in p_pos,-0.063712,-0.081025,-0.047057,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in p_neg,-0.029086,-0.040166,-0.018698,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in m_pos,-3.370170,-15.908936,9.938269,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,change in m_neg,50.556230,20.460380,80.179650,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,"last minus D60-D90, net",-0.476079,-3.258730,2.152528,false
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,"last minus D60-D90, p_any",-0.031163,-0.046399,-0.017313,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,"slope per window, net",-0.824113,-1.613805,-0.051150,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,"slope per window, p_any",-0.029363,-0.034695,-0.024100,true
+aurora,official,150,"changes under 1,000",D30-D60,D120-D150,1444,"slope per window, log_size",0.052197,-0.026549,0.119127,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,net,-7.159285,-23.815055,5.745174,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,from p_pos,-4.164876,-7.122199,-1.994382,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,from m_pos,3.341917,-4.889864,13.317985,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,from p_neg,2.337586,-0.000000,7.053329,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,from m_neg,-8.673912,-22.514016,-0.192724,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,from frequency,-1.827289,-6.061529,3.565607,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,from size,-5.331995,-23.838527,9.360952,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in log_size,-0.040977,-0.403812,0.322457,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in p_any,-0.076423,-0.100813,-0.052033,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in net_over_gross,-0.668940,-1.393262,0.145082,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in p_pos,-0.060163,-0.087805,-0.034146,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in p_neg,-0.016260,-0.032520,0.000000,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in m_pos,22.462066,-32.635808,90.305863,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,change in m_neg,231.932876,5.088029,602.053655,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,"last minus D60-D90, net",-0.182671,-14.536298,11.208141,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,"last minus D60-D90, p_any",-0.026016,-0.050407,-0.003252,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,"slope per window, net",-1.448420,-4.914469,1.194812,false
+aurora,official,180,all changes,D30-D60,D150-D180,615,"slope per window, p_any",-0.017561,-0.023740,-0.011537,true
+aurora,official,180,all changes,D30-D60,D150-D180,615,"slope per window, log_size",0.007098,-0.079601,0.093698,false
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,net,-7.229427,-11.622649,-3.417921,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from p_pos,-2.774044,-4.302734,-1.513586,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from m_pos,-4.194320,-7.386442,-1.576712,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from p_neg,0.742453,0.071384,1.601882,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from m_neg,-1.003516,-2.399315,0.190833,false
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from frequency,-2.031592,-3.903636,-0.291862,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,from size,-5.197836,-9.054350,-1.959436,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in log_size,-0.223674,-0.553081,0.127345,false
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in p_any,-0.081301,-0.105691,-0.058537,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in net_over_gross,-0.401645,-0.813286,-0.006618,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in p_pos,-0.063415,-0.091057,-0.037398,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in p_neg,-0.017886,-0.034146,-0.001626,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in m_pos,-28.502836,-49.384682,-10.735561,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,change in m_neg,27.429439,-5.448341,65.615774,false
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,"last minus D60-D90, net",-0.252813,-3.374933,2.974215,false
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,"last minus D60-D90, p_any",-0.030894,-0.053659,-0.008130,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,"slope per window, net",-1.462448,-2.435942,-0.620707,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,"slope per window, p_any",-0.018537,-0.024715,-0.012846,true
+aurora,official,180,"changes under 1,000",D30-D60,D150-D180,615,"slope per window, log_size",-0.029442,-0.105965,0.048384,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,net,20.324506,-1.068868,55.170508,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from p_pos,-1.892221,-3.066736,-0.938900,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from m_pos,0.856279,-1.959648,3.913904,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from p_neg,5.950734,1.537266,12.926466,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from m_neg,15.409714,-0.856702,43.794672,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from frequency,4.058513,-0.881714,10.919339,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,from size,16.265993,-1.190439,44.535439,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in log_size,0.238081,-0.030021,0.515163,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in p_any,-0.057125,-0.070670,-0.042998,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in net_over_gross,0.826767,-0.013301,1.211187,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in p_pos,-0.033784,-0.050369,-0.017813,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in p_neg,-0.023342,-0.033200,-0.012285,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in m_pos,6.265270,-14.321883,29.033152,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,change in m_neg,-313.587675,-880.795173,17.331154,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,"last minus D60-D90, net",1.139540,-3.317028,6.048267,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,"last minus D60-D90, p_any",-0.022113,-0.033170,-0.010442,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,"slope per window, net",10.162253,-0.534434,27.585254,false
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,"slope per window, p_any",-0.028563,-0.035335,-0.021499,true
+borealis,settled,120,all changes,D30-D60,D90-D120,1628,"slope per window, log_size",0.119041,-0.015011,0.257582,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,net,2.171700,-0.634064,5.018323,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from p_pos,-1.366767,-2.070769,-0.745796,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from m_pos,1.124295,-0.763348,2.950923,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from p_neg,1.419387,0.654746,2.311425,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from m_neg,0.994785,-0.496060,2.449862,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from frequency,0.052620,-1.128851,1.326014,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,from size,2.119080,-0.608723,4.619286,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in log_size,0.263070,0.000364,0.541135,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in p_any,-0.055897,-0.069410,-0.042998,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in net_over_gross,0.343739,0.023369,0.622907,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in p_pos,-0.033784,-0.049140,-0.019042,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in p_neg,-0.022113,-0.032555,-0.011057,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in m_pos,8.300917,-5.800574,21.991459,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,change in m_neg,-21.032600,-51.683453,10.913470,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,"last minus D60-D90, net",2.075981,-0.505065,4.845963,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,"last minus D60-D90, p_any",-0.022727,-0.033170,-0.011671,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,"slope per window, net",1.085850,-0.317032,2.509162,false
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,"slope per window, p_any",-0.027948,-0.034705,-0.021499,true
+borealis,settled,120,"changes under 1,000",D30-D60,D90-D120,1628,"slope per window, log_size",0.131535,0.000182,0.270567,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,net,60.588145,1.081701,156.541846,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from p_pos,-5.184033,-10.980631,-1.474354,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from m_pos,7.079871,0.324150,15.724813,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from p_neg,16.892053,2.342839,42.503929,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from m_neg,41.800254,-2.319641,114.989022,false
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from frequency,11.708019,-4.356920,39.016793,false
+borealis,settled,150,all changes,D30-D60,D120-D150,542,from size,48.880125,1.018672,120.957970,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in log_size,0.437552,-0.026435,0.932670,false
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in p_any,-0.084871,-0.108856,-0.060886,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in net_over_gross,1.164661,0.075293,1.463445,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in p_pos,-0.057196,-0.083026,-0.029520,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in p_neg,-0.027675,-0.044280,-0.011070,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in m_pos,55.212811,2.541464,124.848861,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,change in m_neg,-924.723977,-2502.380552,50.954994,false
+borealis,settled,150,all changes,D30-D60,D120-D150,542,"last minus D60-D90, net",2.702597,-6.047577,15.124339,false
+borealis,settled,150,all changes,D30-D60,D120-D150,542,"last minus D60-D90, p_any",-0.055351,-0.077491,-0.033210,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,"slope per window, net",18.137447,0.215652,46.816915,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,"slope per window, p_any",-0.026384,-0.034142,-0.018810,true
+borealis,settled,150,all changes,D30-D60,D120-D150,542,"slope per window, log_size",0.137430,-0.003265,0.295202,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,net,-0.885135,-6.209892,4.538252,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from p_pos,-1.954907,-3.278086,-0.901042,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from m_pos,0.479121,-0.825040,1.811105,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from p_neg,2.721081,0.499507,5.493330,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from m_neg,-2.130430,-6.757995,2.482730,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from frequency,0.766174,-2.220660,3.863139,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,from size,-1.651310,-6.555959,3.278137,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in log_size,0.506317,0.025693,0.992941,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in p_any,-0.081181,-0.107011,-0.055351,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in net_over_gross,-0.120799,-0.715698,0.390328,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in p_pos,-0.059041,-0.086716,-0.033210,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in p_neg,-0.022140,-0.040590,-0.003690,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in m_pos,3.818874,-6.733493,14.213454,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,change in m_neg,50.204053,-57.410329,159.632696,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,"last minus D60-D90, net",-3.357617,-8.564335,1.480616,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,"last minus D60-D90, p_any",-0.057196,-0.079336,-0.033210,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,"slope per window, net",-0.059683,-1.844759,1.767133,false
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,"slope per window, p_any",-0.025461,-0.033948,-0.017528,true
+borealis,settled,150,"changes under 1,000",D30-D60,D120-D150,542,"slope per window, log_size",0.152930,0.000890,0.310539,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,net,63.132715,-2.687632,177.836765,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from p_pos,-3.955446,-7.868787,-1.181384,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from m_pos,0.447670,-3.981279,4.375293,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from p_neg,16.125078,1.152644,42.708952,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from m_neg,50.515413,0.821894,142.295712,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from frequency,12.169632,-5.072384,38.813213,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,from size,50.963083,-0.216740,142.026530,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in log_size,0.411983,-0.089567,0.935496,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in p_any,-0.080913,-0.105809,-0.053942,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in net_over_gross,1.268175,0.079719,1.519877,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in p_pos,-0.056017,-0.082988,-0.029046,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in p_neg,-0.024896,-0.043568,-0.006224,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in m_pos,3.626506,-33.016204,35.319593,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,change in m_neg,-1159.449003,-3218.372410,-20.333662,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,"last minus D60-D90, net",-0.191511,-7.531551,7.125666,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,"last minus D60-D90, p_any",-0.056017,-0.078838,-0.031120,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,"slope per window, net",12.932919,-0.202794,35.950696,false
+borealis,settled,180,all changes,D30-D60,D150-D180,482,"slope per window, p_any",-0.021992,-0.028216,-0.015768,true
+borealis,settled,180,all changes,D30-D60,D150-D180,482,"slope per window, log_size",0.134482,0.024046,0.251790,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,net,3.327672,-1.671896,8.688895,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from p_pos,-2.279541,-4.008318,-0.926674,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from m_pos,2.172195,-0.362876,4.767263,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from p_neg,1.815072,0.267926,3.691095,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from m_neg,1.619946,-1.609022,5.144966,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from frequency,-0.464469,-3.082916,2.005039,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,from size,3.792142,-0.806238,8.371118,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in log_size,0.539722,0.038670,1.052552,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in p_any,-0.076763,-0.103734,-0.049793,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in net_over_gross,0.451795,-0.227639,0.906040,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in p_pos,-0.056017,-0.085062,-0.026971,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in p_neg,-0.020747,-0.039419,-0.004149,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in m_pos,17.897405,-3.060298,39.961007,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,change in m_neg,-39.040700,-120.919280,43.039069,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,"last minus D60-D90, net",0.185650,-4.951832,5.456723,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,"last minus D60-D90, p_any",-0.056017,-0.080913,-0.031120,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,"slope per window, net",0.290451,-1.113610,1.661211,false
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,"slope per window, p_any",-0.021369,-0.027801,-0.014730,true
+borealis,settled,180,"changes under 1,000",D30-D60,D150-D180,482,"slope per window, log_size",0.148716,0.037574,0.264153,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,net,17.405796,-0.071431,45.185083,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from p_pos,-1.843445,-2.872635,-1.038859,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from m_pos,0.887709,-1.619497,3.522598,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from p_neg,5.517617,1.778084,11.802170,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from m_neg,12.843916,-0.664424,35.400597,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from frequency,3.674172,-0.508555,10.141087,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,from size,13.731625,-0.528828,36.437783,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in log_size,0.235777,0.006365,0.467133,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in p_any,-0.059487,-0.071795,-0.048205,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in net_over_gross,0.827200,0.053574,1.220774,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in p_pos,-0.034872,-0.049231,-0.022026,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in p_neg,-0.024615,-0.034385,-0.014872,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in m_pos,6.842023,-12.592856,26.737007,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,change in m_neg,-269.307915,-728.716674,14.922223,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,"last minus D60-D90, net",1.279675,-2.376714,5.329946,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,"last minus D60-D90, p_any",-0.023077,-0.032821,-0.012821,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,"slope per window, net",8.702898,-0.035715,22.592541,false
+borealis,official,120,all changes,D30-D60,D90-D120,1950,"slope per window, p_any",-0.029744,-0.035897,-0.024103,true
+borealis,official,120,all changes,D30-D60,D90-D120,1950,"slope per window, log_size",0.117888,0.003182,0.233566,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,net,2.250531,-0.254078,4.711098,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from p_pos,-1.365730,-2.007969,-0.778190,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from m_pos,1.072440,-0.527086,2.917736,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from p_neg,1.458594,0.764882,2.202426,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from m_neg,1.085227,-0.079459,2.387793,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from frequency,0.092864,-1.059620,1.232199,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,from size,2.157667,0.056394,4.439879,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in log_size,0.255366,0.027106,0.509122,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in p_any,-0.058462,-0.070769,-0.046154,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in net_over_gross,0.383328,0.087797,0.643829,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in p_pos,-0.034872,-0.048718,-0.021026,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in p_neg,-0.023590,-0.032821,-0.013846,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in m_pos,8.331702,-3.975202,23.117997,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,change in m_neg,-23.513258,-51.612978,1.898780,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,"last minus D60-D90, net",2.061483,-0.316706,4.641982,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,"last minus D60-D90, p_any",-0.023590,-0.034359,-0.013333,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,"slope per window, net",1.125265,-0.127039,2.355549,false
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,"slope per window, p_any",-0.029231,-0.035385,-0.023077,true
+borealis,official,120,"changes under 1,000",D30-D60,D90-D120,1950,"slope per window, log_size",0.127683,0.013553,0.254561,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,net,32.503079,1.732118,82.477744,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from p_pos,-3.525010,-6.011731,-1.588551,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from m_pos,2.931682,-0.988032,7.286188,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from p_neg,11.841935,3.138977,25.947458,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from m_neg,21.254472,-0.162987,58.285595,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from frequency,8.316925,-1.053707,22.855424,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,from size,24.186154,0.847863,60.294851,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in log_size,0.236183,-0.078119,0.547311,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in p_any,-0.081481,-0.098148,-0.064815,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in net_over_gross,1.078724,0.241374,1.379479,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in p_pos,-0.047222,-0.066667,-0.028704,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in p_neg,-0.034259,-0.047222,-0.021296,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in m_pos,22.219064,-7.246787,55.867457,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,change in m_neg,-473.295462,-1296.379235,3.436811,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,"last minus D60-D90, net",2.338576,-3.736847,9.617833,false
+borealis,official,150,all changes,D30-D60,D120-D150,1080,"last minus D60-D90, p_any",-0.051852,-0.066667,-0.037037,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,"slope per window, net",9.738247,0.423888,24.564405,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,"slope per window, p_any",-0.026759,-0.032042,-0.021481,true
+borealis,official,150,all changes,D30-D60,D120-D150,1080,"slope per window, log_size",0.076105,-0.024577,0.175258,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,net,1.009011,-2.106100,4.666261,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from p_pos,-2.041648,-3.014016,-1.100076,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from m_pos,1.125505,-0.459149,3.025961,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from p_neg,2.962672,1.589206,4.567509,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from m_neg,-1.037517,-3.605307,1.570058,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from frequency,0.921023,-1.000597,3.036548,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,from size,0.087988,-2.963537,3.652870,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in log_size,0.313210,-0.016873,0.642716,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in p_any,-0.077778,-0.094444,-0.059259,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in net_over_gross,0.157676,-0.204555,0.562794,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in p_pos,-0.047222,-0.065741,-0.026852,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in p_neg,-0.030556,-0.043519,-0.018519,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in m_pos,8.651570,-3.663887,23.100022,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,change in m_neg,24.097174,-36.969110,86.294637,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,"last minus D60-D90, net",-0.380218,-3.879126,3.374288,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,"last minus D60-D90, p_any",-0.050926,-0.065741,-0.035185,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,"slope per window, net",0.431187,-0.595028,1.662784,false
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,"slope per window, p_any",-0.025741,-0.031204,-0.019718,true
+borealis,official,150,"changes under 1,000",D30-D60,D120-D150,1080,"slope per window, log_size",0.095353,-0.014913,0.198610,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,net,61.318787,-2.454186,172.082719,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,from p_pos,-3.950602,-7.926794,-1.406684,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,from m_pos,0.524835,-3.831895,3.933729,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,from p_neg,13.795794,0.494408,35.135325,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,from m_neg,50.948761,0.820814,144.674193,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,from frequency,9.845192,-5.074306,31.553145,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,from size,51.473595,0.863892,145.024250,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in log_size,0.441823,-0.024961,0.933474,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in p_any,-0.080645,-0.106956,-0.056452,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in net_over_gross,1.265391,0.070892,1.515530,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in p_pos,-0.058468,-0.086694,-0.032157,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in p_neg,-0.022177,-0.042339,-0.003931,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in m_pos,4.165089,-29.099114,31.329695,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,change in m_neg,-1123.137122,-3070.550188,-22.056388,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,"last minus D60-D90, net",-0.225227,-7.203289,6.902356,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,"last minus D60-D90, p_any",-0.052419,-0.076714,-0.028125,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,"slope per window, net",12.542271,-0.202528,34.817740,false
+borealis,official,180,all changes,D30-D60,D150-D180,496,"slope per window, p_any",-0.021976,-0.028427,-0.015927,true
+borealis,official,180,all changes,D30-D60,D150-D180,496,"slope per window, log_size",0.142540,0.032945,0.257933,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,net,3.201790,-1.700873,8.915977,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from p_pos,-2.283717,-3.918015,-1.023582,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from m_pos,2.162400,-0.122748,4.566935,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from p_neg,1.482880,-0.000000,3.175145,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from m_neg,1.840228,-1.240211,5.768468,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from frequency,-0.800838,-3.180105,1.483664,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,from size,4.002628,-0.316535,9.048569,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in log_size,0.566040,0.086631,1.069661,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in p_any,-0.076613,-0.104839,-0.050403,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in net_over_gross,0.446207,-0.230064,0.937678,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in p_pos,-0.058468,-0.086694,-0.032258,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in p_neg,-0.018145,-0.036290,0.000000,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in m_pos,17.439844,-0.985921,37.703186,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,change in m_neg,-42.453626,-133.034993,31.745259,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,"last minus D60-D90, net",0.141288,-4.697800,5.909146,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,"last minus D60-D90, p_any",-0.052419,-0.078629,-0.026210,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,"slope per window, net",0.256646,-1.054933,1.717455,false
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,"slope per window, p_any",-0.021371,-0.027823,-0.015121,true
+borealis,official,180,"changes under 1,000",D30-D60,D150-D180,496,"slope per window, log_size",0.156427,0.047309,0.258887,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,net,-18.302327,-43.879928,0.628817,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from p_pos,-1.396867,-2.239884,-0.633517,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from m_pos,0.019813,-1.952456,2.222036,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from p_neg,5.983310,1.072834,14.087151,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from m_neg,-22.908582,-53.119476,0.232919,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from frequency,4.586443,-0.583410,12.840170,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,from size,-22.888770,-53.165856,0.342128,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in log_size,0.090710,-0.184457,0.363118,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in p_any,-0.065594,-0.082921,-0.045792,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in net_over_gross,-0.721854,-1.064857,0.117649,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in p_pos,-0.042079,-0.064356,-0.020978,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in p_neg,-0.023515,-0.039604,-0.007426,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in m_pos,0.120366,-12.189487,13.507103,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,change in m_neg,366.537317,-4.111350,852.128282,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,"last minus D60-D90, net",-11.483711,-34.998566,2.823041,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,"last minus D60-D90, p_any",-0.024752,-0.042079,-0.007426,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,"slope per window, net",-9.151164,-21.939964,0.314409,false
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,"slope per window, p_any",-0.032797,-0.041460,-0.022896,true
+cobalt,settled,120,all changes,D30-D60,D90-D120,808,"slope per window, log_size",0.045355,-0.092228,0.181559,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,net,-0.893426,-3.976089,2.661183,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from p_pos,-1.396867,-2.280596,-0.594835,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from m_pos,0.019813,-1.991320,2.219544,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from p_neg,1.453728,0.465139,2.513790,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from m_neg,-0.970099,-2.591476,0.589520,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from frequency,0.056860,-1.507655,1.604947,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,from size,-0.950286,-3.570420,2.194990,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in log_size,0.030970,-0.250599,0.295464,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in p_any,-0.066832,-0.087871,-0.047030,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in net_over_gross,-0.053964,-0.390206,0.339160,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in p_pos,-0.042079,-0.065594,-0.019802,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in p_neg,-0.024752,-0.042079,-0.007426,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in m_pos,0.120366,-12.412852,13.469537,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,change in m_neg,15.996738,-9.722380,42.859645,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,"last minus D60-D90, net",0.533020,-2.084293,3.436184,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,"last minus D60-D90, p_any",-0.023515,-0.040903,-0.004950,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,"slope per window, net",-0.446713,-1.988044,1.330592,false
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,"slope per window, p_any",-0.033416,-0.043936,-0.023515,true
+cobalt,settled,120,"changes under 1,000",D30-D60,D90-D120,808,"slope per window, log_size",0.015485,-0.125299,0.147732,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,net,-2.711812,-9.180454,3.982261,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from p_pos,-4.625792,-7.561682,-2.382343,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from m_pos,3.729484,-1.445497,11.557010,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from p_neg,0.107176,-1.083350,1.235160,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from m_neg,-1.922679,-5.371594,0.646049,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from frequency,-4.518617,-8.073417,-1.693062,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,from size,1.806805,-4.776588,10.100157,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in log_size,0.119486,-0.274012,0.550076,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in p_any,-0.085540,-0.118126,-0.054990,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in net_over_gross,-0.281765,-0.885503,0.200771,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in p_pos,-0.083503,-0.116090,-0.052953,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in p_neg,-0.002037,-0.024440,0.020367,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in m_pos,25.610862,-9.857190,79.669343,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,change in m_neg,29.969381,-10.104966,84.276552,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,"last minus D60-D90, net",-0.794707,-7.506747,6.381316,false
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,"last minus D60-D90, p_any",-0.052953,-0.077393,-0.024440,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,"slope per window, net",-2.826349,-5.433844,-0.763131,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,"slope per window, p_any",-0.028921,-0.039715,-0.019114,true
+cobalt,settled,150,all changes,D30-D60,D120-D150,491,"slope per window, log_size",0.043600,-0.083947,0.192097,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,net,-5.502678,-10.424745,-0.795870,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from p_pos,-3.624793,-5.691738,-2.109935,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from m_pos,-0.062382,-2.372806,2.622532,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from p_neg,0.107176,-1.044974,1.398674,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from m_neg,-1.922679,-5.452033,0.907942,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from frequency,-3.517617,-6.084169,-1.269075,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,from size,-1.985062,-6.498090,2.243908,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in log_size,0.061819,-0.342386,0.505913,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in p_any,-0.087576,-0.116090,-0.059063,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in net_over_gross,-0.526888,-0.981890,0.036517,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in p_pos,-0.085540,-0.118126,-0.057026,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in p_neg,-0.002037,-0.024440,0.018330,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in m_pos,-0.431404,-15.937384,18.966748,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,change in m_neg,29.969381,-14.376224,85.612817,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,"last minus D60-D90, net",-1.393135,-6.431647,3.697984,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,"last minus D60-D90, p_any",-0.052953,-0.081466,-0.026477,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,"slope per window, net",-1.533209,-3.161770,0.128672,false
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,"slope per window, p_any",-0.029532,-0.039532,-0.020163,true
+cobalt,settled,150,"changes under 1,000",D30-D60,D120-D150,491,"slope per window, log_size",0.023235,-0.117526,0.162570,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,net,-4.161243,-8.581284,-0.516872,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from p_pos,-2.275851,-4.380125,-0.648143,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from m_pos,-1.940665,-5.908156,1.798211,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from p_neg,0.421724,-0.137251,1.140946,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from m_neg,-0.366450,-1.334096,0.466788,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from frequency,-1.854127,-4.021203,0.137606,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,from size,-2.307116,-6.508223,1.461941,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in log_size,-0.084390,-0.552323,0.460966,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in p_any,-0.079245,-0.120755,-0.037736,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in net_over_gross,-0.179161,-0.598056,0.116023,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in p_pos,-0.060377,-0.101887,-0.018868,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in p_neg,-0.018868,-0.045283,0.007547,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in m_pos,-12.244675,-36.753657,11.725115,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,change in m_neg,7.193285,-10.042240,25.057507,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,"last minus D60-D90, net",-3.249041,-10.999381,3.618617,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,"last minus D60-D90, p_any",-0.056604,-0.094340,-0.018868,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,"slope per window, net",-0.854581,-2.471546,0.654625,false
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,"slope per window, p_any",-0.021509,-0.032075,-0.011321,true
+cobalt,settled,180,all changes,D30-D60,D150-D180,265,"slope per window, log_size",0.015195,-0.108406,0.149662,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,net,-4.161243,-8.538931,-0.481989,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from p_pos,-2.275851,-4.399591,-0.638978,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from m_pos,-1.940665,-6.007227,1.758412,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from p_neg,0.421724,-0.115403,1.122421,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from m_neg,-0.366450,-1.251778,0.482214,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from frequency,-1.854127,-4.142379,0.133447,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,from size,-2.307116,-6.424066,1.464800,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in log_size,-0.084390,-0.580504,0.470664,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in p_any,-0.079245,-0.120755,-0.037736,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in net_over_gross,-0.179161,-0.559226,0.109089,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in p_pos,-0.060377,-0.101887,-0.018868,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in p_neg,-0.018868,-0.045283,0.007547,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in m_pos,-12.244675,-37.485141,11.316811,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,change in m_neg,7.193285,-9.560830,24.489207,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,"last minus D60-D90, net",0.813175,-6.069699,7.185954,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,"last minus D60-D90, p_any",-0.052830,-0.090566,-0.011321,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,"slope per window, net",-0.965460,-2.336197,0.234188,false
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,"slope per window, p_any",-0.021509,-0.031698,-0.010943,true
+cobalt,settled,180,"changes under 1,000",D30-D60,D150-D180,265,"slope per window, log_size",0.012547,-0.120354,0.153380,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,net,-16.958279,-38.875812,1.095699,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from p_pos,-1.316715,-2.142566,-0.551953,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from m_pos,0.016547,-1.701016,2.026278,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from p_neg,6.365458,1.313505,13.596488,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from m_neg,-22.023569,-48.867616,0.444219,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from frequency,5.048743,-0.324711,12.474118,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,from size,-22.007022,-49.079016,0.290528,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in log_size,0.122815,-0.185704,0.414776,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in p_any,-0.066362,-0.084668,-0.046911,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in net_over_gross,-0.698100,-1.035046,0.143505,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in p_pos,-0.041190,-0.064073,-0.018307,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in p_neg,-0.025172,-0.040046,-0.010297,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in m_pos,0.102567,-10.597978,12.655547,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,change in m_neg,363.181117,-7.156167,807.345912,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,"last minus D60-D90, net",-10.644542,-31.889434,3.071256,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,"last minus D60-D90, p_any",-0.024027,-0.041190,-0.006808,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,"slope per window, net",-8.479140,-19.437906,0.547849,false
+cobalt,official,120,all changes,D30-D60,D90-D120,874,"slope per window, p_any",-0.033181,-0.042334,-0.023455,true
+cobalt,official,120,all changes,D30-D60,D90-D120,874,"slope per window, log_size",0.061408,-0.092852,0.207388,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,net,-0.864009,-3.740443,2.171297,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from p_pos,-1.316715,-2.159210,-0.618256,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from m_pos,0.016547,-1.843934,1.983601,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from p_neg,1.641342,0.702535,2.775200,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from m_neg,-1.205183,-2.898133,0.339641,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from frequency,0.324627,-1.253747,1.867515,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,from size,-1.188637,-3.941353,1.540185,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in log_size,0.065909,-0.202307,0.328359,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in p_any,-0.067506,-0.088101,-0.049199,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in net_over_gross,-0.062889,-0.403875,0.281874,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in p_pos,-0.041190,-0.064073,-0.020595,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in p_neg,-0.026316,-0.042334,-0.012586,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in m_pos,0.102567,-11.472324,12.783620,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,change in m_neg,20.453017,-6.277085,49.078594,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,"last minus D60-D90, net",0.464748,-2.120407,3.190532,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,"last minus D60-D90, p_any",-0.022883,-0.040046,-0.006865,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,"slope per window, net",-0.432005,-1.870221,1.085649,false
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,"slope per window, p_any",-0.033753,-0.044050,-0.024600,true
+cobalt,official,120,"changes under 1,000",D30-D60,D90-D120,874,"slope per window, log_size",0.032954,-0.101153,0.164180,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,net,-32.260919,-91.214623,0.954582,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from p_pos,-4.458964,-7.045278,-2.532393,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from m_pos,3.349927,-1.190195,9.580009,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from p_neg,1.355532,-3.772264,9.548638,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from m_neg,-32.507413,-90.995822,0.368900,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from frequency,-3.103433,-9.203860,5.437424,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,from size,-29.157486,-87.148030,5.924773,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in log_size,0.198916,-0.230858,0.596330,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in p_any,-0.099533,-0.125972,-0.074650,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in net_over_gross,-1.035125,-1.291926,0.085015,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in p_pos,-0.094868,-0.122862,-0.066874,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in p_neg,-0.004666,-0.023328,0.013997,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in m_pos,23.286519,-7.896005,68.223360,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,change in m_neg,480.511876,-5.691044,1274.719078,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,"last minus D60-D90, net",-23.583576,-66.296230,1.628785,false
+cobalt,official,150,all changes,D30-D60,D120-D150,643,"last minus D60-D90, p_any",-0.060653,-0.082426,-0.038880,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,"slope per window, net",-11.345828,-29.266812,-0.944543,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,"slope per window, p_any",-0.032659,-0.041213,-0.024106,true
+cobalt,official,150,all changes,D30-D60,D120-D150,643,"slope per window, log_size",0.074620,-0.062993,0.198616,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,net,-3.874974,-8.337554,-0.244624,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from p_pos,-3.495380,-5.035249,-2.180506,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from m_pos,0.255215,-1.730304,2.311180,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from p_neg,0.359006,-0.721087,1.414558,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from m_neg,-0.993814,-3.863370,1.397654,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from frequency,-3.136374,-5.275503,-1.284592,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,from size,-0.738600,-4.456203,2.476234,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in log_size,0.082433,-0.305794,0.458127,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in p_any,-0.102644,-0.129082,-0.079316,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in net_over_gross,-0.397641,-0.822172,0.057955,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in p_pos,-0.096423,-0.122862,-0.073095,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in p_neg,-0.006221,-0.024883,0.012442,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in m_pos,1.783728,-12.434301,16.206163,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,change in m_neg,14.860990,-20.832493,58.710641,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,"last minus D60-D90, net",-2.013890,-6.392996,1.808489,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,"last minus D60-D90, p_any",-0.060653,-0.083981,-0.040358,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,"slope per window, net",-1.125362,-2.693642,0.176928,false
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,"slope per window, p_any",-0.033593,-0.042768,-0.025809,true
+cobalt,official,150,"changes under 1,000",D30-D60,D120-D150,643,"slope per window, log_size",0.036957,-0.085853,0.160894,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,net,-7.184624,-13.025706,-2.352978,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from p_pos,-2.185605,-3.801605,-0.891283,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from m_pos,-3.197296,-6.924939,-0.132552,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from p_neg,1.068625,-0.002128,2.962567,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from m_neg,-2.870347,-7.652412,0.206802,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from frequency,-1.116980,-3.381648,1.344975,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,from size,-6.067644,-12.087615,-0.983294,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in log_size,0.028999,-0.382211,0.484550,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in p_any,-0.080429,-0.115282,-0.045576,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in net_over_gross,-0.678153,-1.191135,0.015724,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in p_pos,-0.058981,-0.093834,-0.026810,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in p_neg,-0.021448,-0.043029,0.000134,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in m_pos,-19.876525,-42.745950,-0.787011,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,change in m_neg,59.479977,-4.756297,161.119540,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,"last minus D60-D90, net",-4.923252,-11.766611,1.053664,false
+cobalt,official,180,all changes,D30-D60,D150-D180,373,"last minus D60-D90, p_any",-0.056300,-0.085925,-0.026676,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,"slope per window, net",-1.530193,-3.005581,-0.171362,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,"slope per window, p_any",-0.021448,-0.030040,-0.012869,true
+cobalt,official,180,all changes,D30-D60,D150-D180,373,"slope per window, log_size",0.040118,-0.062776,0.159519,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,net,-7.184624,-12.823824,-2.008287,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from p_pos,-2.185605,-3.870658,-0.798189,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from m_pos,-3.197296,-6.921062,0.197319,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from p_neg,1.068625,-0.000000,2.736824,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from m_neg,-2.870347,-7.748511,0.222678,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from frequency,-1.116980,-3.447454,1.230830,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,from size,-6.067644,-12.229984,-0.683791,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in log_size,0.028999,-0.417368,0.495392,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in p_any,-0.080429,-0.120643,-0.045576,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in net_over_gross,-0.678153,-1.186476,0.046963,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in p_pos,-0.058981,-0.093834,-0.024129,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in p_neg,-0.021448,-0.042895,0.000000,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in m_pos,-19.876525,-42.567301,1.154547,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,change in m_neg,59.479977,-5.401867,162.245309,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,"last minus D60-D90, net",-2.037228,-8.142577,3.669884,false
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,"last minus D60-D90, p_any",-0.053619,-0.083110,-0.024129,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,"slope per window, net",-1.608967,-2.970395,-0.324168,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,"slope per window, p_any",-0.021448,-0.030831,-0.012332,true
+cobalt,official,180,"changes under 1,000",D30-D60,D150-D180,373,"slope per window, log_size",0.038415,-0.073343,0.155064,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,net,-3.278153,-6.815346,-0.266363,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,from p_pos,-1.563596,-2.674332,-0.742162,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,from m_pos,-1.148900,-3.882796,1.474629,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,from p_neg,0.043019,-0.432855,0.514141,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,from m_neg,-0.608676,-1.609222,0.260275,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,from frequency,-1.520577,-2.793619,-0.446008,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,from size,-1.757576,-4.617005,1.053815,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in log_size,0.630112,0.152982,1.083387,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in p_any,-0.054726,-0.077114,-0.032338,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in net_over_gross,-0.445676,-0.839864,0.017849,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in p_pos,-0.053483,-0.075871,-0.029851,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in p_neg,-0.001244,-0.014925,0.012438,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in m_pos,-9.011860,-29.968617,11.486913,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,change in m_neg,17.795485,-7.895702,48.333529,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,"last minus D60-D90, net",-1.639770,-4.122516,0.752442,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,"last minus D60-D90, p_any",0.000000,-0.016169,0.016169,false
+dune,settled,120,all changes,D30-D60,D90-D120,804,"slope per window, net",-1.639077,-3.407673,-0.133182,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,"slope per window, p_any",-0.027363,-0.038557,-0.016169,true
+dune,settled,120,all changes,D30-D60,D90-D120,804,"slope per window, log_size",0.315056,0.076491,0.541694,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,net,-1.638601,-3.822440,0.243425,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from p_pos,-1.254475,-2.125271,-0.602627,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from m_pos,0.181531,-1.555915,1.939678,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from p_neg,0.043019,-0.412421,0.480165,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from m_neg,-0.608676,-1.663545,0.275867,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from frequency,-1.211456,-2.259965,-0.249518,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,from size,-0.427145,-2.617534,1.541897,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in log_size,0.669871,0.153565,1.092657,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in p_any,-0.053483,-0.075871,-0.031095,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in net_over_gross,-0.337795,-0.753646,0.078250,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in p_pos,-0.052239,-0.074627,-0.028545,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in p_neg,-0.001244,-0.013682,0.011194,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in m_pos,1.430894,-12.225902,14.989035,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,change in m_neg,17.795485,-8.274995,46.252373,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,"last minus D60-D90, net",-1.639770,-4.032020,0.685152,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,"last minus D60-D90, p_any",0.000000,-0.017413,0.017413,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,"slope per window, net",-0.819300,-1.911220,0.121712,false
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,"slope per window, p_any",-0.026741,-0.037935,-0.015547,true
+dune,settled,120,"changes under 1,000",D30-D60,D90-D120,804,"slope per window, log_size",0.334935,0.076782,0.546328,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,net,-4.369828,-7.856107,-1.624730,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,from p_pos,-2.311172,-4.050731,-1.069706,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,from m_pos,-0.913613,-3.259817,0.723484,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,from p_neg,-0.468155,-1.027283,0.087500,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,from m_neg,-0.676888,-1.558666,0.121884,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,from frequency,-2.779327,-4.686833,-1.271909,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,from size,-1.590501,-4.013756,0.375190,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in log_size,1.059744,0.608330,1.499735,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in p_any,-0.065129,-0.086906,-0.043419,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in net_over_gross,-0.748272,-1.109695,-0.337913,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in p_pos,-0.078697,-0.100475,-0.054274,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in p_neg,0.013569,-0.002714,0.028494,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in m_pos,-8.112446,-28.347922,6.546519,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,change in m_neg,16.628874,-2.956460,37.461231,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,"last minus D60-D90, net",-3.157108,-5.192718,-1.417206,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,"last minus D60-D90, p_any",-0.009498,-0.031208,0.010855,false
+dune,settled,150,all changes,D30-D60,D120-D150,737,"slope per window, net",-1.515943,-2.702924,-0.614466,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,"slope per window, p_any",-0.019539,-0.026594,-0.012212,true
+dune,settled,150,all changes,D30-D60,D120-D150,737,"slope per window, log_size",0.282091,0.134027,0.426048,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,net,-2.581225,-4.424611,-0.793735,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from p_pos,-1.823733,-3.179722,-0.903077,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from m_pos,0.387550,-0.592012,1.505420,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from p_neg,-0.468155,-1.004904,0.052704,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from m_neg,-0.676888,-1.559747,0.216950,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from frequency,-2.291888,-3.862872,-1.090801,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,from size,-0.289338,-1.739947,1.256918,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in log_size,1.104235,0.637672,1.551271,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in p_any,-0.063772,-0.086839,-0.042062,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in net_over_gross,-0.620853,-1.017836,-0.195210,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in p_pos,-0.077341,-0.101764,-0.054274,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in p_neg,0.013569,-0.001357,0.028494,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in m_pos,3.462114,-5.335128,14.194366,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,change in m_neg,16.628874,-5.865454,37.823438,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,"last minus D60-D90, net",-3.157108,-5.290614,-1.192720,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,"last minus D60-D90, p_any",-0.009498,-0.028494,0.010855,false
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,"slope per window, net",-0.979362,-1.577833,-0.458805,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,"slope per window, p_any",-0.019132,-0.026330,-0.012205,true
+dune,settled,150,"changes under 1,000",D30-D60,D120-D150,737,"slope per window, log_size",0.295439,0.148727,0.445525,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,net,-2.465508,-6.265839,0.357934,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,from p_pos,-3.242974,-5.212146,-1.663052,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,from m_pos,0.971282,-2.241584,3.506721,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,from p_neg,-0.000000,-0.451883,0.378709,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,from m_neg,-0.193816,-0.917652,0.568763,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,from frequency,-3.242974,-5.348303,-1.643232,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,from size,0.777466,-2.441891,3.330264,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in log_size,0.916811,0.333566,1.503688,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in p_any,-0.081241,-0.104874,-0.059084,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in net_over_gross,-0.219921,-0.581094,0.116785,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in p_pos,-0.081241,-0.104874,-0.059084,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in p_neg,0.000000,-0.013294,0.014771,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in m_pos,8.709375,-20.322688,30.477925,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,change in m_neg,6.560665,-20.945153,30.798224,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,"last minus D60-D90, net",-0.992276,-3.234879,1.083098,false
+dune,settled,180,all changes,D30-D60,D150-D180,677,"last minus D60-D90, p_any",-0.028065,-0.044387,-0.008863,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,"slope per window, net",-0.823761,-1.728722,-0.153751,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,"slope per window, p_any",-0.017282,-0.022600,-0.012112,true
+dune,settled,180,all changes,D30-D60,D150-D180,677,"slope per window, log_size",0.188013,0.055591,0.322027,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,net,-0.518388,-2.045874,1.215375,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from p_pos,-2.682501,-4.508622,-1.354485,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from m_pos,2.357930,0.760596,4.340629,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from p_neg,-0.000000,-0.413651,0.412132,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from m_neg,-0.193816,-0.906091,0.555591,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from frequency,-2.682501,-4.658727,-1.221487,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,from size,2.164114,0.339156,4.212795,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in log_size,0.967156,0.387112,1.558537,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in p_any,-0.079764,-0.103397,-0.056130,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in net_over_gross,-0.106185,-0.501032,0.251046,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in p_pos,-0.079764,-0.103397,-0.056130,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in p_neg,0.000000,-0.013294,0.014771,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in m_pos,21.284245,6.892373,38.369286,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,change in m_neg,6.560665,-19.349013,30.540577,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,"last minus D60-D90, net",-0.992276,-3.370728,1.109854,false
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,"last minus D60-D90, p_any",-0.028065,-0.047267,-0.008863,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,"slope per window, net",-0.434338,-0.850801,-0.046042,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,"slope per window, p_any",-0.016987,-0.022452,-0.011521,true
+dune,settled,180,"changes under 1,000",D30-D60,D150-D180,677,"slope per window, log_size",0.198082,0.073181,0.328281,true
+dune,official,120,all changes,D30-D60,D90-D120,834,net,-3.106234,-6.554225,-0.194332,true
+dune,official,120,all changes,D30-D60,D90-D120,834,from p_pos,-1.582927,-2.627843,-0.735274,true
+dune,official,120,all changes,D30-D60,D90-D120,834,from m_pos,-1.026847,-3.742184,1.451598,false
+dune,official,120,all changes,D30-D60,D90-D120,834,from p_neg,0.122047,-0.322984,0.547421,false
+dune,official,120,all changes,D30-D60,D90-D120,834,from m_neg,-0.618508,-1.620330,0.235303,false
+dune,official,120,all changes,D30-D60,D90-D120,834,from frequency,-1.460879,-2.706146,-0.490943,true
+dune,official,120,all changes,D30-D60,D90-D120,834,from size,-1.645355,-4.549897,0.934980,false
+dune,official,120,all changes,D30-D60,D90-D120,834,change in log_size,0.709369,0.227900,1.171241,true
+dune,official,120,all changes,D30-D60,D90-D120,834,change in p_any,-0.059952,-0.081595,-0.037170,true
+dune,official,120,all changes,D30-D60,D90-D120,834,change in net_over_gross,-0.428775,-0.828130,0.009771,false
+dune,official,120,all changes,D30-D60,D90-D120,834,change in p_pos,-0.056355,-0.079137,-0.032374,true
+dune,official,120,all changes,D30-D60,D90-D120,834,change in p_neg,-0.003597,-0.015588,0.009592,false
+dune,official,120,all changes,D30-D60,D90-D120,834,change in m_pos,-7.966422,-28.938875,11.329763,false
+dune,official,120,all changes,D30-D60,D90-D120,834,change in m_neg,17.485945,-6.437287,46.441103,false
+dune,official,120,all changes,D30-D60,D90-D120,834,"last minus D60-D90, net",-1.610092,-3.992488,0.637492,false
+dune,official,120,all changes,D30-D60,D90-D120,834,"last minus D60-D90, p_any",-0.002398,-0.017986,0.014388,false
+dune,official,120,all changes,D30-D60,D90-D120,834,"slope per window, net",-1.553117,-3.277113,-0.097166,true
+dune,official,120,all changes,D30-D60,D90-D120,834,"slope per window, p_any",-0.029976,-0.040797,-0.018585,true
+dune,official,120,all changes,D30-D60,D90-D120,834,"slope per window, log_size",0.354685,0.113950,0.585621,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,net,-1.525658,-3.643915,0.271082,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from p_pos,-1.276411,-2.123980,-0.634745,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from m_pos,0.247213,-1.333217,1.848596,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from p_neg,0.122047,-0.313866,0.594835,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from m_neg,-0.618508,-1.601773,0.226421,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from frequency,-1.154363,-2.148658,-0.243278,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,from size,-0.371295,-2.347003,1.443944,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in log_size,0.747095,0.262956,1.214794,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in p_any,-0.058753,-0.081535,-0.037170,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in net_over_gross,-0.316012,-0.722770,0.095239,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in p_pos,-0.055156,-0.077938,-0.033573,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in p_neg,-0.003597,-0.016787,0.009592,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in m_pos,1.926874,-10.395110,14.424009,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,change in m_neg,17.485945,-6.742567,46.260193,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,"last minus D60-D90, net",-1.610092,-3.924789,0.642676,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,"last minus D60-D90, p_any",-0.002398,-0.017986,0.013189,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,"slope per window, net",-0.762829,-1.821958,0.135541,false
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,"slope per window, p_any",-0.029376,-0.040767,-0.018585,true
+dune,official,120,"changes under 1,000",D30-D60,D90-D120,834,"slope per window, log_size",0.373547,0.131478,0.607397,true
+dune,official,150,all changes,D30-D60,D120-D150,766,net,-4.461176,-7.971539,-1.765181,true
+dune,official,150,all changes,D30-D60,D120-D150,766,from p_pos,-2.276203,-3.936667,-1.088877,true
+dune,official,150,all changes,D30-D60,D120-D150,766,from m_pos,-1.122761,-3.551595,0.509567,false
+dune,official,150,all changes,D30-D60,D120-D150,766,from p_neg,-0.395739,-0.957963,0.096673,false
+dune,official,150,all changes,D30-D60,D120-D150,766,from m_neg,-0.666473,-1.476778,0.163874,false
+dune,official,150,all changes,D30-D60,D120-D150,766,from frequency,-2.671941,-4.444926,-1.237480,true
+dune,official,150,all changes,D30-D60,D120-D150,766,from size,-1.789234,-4.276019,0.211146,false
+dune,official,150,all changes,D30-D60,D120-D150,766,change in log_size,1.021227,0.563533,1.475402,true
+dune,official,150,all changes,D30-D60,D120-D150,766,change in p_any,-0.065274,-0.086162,-0.043081,true
+dune,official,150,all changes,D30-D60,D120-D150,766,change in net_over_gross,-0.741337,-1.094805,-0.371864,true
+dune,official,150,all changes,D30-D60,D120-D150,766,change in p_pos,-0.077023,-0.099217,-0.053525,true
+dune,official,150,all changes,D30-D60,D120-D150,766,change in p_neg,0.011749,-0.002611,0.027415,false
+dune,official,150,all changes,D30-D60,D120-D150,766,change in m_pos,-9.942600,-30.529524,4.485762,false
+dune,official,150,all changes,D30-D60,D120-D150,766,change in m_neg,16.206937,-4.088466,34.939009,false
+dune,official,150,all changes,D30-D60,D120-D150,766,"last minus D60-D90, net",-2.837614,-4.973144,-1.023955,true
+dune,official,150,all changes,D30-D60,D120-D150,766,"last minus D60-D90, p_any",-0.009138,-0.028721,0.010444,false
+dune,official,150,all changes,D30-D60,D120-D150,766,"slope per window, net",-1.507417,-2.715389,-0.612867,true
+dune,official,150,all changes,D30-D60,D120-D150,766,"slope per window, p_any",-0.019452,-0.026110,-0.012533,true
+dune,official,150,all changes,D30-D60,D120-D150,766,"slope per window, log_size",0.271650,0.121722,0.421374,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,net,-2.740288,-4.615856,-1.032147,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from p_pos,-1.815025,-3.059904,-0.917047,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from m_pos,0.136950,-0.888439,1.238522,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from p_neg,-0.395739,-1.004440,0.084499,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from m_neg,-0.666473,-1.422553,0.172934,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from frequency,-2.210764,-3.718206,-1.091313,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,from size,-0.529524,-1.872706,0.918276,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in log_size,1.063939,0.583342,1.519728,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in p_any,-0.063969,-0.086162,-0.041775,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in net_over_gross,-0.626513,-1.028962,-0.242936,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in p_pos,-0.075718,-0.097911,-0.053525,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in p_neg,0.011749,-0.002611,0.027480,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in m_pos,1.219807,-7.601469,11.212335,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,change in m_neg,16.206937,-4.013041,34.376280,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,"last minus D60-D90, net",-2.837614,-4.889057,-1.099461,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,"last minus D60-D90, p_any",-0.009138,-0.028721,0.010509,false
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,"slope per window, net",-0.991151,-1.596169,-0.495555,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,"slope per window, p_any",-0.019060,-0.025849,-0.011619,true
+dune,official,150,"changes under 1,000",D30-D60,D120-D150,766,"slope per window, log_size",0.284463,0.131589,0.424595,true
+dune,official,180,all changes,D30-D60,D150-D180,700,net,-2.362309,-6.076724,0.456956,false
+dune,official,180,all changes,D30-D60,D150-D180,700,from p_pos,-3.143285,-5.310721,-1.632378,true
+dune,official,180,all changes,D30-D60,D150-D180,700,from m_pos,0.901488,-1.903622,3.179903,false
+dune,official,180,all changes,D30-D60,D150-D180,700,from p_neg,0.041607,-0.333080,0.417512,false
+dune,official,180,all changes,D30-D60,D150-D180,700,from m_neg,-0.162120,-0.871866,0.584579,false
+dune,official,180,all changes,D30-D60,D150-D180,700,from frequency,-3.101677,-5.345779,-1.441105,true
+dune,official,180,all changes,D30-D60,D150-D180,700,from size,0.739368,-2.194232,3.134268,false
+dune,official,180,all changes,D30-D60,D150-D180,700,change in log_size,0.851140,0.284863,1.404569,true
+dune,official,180,all changes,D30-D60,D150-D180,700,change in p_any,-0.081429,-0.105714,-0.058571,true
+dune,official,180,all changes,D30-D60,D150-D180,700,change in net_over_gross,-0.205229,-0.577213,0.159609,false
+dune,official,180,all changes,D30-D60,D150-D180,700,change in p_pos,-0.080000,-0.102857,-0.057143,true
+dune,official,180,all changes,D30-D60,D150-D180,700,change in p_neg,-0.001429,-0.014286,0.011429,false
+dune,official,180,all changes,D30-D60,D150-D180,700,change in m_pos,8.195348,-17.620227,28.450122,false
+dune,official,180,all changes,D30-D60,D150-D180,700,change in m_neg,5.278328,-19.611821,28.410303,false
+dune,official,180,all changes,D30-D60,D150-D180,700,"last minus D60-D90, net",-1.009960,-3.371785,0.721450,false
+dune,official,180,all changes,D30-D60,D150-D180,700,"last minus D60-D90, p_any",-0.028571,-0.047143,-0.008571,true
+dune,official,180,all changes,D30-D60,D150-D180,700,"slope per window, net",-0.785468,-1.659361,-0.136036,true
+dune,official,180,all changes,D30-D60,D150-D180,700,"slope per window, p_any",-0.017286,-0.022571,-0.012136,true
+dune,official,180,all changes,D30-D60,D150-D180,700,"slope per window, log_size",0.179418,0.053588,0.302495,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,net,-0.479166,-2.033866,1.137542,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from p_pos,-2.602502,-4.220476,-1.261221,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from m_pos,2.243849,0.561735,3.931832,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from p_neg,0.041607,-0.369288,0.446350,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from m_neg,-0.162120,-0.841140,0.577467,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from frequency,-2.560895,-4.266681,-1.055782,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,from size,2.081729,0.321469,3.942101,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in log_size,0.899475,0.325325,1.465489,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in p_any,-0.080000,-0.104286,-0.057143,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in net_over_gross,-0.083904,-0.437537,0.301062,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in p_pos,-0.078571,-0.100000,-0.055714,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in p_neg,-0.001429,-0.015714,0.011429,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in m_pos,20.531952,5.158655,36.409233,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,change in m_neg,5.278328,-19.206931,28.464924,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,"last minus D60-D90, net",-1.009960,-3.092636,0.986013,false
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,"last minus D60-D90, p_any",-0.028571,-0.047143,-0.010000,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,"slope per window, net",-0.408840,-0.787852,-0.047623,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,"slope per window, p_any",-0.017000,-0.022293,-0.011571,true
+dune,official,180,"changes under 1,000",D30-D60,D150-D180,700,"slope per window, log_size",0.189085,0.062855,0.312310,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,net,-0.228049,-9.068405,11.385353,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from p_pos,-2.217244,-2.922371,-1.609322,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from m_pos,-1.924589,-5.031088,0.711867,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from p_neg,3.396716,1.501710,5.750689,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from m_neg,0.517068,-7.083105,10.143478,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from frequency,1.179472,-0.938253,3.813458,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,from size,-1.407521,-9.843290,8.618183,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in log_size,0.180889,0.040177,0.326178,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in p_any,-0.062769,-0.071179,-0.054974,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in net_over_gross,-0.036030,-0.617458,0.481768,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in p_pos,-0.043282,-0.053128,-0.034246,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in p_neg,-0.019487,-0.025641,-0.013333,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in m_pos,-13.336707,-35.532498,4.786636,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,change in m_neg,-11.178303,-215.712213,150.897219,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,"last minus D60-D90, net",-3.531600,-8.495142,0.225625,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,"last minus D60-D90, p_any",-0.015179,-0.022154,-0.008000,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,"slope per window, net",-0.114025,-4.534202,5.692676,false
+all four,settled,120,all changes,D30-D60,D90-D120,4875,"slope per window, p_any",-0.031385,-0.035590,-0.027487,true
+all four,settled,120,all changes,D30-D60,D90-D120,4875,"slope per window, log_size",0.090444,0.020089,0.163089,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,net,-0.392883,-1.744680,1.026571,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from p_pos,-1.622533,-2.036887,-1.236865,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from m_pos,0.509860,-0.461483,1.626516,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from p_neg,1.115490,0.770231,1.507045,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from m_neg,-0.395700,-1.131585,0.359744,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from frequency,-0.507042,-1.154268,0.092103,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,from size,0.114160,-1.210838,1.525619,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in log_size,0.186308,0.044340,0.334794,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in p_any,-0.062154,-0.070574,-0.053723,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in net_over_gross,0.034140,-0.141237,0.210005,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in p_pos,-0.042667,-0.052318,-0.033436,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in p_neg,-0.019487,-0.025446,-0.013949,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in m_pos,3.550810,-3.205807,11.296852,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,change in m_neg,8.748474,-7.652654,25.445680,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,"last minus D60-D90, net",0.768457,-0.561025,2.162800,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,"last minus D60-D90, p_any",-0.014974,-0.022154,-0.008000,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,"slope per window, net",-0.196441,-0.872340,0.513286,false
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,"slope per window, p_any",-0.031077,-0.035287,-0.026862,true
+all four,settled,120,"changes under 1,000",D30-D60,D90-D120,4875,"slope per window, log_size",0.093154,0.022170,0.167397,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,net,7.911018,-3.635734,26.480688,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from p_pos,-3.581052,-4.906185,-2.482546,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from m_pos,1.614693,-0.445433,4.029438,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from p_neg,1.874407,0.364304,4.321431,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from m_neg,8.002971,-1.537358,24.764028,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from frequency,-1.706646,-3.988896,1.177778,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,from size,9.617664,-0.877266,26.761445,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in log_size,0.448404,0.256080,0.625623,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in p_any,-0.081973,-0.093878,-0.070408,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in net_over_gross,0.548316,-0.292859,0.928310,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in p_pos,-0.070748,-0.082313,-0.057823,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in p_neg,-0.011224,-0.019048,-0.003741,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in m_pos,11.867992,-3.166415,29.438626,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,change in m_neg,-176.245206,-533.974218,34.286595,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,"last minus D60-D90, net",-0.182176,-2.721126,2.519527,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,"last minus D60-D90, p_any",-0.031633,-0.042177,-0.020748,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,"slope per window, net",2.010939,-1.432340,7.522489,false
+all four,settled,150,all changes,D30-D60,D120-D150,2940,"slope per window, p_any",-0.025884,-0.029626,-0.022207,true
+all four,settled,150,all changes,D30-D60,D120-D150,2940,"slope per window, log_size",0.120131,0.059596,0.177794,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,net,-3.439537,-5.199738,-1.619667,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from p_pos,-2.618165,-3.313847,-2.030843,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from m_pos,0.012508,-1.030923,1.184023,false
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from p_neg,0.637584,0.138564,1.106080,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from m_neg,-1.471464,-2.571069,-0.302999,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from frequency,-1.980581,-3.012145,-1.093885,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,from size,-1.458956,-3.056584,0.285965,false
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in log_size,0.457845,0.284236,0.652171,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in p_any,-0.081293,-0.092534,-0.070068,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in net_over_gross,-0.384376,-0.633032,-0.129469,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in p_pos,-0.071088,-0.082993,-0.059184,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in p_neg,-0.010204,-0.017687,-0.002381,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in m_pos,0.092510,-7.745946,8.764233,false
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,change in m_neg,32.773514,6.681921,57.813093,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,"last minus D60-D90, net",-1.399340,-3.141820,0.440371,false
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,"last minus D60-D90, p_any",-0.031973,-0.042177,-0.021429,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,"slope per window, net",-0.952228,-1.539592,-0.392424,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,"slope per window, p_any",-0.025748,-0.029354,-0.022073,true
+all four,settled,150,"changes under 1,000",D30-D60,D120-D150,2940,"slope per window, log_size",0.120207,0.062334,0.182742,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,net,17.662616,-3.545983,53.149886,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from p_pos,-3.433037,-5.221642,-2.112077,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from m_pos,0.279117,-1.541104,1.941656,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from p_neg,2.815927,0.041488,8.371132,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from m_neg,18.000608,0.244774,48.671898,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from frequency,-0.617109,-4.588270,5.282253,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,from size,18.279725,-0.049712,49.192115,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in log_size,0.456786,0.157867,0.764127,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in p_any,-0.081699,-0.098039,-0.064706,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in net_over_gross,1.014640,-0.076814,1.319131,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in p_pos,-0.071895,-0.088235,-0.055556,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in p_neg,-0.009804,-0.019608,-0.000654,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in m_pos,2.178822,-12.439270,15.397188,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,change in m_neg,-487.450105,-1291.773034,-7.004551,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,"last minus D60-D90, net",-0.799312,-3.436528,2.292379,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,"last minus D60-D90, p_any",-0.041176,-0.056209,-0.026797,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,"slope per window, net",3.481090,-0.733574,10.674109,false
+all four,settled,180,all changes,D30-D60,D150-D180,1530,"slope per window, p_any",-0.019804,-0.023663,-0.015876,true
+all four,settled,180,all changes,D30-D60,D150-D180,1530,"slope per window, log_size",0.117480,0.046138,0.190407,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,net,-0.316358,-2.189871,1.822196,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from p_pos,-2.568256,-3.496913,-1.791213,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from m_pos,1.347152,0.014917,2.701072,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from p_neg,0.425708,-0.046708,0.980984,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from m_neg,0.479039,-0.721791,1.907178,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from frequency,-2.142549,-3.211594,-1.078706,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,from size,1.826191,-0.067521,3.995357,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in log_size,0.515522,0.203287,0.832929,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in p_any,-0.079739,-0.096732,-0.064052,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in net_over_gross,0.091104,-0.263614,0.423994,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in p_pos,-0.071242,-0.087582,-0.055556,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in p_neg,-0.008497,-0.018301,0.000654,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in m_pos,10.597132,0.115473,21.126834,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,change in m_neg,-13.205936,-52.851404,20.304800,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,"last minus D60-D90, net",0.023092,-2.289406,2.616420,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,"last minus D60-D90, p_any",-0.040523,-0.054902,-0.026797,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,"slope per window, net",-0.348591,-0.891740,0.259464,false
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,"slope per window, p_any",-0.019477,-0.023529,-0.015817,true
+all four,settled,180,"changes under 1,000",D30-D60,D150-D180,1530,"slope per window, log_size",0.125369,0.052954,0.196374,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,net,-0.126553,-7.859604,9.807806,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,from p_pos,-2.102965,-2.704629,-1.528656,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,from m_pos,-1.504367,-4.195338,0.638554,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,from p_neg,3.248013,1.668115,5.401203,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,from m_neg,0.232766,-6.755846,8.465070,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,from frequency,1.145048,-0.688577,3.598505,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,from size,-1.271601,-8.608062,7.284202,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in log_size,0.214242,0.077961,0.349448,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in p_any,-0.063624,-0.071202,-0.055693,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in net_over_gross,-0.030208,-0.606415,0.499685,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in p_pos,-0.043884,-0.052344,-0.034720,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in p_neg,-0.019739,-0.025379,-0.014452,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in m_pos,-10.964388,-30.426098,4.740507,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,change in m_neg,-5.325451,-197.917443,158.181994,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,"last minus D60-D90, net",-2.989899,-6.981678,0.272843,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,"last minus D60-D90, p_any",-0.017096,-0.023616,-0.010398,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,"slope per window, net",-0.063276,-3.929802,4.903903,false
+all four,official,120,all changes,D30-D60,D90-D120,5674,"slope per window, p_any",-0.031812,-0.035601,-0.027846,true
+all four,official,120,all changes,D30-D60,D90-D120,5674,"slope per window, log_size",0.107121,0.038981,0.174724,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,net,-0.268175,-1.537251,0.991549,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from p_pos,-1.562631,-1.937020,-1.223374,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from m_pos,0.557901,-0.351551,1.477208,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from p_neg,1.142510,0.799165,1.514918,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from m_neg,-0.405955,-1.123998,0.292314,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from frequency,-0.420120,-1.037737,0.167745,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,from size,0.151946,-1.066144,1.346363,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in log_size,0.218348,0.084240,0.354699,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in p_any,-0.063095,-0.070673,-0.054626,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in net_over_gross,0.043646,-0.136960,0.208727,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in p_pos,-0.043356,-0.052000,-0.034720,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in p_neg,-0.019739,-0.025203,-0.014276,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in m_pos,4.084553,-2.596105,10.831814,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,change in m_neg,9.478968,-6.751488,26.216384,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,"last minus D60-D90, net",0.704633,-0.490205,1.953491,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,"last minus D60-D90, p_any",-0.016919,-0.023625,-0.010222,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,"slope per window, net",-0.134087,-0.768625,0.495775,false
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,"slope per window, p_any",-0.031547,-0.035337,-0.027313,true
+all four,official,120,"changes under 1,000",D30-D60,D90-D120,5674,"slope per window, log_size",0.109174,0.042120,0.177350,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,net,0.627601,-13.143039,14.880016,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,from p_pos,-3.637849,-4.815438,-2.693668,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,from m_pos,0.546248,-2.165600,3.091271,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,from p_neg,3.856853,1.256042,7.443929,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,from m_neg,-0.137651,-13.876934,13.280413,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,from frequency,0.219004,-2.732269,3.965288,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,from size,0.408597,-14.043492,14.510774,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in log_size,0.367887,0.192213,0.539851,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in p_any,-0.085431,-0.095106,-0.076023,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in net_over_gross,-0.019671,-0.775224,0.735322,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in p_pos,-0.066870,-0.077307,-0.056700,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in p_neg,-0.018561,-0.025426,-0.011696,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in m_pos,4.065076,-15.740301,22.946383,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,change in m_neg,2.982818,-284.076278,302.144399,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,"last minus D60-D90, net",-3.578720,-10.677862,1.655596,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,"last minus D60-D90, p_any",-0.037122,-0.045779,-0.028477,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,"slope per window, net",-0.109307,-4.317396,4.327782,false
+all four,official,150,all changes,D30-D60,D120-D150,3933,"slope per window, p_any",-0.027231,-0.030287,-0.024204,true
+all four,official,150,all changes,D30-D60,D120-D150,3933,"slope per window, log_size",0.099578,0.043860,0.154622,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,net,-2.039208,-3.493238,-0.523808,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from p_pos,-2.485454,-3.056133,-1.978170,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from m_pos,0.297467,-0.600790,1.235974,false
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from p_neg,1.133016,0.721166,1.591279,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from m_neg,-0.984237,-1.923927,-0.030570,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from frequency,-1.352438,-2.151065,-0.617766,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,from size,-0.686770,-2.027128,0.791907,false
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in log_size,0.370954,0.221671,0.547362,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in p_any,-0.084668,-0.095093,-0.074994,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in net_over_gross,-0.185325,-0.380889,0.019688,false
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in p_pos,-0.066870,-0.077803,-0.056433,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in p_neg,-0.017798,-0.024409,-0.011187,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in m_pos,2.230573,-4.503081,9.368558,false
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,change in m_neg,21.625716,0.647321,42.741269,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,"last minus D60-D90, net",-1.161108,-2.657353,0.346327,false
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,"last minus D60-D90, p_any",-0.037122,-0.046275,-0.028477,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,"slope per window, net",-0.561192,-1.030237,-0.085399,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,"slope per window, p_any",-0.027053,-0.030409,-0.023875,true
+all four,official,150,"changes under 1,000",D30-D60,D120-D150,3933,"slope per window, log_size",0.098022,0.049162,0.153537,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,net,9.925676,-6.611490,36.059315,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,from p_pos,-3.583451,-5.036599,-2.466414,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,from m_pos,0.935841,-1.968749,4.027431,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,from p_neg,3.134388,0.579822,7.330985,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,from m_neg,9.438898,-4.168872,32.526028,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,from frequency,-0.449062,-3.748183,3.959731,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,from size,10.374739,-4.261608,33.687463,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in log_size,0.339813,0.093863,0.578921,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in p_any,-0.079670,-0.093407,-0.065934,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in net_over_gross,0.566166,-0.558108,1.110384,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in p_pos,-0.065934,-0.079670,-0.053091,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in p_neg,-0.013736,-0.021978,-0.005037,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in m_pos,7.023632,-14.576443,30.216128,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,change in m_neg,-242.524150,-828.049293,105.628475,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,"last minus D60-D90, net",-1.267125,-5.638171,2.672957,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,"last minus D60-D90, p_any",-0.038004,-0.050366,-0.026099,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,"slope per window, net",1.927472,-1.331903,7.172032,false
+all four,official,180,all changes,D30-D60,D150-D180,2184,"slope per window, p_any",-0.019139,-0.022527,-0.016026,true
+all four,official,180,all changes,D30-D60,D150-D180,2184,"slope per window, log_size",0.094115,0.040248,0.148483,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,net,-2.689236,-4.584823,-0.810610,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from p_pos,-2.521965,-3.225023,-1.867332,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from m_pos,-0.502118,-1.800386,0.839718,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from p_neg,0.664127,0.219075,1.115324,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from m_neg,-0.329280,-1.512441,0.821950,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from frequency,-1.857838,-2.766675,-0.982564,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,from size,-0.831398,-2.650458,1.055319,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in log_size,0.321193,0.081854,0.563981,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in p_any,-0.079670,-0.093407,-0.066827,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in net_over_gross,-0.174892,-0.485833,0.106105,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in p_pos,-0.066392,-0.079670,-0.053114,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in p_neg,-0.013278,-0.021978,-0.004579,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in m_pos,-3.801128,-13.668001,6.427067,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,change in m_neg,8.612547,-21.055427,38.718628,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,"last minus D60-D90, net",-0.710741,-2.570728,1.240649,false
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,"last minus D60-D90, p_any",-0.038919,-0.050824,-0.026099,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,"slope per window, net",-0.759360,-1.203827,-0.284875,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,"slope per window, p_any",-0.019185,-0.022530,-0.016069,true
+all four,official,180,"changes under 1,000",D30-D60,D150-D180,2184,"slope per window, log_size",0.087972,0.028163,0.140592,true

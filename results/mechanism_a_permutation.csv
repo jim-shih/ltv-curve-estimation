@@ -1,0 +1,217 @@
+cohort,window,first,second,n_first,n_second,part,statistic,first_value,second_value,gap,gap_without_each_top_user,p,detectable_one_test,detectable_corrected,p_holm
+settled,D7-D30,aurora,borealis,4224,3587,body,share changing,0.31084,0.33008,-0.01924,-0.01921,0.073,0.0297,0.04542,1.0
+settled,D7-D30,aurora,borealis,4224,3587,body,share above pooled median VTD,0.53977,0.45302,0.08675,0.08679,0.0001,0.03285,0.0489,0.0162
+settled,D7-D30,aurora,borealis,4224,3587,body,clipped mean VTD,5.90506,4.74658,1.15848,1.16276,0.0288,1.4758,2.20593,1.0
+settled,D7-D30,aurora,borealis,4224,3587,body,clipped mean change,2.45659,2.00223,0.45436,0.45859,0.2814,1.16916,1.72353,1.0
+settled,D7-D30,aurora,borealis,4224,3587,body,share VTD below zero,0.1063,0.09869,0.00761,0.00761,0.2725,0.019,0.02793,1.0
+settled,D7-D30,aurora,borealis,4224,3587,tail,share moving 100+,0.01965,0.01756,0.00209,0.00213,0.4981,0.00865,0.01262,1.0
+settled,D7-D30,aurora,borealis,4224,3587,tail,share VTD beyond 100,0.03267,0.02704,0.00563,0.00567,0.1569,0.01096,0.016,1.0
+settled,D7-D30,aurora,borealis,4224,3587,tail,raw mean VTD,7.81471,4.3083,3.50641,2.81123,0.2299,8.45222,11.61216,1.0
+settled,D7-D30,aurora,borealis,4224,3587,tail,raw mean change,5.21218,2.99915,2.21302,1.57381,0.3801,7.24251,9.66365,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,body,share changing,0.31084,0.39371,-0.08287,-0.08258,0.0001,0.04262,0.06367,0.0162
+settled,D7-D30,aurora,cobalt,4224,1336,body,share above pooled median VTD,0.49953,0.5015,-0.00197,-0.00172,0.9275,0.04413,0.06492,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,body,clipped mean VTD,5.90506,6.91722,-1.01216,-0.96472,0.2084,2.18658,3.17638,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,body,clipped mean change,2.45659,3.02711,-0.57052,-0.52098,0.3687,1.72909,2.51225,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,body,share VTD below zero,0.1063,0.11078,-0.00448,-0.00454,0.6511,0.02797,0.04264,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,tail,share moving 100+,0.01965,0.0232,-0.00355,-0.00305,0.5044,0.01387,0.02265,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,tail,share VTD beyond 100,0.03267,0.03293,-0.00026,0.00023,1.0,0.01635,0.02467,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,tail,raw mean VTD,7.81471,11.65347,-3.83876,-3.72818,0.347,14.02929,18.87639,1.0
+settled,D7-D30,aurora,cobalt,4224,1336,tail,raw mean change,5.21218,5.72336,-0.51119,-0.80408,0.8857,11.29761,15.01115,1.0
+settled,D7-D30,aurora,dune,4224,887,body,share changing,0.31084,0.30891,0.00194,0.00142,0.9351,0.04708,0.06744,1.0
+settled,D7-D30,aurora,dune,4224,887,body,share above pooled median VTD,0.51278,0.43856,0.07423,0.07475,0.0001,0.05185,0.07681,0.0162
+settled,D7-D30,aurora,dune,4224,887,body,clipped mean VTD,5.90506,9.79415,-3.88909,-3.80956,0.0001,2.58848,3.7129,0.0162
+settled,D7-D30,aurora,dune,4224,887,body,clipped mean change,2.45659,3.37604,-0.91946,-0.94637,0.191,1.99534,2.83437,1.0
+settled,D7-D30,aurora,dune,4224,887,body,share VTD below zero,0.1063,0.09696,0.00934,0.00926,0.407,0.03234,0.04968,1.0
+settled,D7-D30,aurora,dune,4224,887,tail,share moving 100+,0.01965,0.02029,-0.00064,-0.0009,1.0,0.01541,0.02528,1.0
+settled,D7-D30,aurora,dune,4224,887,tail,share VTD beyond 100,0.03267,0.06088,-0.02821,-0.02738,0.0021,0.02047,0.03035,0.2982
+settled,D7-D30,aurora,dune,4224,887,tail,raw mean VTD,7.81471,21.08729,-13.27258,-11.48565,0.0634,18.57739,25.01381,1.0
+settled,D7-D30,aurora,dune,4224,887,tail,raw mean change,5.21218,6.51697,-1.30479,-2.65379,0.8095,14.07518,19.34881,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,body,share changing,0.33008,0.39371,-0.06363,-0.06336,0.0003,0.04348,0.06599,0.0444
+settled,D7-D30,borealis,cobalt,3587,1336,body,share above pooled median VTD,0.47839,0.55763,-0.07924,-0.07905,0.0001,0.04624,0.06791,0.0162
+settled,D7-D30,borealis,cobalt,3587,1336,body,clipped mean VTD,4.74658,6.91722,-2.17064,-2.12748,0.0085,2.12547,3.22942,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,body,clipped mean change,2.00223,3.02711,-1.02488,-0.97957,0.1095,1.68721,2.55672,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,body,share VTD below zero,0.09869,0.11078,-0.01209,-0.01214,0.2485,0.02794,0.04073,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,tail,share moving 100+,0.01756,0.0232,-0.00564,-0.00518,0.2381,0.01221,0.01939,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,tail,share VTD beyond 100,0.02704,0.03293,-0.00589,-0.00544,0.3361,0.01488,0.02296,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,tail,raw mean VTD,4.3083,11.65347,-7.34517,-6.53941,0.0176,8.55456,12.06768,1.0
+settled,D7-D30,borealis,cobalt,3587,1336,tail,raw mean change,2.99915,5.72336,-2.72421,-2.37789,0.1854,6.25286,8.95504,1.0
+settled,D7-D30,borealis,dune,3587,887,body,share changing,0.33008,0.30891,0.02117,0.02064,0.2352,0.0489,0.07411,1.0
+settled,D7-D30,borealis,dune,3587,887,body,share above pooled median VTD,0.47839,0.58737,-0.10898,-0.10866,0.0001,0.05147,0.07839,0.0162
+settled,D7-D30,borealis,dune,3587,887,body,clipped mean VTD,4.74658,9.79415,-5.04757,-4.97232,0.0001,2.55034,3.57826,0.0162
+settled,D7-D30,borealis,dune,3587,887,body,clipped mean change,2.00223,3.37604,-1.37381,-1.40495,0.0496,1.92015,2.80341,1.0
+settled,D7-D30,borealis,dune,3587,887,body,share VTD below zero,0.09869,0.09696,0.00173,0.00165,0.9023,0.03152,0.04582,1.0
+settled,D7-D30,borealis,dune,3587,887,tail,share moving 100+,0.01756,0.02029,-0.00273,-0.00303,0.6726,0.0146,0.02466,1.0
+settled,D7-D30,borealis,dune,3587,887,tail,share VTD beyond 100,0.02704,0.06088,-0.03384,-0.03305,0.0005,0.02027,0.03309,0.073
+settled,D7-D30,borealis,dune,3587,887,tail,raw mean VTD,4.3083,21.08729,-16.77899,-14.29689,0.0104,12.91457,17.98617,1.0
+settled,D7-D30,borealis,dune,3587,887,tail,raw mean change,2.99915,6.51697,-3.51782,-4.22759,0.3719,8.42088,11.37929,1.0
+settled,D7-D30,cobalt,dune,1336,887,body,share changing,0.39371,0.30891,0.08481,0.084,0.0002,0.05921,0.09274,0.03
+settled,D7-D30,cobalt,dune,1336,887,body,share above pooled median VTD,0.5232,0.46449,0.05872,0.05896,0.0077,0.06047,0.08855,1.0
+settled,D7-D30,cobalt,dune,1336,887,body,clipped mean VTD,6.91722,9.79415,-2.87693,-2.84485,0.015,3.29834,4.97806,1.0
+settled,D7-D30,cobalt,dune,1336,887,body,clipped mean change,3.02711,3.37604,-0.34894,-0.42539,0.6722,2.42072,3.64291,1.0
+settled,D7-D30,cobalt,dune,1336,887,body,share VTD below zero,0.11078,0.09696,0.01382,0.0138,0.3354,0.03686,0.05436,1.0
+settled,D7-D30,cobalt,dune,1336,887,tail,share moving 100+,0.0232,0.02029,0.00291,0.00216,0.6634,0.0192,0.02756,1.0
+settled,D7-D30,cobalt,dune,1336,887,tail,share VTD beyond 100,0.03293,0.06088,-0.02795,-0.02761,0.003,0.02536,0.03596,0.417
+settled,D7-D30,cobalt,dune,1336,887,tail,raw mean VTD,11.65347,21.08729,-9.43382,-7.75748,0.208,18.38702,26.89583,1.0
+settled,D7-D30,cobalt,dune,1336,887,tail,raw mean change,5.72336,6.51697,-0.79361,-1.8497,0.8464,9.82672,13.596,1.0
+settled,D30-D60,aurora,borealis,3326,2777,body,share changing,0.18551,0.18545,0.00006,0.0001,1.0,0.02884,0.04257,1.0
+settled,D30-D60,aurora,borealis,3326,2777,body,share above pooled median VTD,0.53187,0.46165,0.07022,0.06991,0.0001,0.03663,0.0534,0.0162
+settled,D30-D60,aurora,borealis,3326,2777,body,clipped mean VTD,7.27944,5.56841,1.71103,1.64512,0.0141,1.97483,2.89945,1.0
+settled,D30-D60,aurora,borealis,3326,2777,body,clipped mean change,2.00411,1.19697,0.80714,0.74122,0.0913,1.32471,1.94447,1.0
+settled,D30-D60,aurora,borealis,3326,2777,body,share VTD below zero,0.10313,0.09939,0.00374,0.00409,0.6382,0.02201,0.03309,1.0
+settled,D30-D60,aurora,borealis,3326,2777,tail,share moving 100+,0.01864,0.02449,-0.00585,-0.00579,0.1328,0.01074,0.0156,1.0
+settled,D30-D60,aurora,borealis,3326,2777,tail,share VTD beyond 100,0.04269,0.04465,-0.00196,-0.0019,0.7522,0.01473,0.02169,1.0
+settled,D30-D60,aurora,borealis,3326,2777,tail,raw mean VTD,16.52952,-3.9251,20.45462,6.46686,0.065,32.19381,39.13263,1.0
+settled,D30-D60,aurora,borealis,3326,2777,tail,raw mean change,7.24783,-9.37101,16.61884,4.61417,0.0328,25.66885,29.57186,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,body,share changing,0.18551,0.2449,-0.05939,-0.05896,0.0002,0.03863,0.05669,0.03
+settled,D30-D60,aurora,cobalt,3326,1127,body,share above pooled median VTD,0.50481,0.48536,0.01945,0.01976,0.2713,0.04897,0.07166,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,body,clipped mean VTD,7.27944,7.40171,-0.12227,-0.06792,0.9043,2.66005,3.81714,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,body,clipped mean change,2.00411,0.79858,1.20553,1.26415,0.0887,1.78087,2.57917,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,body,share VTD below zero,0.10313,0.12067,-0.01755,-0.01762,0.1195,0.03062,0.04417,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,tail,share moving 100+,0.01864,0.02573,-0.00709,-0.00652,0.185,0.01391,0.02241,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,tail,share VTD beyond 100,0.04269,0.05768,-0.01498,-0.01443,0.0589,0.02079,0.03126,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,tail,raw mean VTD,16.52952,14.625,1.90453,-0.78202,0.8841,31.71274,42.14013,1.0
+settled,D30-D60,aurora,cobalt,3326,1127,tail,raw mean change,7.24783,1.54662,5.70121,5.05865,0.1378,15.77989,21.1378,1.0
+settled,D30-D60,aurora,dune,3326,872,body,share changing,0.18551,0.19839,-0.01289,-0.01221,0.4054,0.04174,0.06226,1.0
+settled,D30-D60,aurora,dune,3326,872,body,share above pooled median VTD,0.51533,0.43922,0.07611,0.07661,0.0001,0.05421,0.07926,0.0162
+settled,D30-D60,aurora,dune,3326,872,body,clipped mean VTD,7.27944,11.01559,-3.73615,-3.66187,0.0007,2.9161,4.34563,0.1015
+settled,D30-D60,aurora,dune,3326,872,body,clipped mean change,2.00411,1.62711,0.37699,0.46046,0.4816,1.76197,2.59775,1.0
+settled,D30-D60,aurora,dune,3326,872,body,share VTD below zero,0.10313,0.09633,0.0068,0.00672,0.5755,0.03363,0.05071,1.0
+settled,D30-D60,aurora,dune,3326,872,tail,share moving 100+,0.01864,0.00917,0.00947,0.01031,0.0348,0.01461,0.02443,1.0
+settled,D30-D60,aurora,dune,3326,872,tail,share VTD beyond 100,0.04269,0.06307,-0.02038,-0.01959,0.0278,0.02391,0.0378,1.0
+settled,D30-D60,aurora,dune,3326,872,tail,raw mean VTD,16.52952,25.32477,-8.79524,-10.93761,0.4295,40.31029,51.19276,1.0
+settled,D30-D60,aurora,dune,3326,872,tail,raw mean change,7.24783,4.20429,3.04355,2.51584,0.525,19.24139,24.40861,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,body,share changing,0.18545,0.2449,-0.05945,-0.05907,0.0001,0.04037,0.05993,0.0162
+settled,D30-D60,borealis,cobalt,2777,1127,body,share above pooled median VTD,0.48326,0.54037,-0.05712,-0.05654,0.002,0.04817,0.07324,0.286
+settled,D30-D60,borealis,cobalt,2777,1127,body,clipped mean VTD,5.56841,7.40171,-1.8333,-1.71304,0.0774,2.76302,4.14538,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,body,clipped mean change,1.19697,0.79858,0.39838,0.52294,0.5875,1.94641,2.77789,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,body,share VTD below zero,0.09939,0.12067,-0.02129,-0.02172,0.0653,0.03,0.0456,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,tail,share moving 100+,0.02449,0.02573,-0.00125,-0.00073,0.9076,0.01602,0.02627,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,tail,share VTD beyond 100,0.04465,0.05768,-0.01302,-0.01253,0.1187,0.02231,0.03296,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,tail,raw mean VTD,-3.9251,14.625,-18.5501,-7.24888,0.0327,53.16592,68.77636,1.0
+settled,D30-D60,borealis,cobalt,2777,1127,tail,raw mean change,-9.37101,1.54662,-10.91763,0.44448,0.3739,50.27003,60.68176,1.0
+settled,D30-D60,borealis,dune,2777,872,body,share changing,0.18545,0.19839,-0.01294,-0.01232,0.4269,0.04322,0.06565,1.0
+settled,D30-D60,borealis,dune,2777,872,body,share above pooled median VTD,0.49046,0.52982,-0.03936,-0.03864,0.043,0.05387,0.07626,1.0
+settled,D30-D60,borealis,dune,2777,872,body,clipped mean VTD,5.56841,11.01559,-5.44718,-5.30699,0.0001,3.01964,4.45108,0.0162
+settled,D30-D60,borealis,dune,2777,872,body,clipped mean change,1.19697,1.62711,-0.43015,-0.28075,0.4531,1.92253,2.85988,1.0
+settled,D30-D60,borealis,dune,2777,872,body,share VTD below zero,0.09939,0.09633,0.00306,0.00262,0.8013,0.03354,0.05053,1.0
+settled,D30-D60,borealis,dune,2777,872,tail,share moving 100+,0.02449,0.00917,0.01531,0.0161,0.0026,0.01607,0.02604,0.3666
+settled,D30-D60,borealis,dune,2777,872,tail,share VTD beyond 100,0.04465,0.06307,-0.01842,-0.01769,0.0537,0.02504,0.03857,1.0
+settled,D30-D60,borealis,dune,2777,872,tail,raw mean VTD,-3.9251,25.32477,-29.24987,-17.40447,0.0013,50.808,77.16222,0.1872
+settled,D30-D60,borealis,dune,2777,872,tail,raw mean change,-9.37101,4.20429,-13.57529,-2.09832,0.1048,45.9061,63.27312,1.0
+settled,D30-D60,cobalt,dune,1127,872,body,share changing,0.2449,0.19839,0.0465,0.04675,0.0117,0.05273,0.07667,1.0
+settled,D30-D60,cobalt,dune,1127,872,body,share above pooled median VTD,0.51996,0.47362,0.04634,0.04652,0.0374,0.06186,0.08958,1.0
+settled,D30-D60,cobalt,dune,1127,872,body,clipped mean VTD,7.40171,11.01559,-3.61388,-3.59395,0.0071,3.81418,5.65089,0.9514
+settled,D30-D60,cobalt,dune,1127,872,body,clipped mean change,0.79858,1.62711,-0.82853,-0.80369,0.2882,2.35552,3.51097,1.0
+settled,D30-D60,cobalt,dune,1127,872,body,share VTD below zero,0.12067,0.09633,0.02434,0.02434,0.0878,0.03976,0.05756,1.0
+settled,D30-D60,cobalt,dune,1127,872,tail,share moving 100+,0.02573,0.00917,0.01656,0.01683,0.0059,0.01657,0.02547,0.8024
+settled,D30-D60,cobalt,dune,1127,872,tail,share VTD beyond 100,0.05768,0.06307,-0.0054,-0.00516,0.6443,0.03015,0.04375,1.0
+settled,D30-D60,cobalt,dune,1127,872,tail,raw mean VTD,14.625,25.32477,-10.69977,-10.15559,0.1949,22.01136,31.24379,1.0
+settled,D30-D60,cobalt,dune,1127,872,tail,raw mean change,1.54662,4.20429,-2.65767,-2.54281,0.3745,8.52007,11.48604,1.0
+settled,D30-D120,aurora,borealis,1635,1628,body,share changing,0.28379,0.26351,0.02028,0.02029,0.2066,0.04424,0.06271,1.0
+settled,D30-D120,aurora,borealis,1635,1628,body,share above pooled median VTD,0.5052,0.49447,0.01073,0.01012,0.5528,0.04901,0.07222,1.0
+settled,D30-D120,aurora,borealis,1635,1628,body,clipped mean VTD,8.75715,8.21795,0.5392,0.41685,0.6291,3.17215,4.78139,1.0
+settled,D30-D120,aurora,borealis,1635,1628,body,clipped mean change,3.9903,3.22304,0.76726,0.64506,0.3812,2.43866,3.61684,1.0
+settled,D30-D120,aurora,borealis,1635,1628,body,share VTD below zero,0.1107,0.10565,0.00505,0.00567,0.6518,0.03035,0.04574,1.0
+settled,D30-D120,aurora,borealis,1635,1628,tail,share moving 100+,0.04098,0.05098,-0.01,-0.01001,0.1868,0.02081,0.02976,1.0
+settled,D30-D120,aurora,borealis,1635,1628,tail,share VTD beyond 100,0.06728,0.06695,0.00032,0.00033,1.0,0.02437,0.03542,1.0
+settled,D30-D120,aurora,borealis,1635,1628,tail,raw mean VTD,38.42584,-4.89963,43.32546,14.21987,0.0452,62.3827,74.67276,1.0
+settled,D30-D120,aurora,borealis,1635,1628,tail,raw mean change,23.38697,-11.24465,34.63162,9.56071,0.0383,50.20754,59.5266,1.0
+settled,D30-D120,aurora,cobalt,1635,808,body,share changing,0.28379,0.30817,-0.02438,-0.02396,0.2225,0.0546,0.07944,1.0
+settled,D30-D120,aurora,cobalt,1635,808,body,share above pooled median VTD,0.49664,0.50619,-0.00955,-0.01049,0.6701,0.06113,0.08843,1.0
+settled,D30-D120,aurora,cobalt,1635,808,body,clipped mean VTD,8.75715,7.72463,1.03252,0.84319,0.4863,3.92928,5.7361,1.0
+settled,D30-D120,aurora,cobalt,1635,808,body,clipped mean change,3.9903,2.20123,1.78908,1.60368,0.1366,3.20711,4.59208,1.0
+settled,D30-D120,aurora,cobalt,1635,808,body,share VTD below zero,0.1107,0.12748,-0.01677,-0.01562,0.2551,0.03882,0.05923,1.0
+settled,D30-D120,aurora,cobalt,1635,808,tail,share moving 100+,0.04098,0.06188,-0.0209,-0.02033,0.0336,0.02605,0.04113,1.0
+settled,D30-D120,aurora,cobalt,1635,808,tail,share VTD beyond 100,0.06728,0.08168,-0.0144,-0.01384,0.2137,0.03185,0.04697,1.0
+settled,D30-D120,aurora,cobalt,1635,808,tail,raw mean VTD,38.42584,-6.81718,45.24302,21.69194,0.024,68.68,87.39081,1.0
+settled,D30-D120,aurora,cobalt,1635,808,tail,raw mean change,23.38697,-22.52332,45.91029,23.63473,0.0067,50.44174,62.77574,0.9045
+settled,D30-D120,aurora,dune,1635,804,body,share changing,0.28379,0.25622,0.02757,0.02806,0.1472,0.05501,0.08165,1.0
+settled,D30-D120,aurora,dune,1635,804,body,share above pooled median VTD,0.51131,0.47388,0.03743,0.03779,0.0854,0.06144,0.0918,1.0
+settled,D30-D120,aurora,dune,1635,804,body,clipped mean VTD,8.75715,12.29989,-3.54274,-3.48937,0.0081,3.79376,5.42702,1.0
+settled,D30-D120,aurora,dune,1635,804,body,clipped mean change,3.9903,2.12998,1.86032,1.92344,0.0423,2.90949,4.2455,1.0
+settled,D30-D120,aurora,dune,1635,804,body,share VTD below zero,0.1107,0.08706,0.02364,0.0236,0.0687,0.03753,0.05773,1.0
+settled,D30-D120,aurora,dune,1635,804,tail,share moving 100+,0.04098,0.0199,0.02108,0.02171,0.0031,0.02186,0.03326,0.4278
+settled,D30-D120,aurora,dune,1635,804,tail,share VTD beyond 100,0.06728,0.07338,-0.0061,-0.00552,0.6099,0.03039,0.04778,1.0
+settled,D30-D120,aurora,dune,1635,804,tail,raw mean VTD,38.42584,32.33943,6.0864,-3.05266,0.7959,66.62259,88.28324,1.0
+settled,D30-D120,aurora,dune,1635,804,tail,raw mean change,23.38697,8.01124,15.37573,9.87955,0.1257,41.31054,54.85203,1.0
+settled,D30-D120,borealis,cobalt,1628,808,body,share changing,0.26351,0.30817,-0.04465,-0.04425,0.0261,0.05656,0.08244,1.0
+settled,D30-D120,borealis,cobalt,1628,808,body,share above pooled median VTD,0.49447,0.51114,-0.01667,-0.017,0.4722,0.06117,0.08677,1.0
+settled,D30-D120,borealis,cobalt,1628,808,body,clipped mean VTD,8.21795,7.72463,0.49332,0.42634,0.7326,4.00343,5.917,1.0
+settled,D30-D120,borealis,cobalt,1628,808,body,clipped mean change,3.22304,2.20123,1.02182,0.95862,0.4028,3.3087,4.84996,1.0
+settled,D30-D120,borealis,cobalt,1628,808,body,share VTD below zero,0.10565,0.12748,-0.02182,-0.02129,0.1346,0.0386,0.05739,1.0
+settled,D30-D120,borealis,cobalt,1628,808,tail,share moving 100+,0.05098,0.06188,-0.0109,-0.01032,0.301,0.02787,0.04169,1.0
+settled,D30-D120,borealis,cobalt,1628,808,tail,share VTD beyond 100,0.06695,0.08168,-0.01473,-0.01417,0.2158,0.03114,0.0464,1.0
+settled,D30-D120,borealis,cobalt,1628,808,tail,raw mean VTD,-4.89963,-6.81718,1.91755,7.47207,0.9661,83.43203,111.49845,1.0
+settled,D30-D120,borealis,cobalt,1628,808,tail,raw mean change,-11.24465,-22.52332,11.27867,14.07401,0.7795,83.73199,108.4002,1.0
+settled,D30-D120,borealis,dune,1628,804,body,share changing,0.26351,0.25622,0.00729,0.00777,0.7378,0.05395,0.07966,1.0
+settled,D30-D120,borealis,dune,1628,804,body,share above pooled median VTD,0.5043,0.49129,0.01301,0.01395,0.567,0.06181,0.09313,1.0
+settled,D30-D120,borealis,dune,1628,804,body,clipped mean VTD,8.21795,12.29989,-4.08195,-3.90622,0.0028,3.83249,5.73366,0.392
+settled,D30-D120,borealis,dune,1628,804,body,clipped mean change,3.22304,2.12998,1.09306,1.27838,0.2454,3.00457,4.35535,1.0
+settled,D30-D120,borealis,dune,1628,804,body,share VTD below zero,0.10565,0.08706,0.01859,0.01793,0.1522,0.03668,0.05565,1.0
+settled,D30-D120,borealis,dune,1628,804,tail,share moving 100+,0.05098,0.0199,0.03108,0.03172,0.0004,0.0255,0.03737,0.0588
+settled,D30-D120,borealis,dune,1628,804,tail,share VTD beyond 100,0.06695,0.07338,-0.00643,-0.00585,0.6102,0.03152,0.04736,1.0
+settled,D30-D120,borealis,dune,1628,804,tail,raw mean VTD,-4.89963,32.33943,-37.23906,-17.27253,0.0119,80.96409,107.05324,1.0
+settled,D30-D120,borealis,dune,1628,804,tail,raw mean change,-11.24465,8.01124,-19.25589,0.31883,0.3441,75.15634,93.60213,1.0
+settled,D30-D120,cobalt,dune,808,804,body,share changing,0.30817,0.25622,0.05195,0.05202,0.025,0.06387,0.09357,1.0
+settled,D30-D120,cobalt,dune,808,804,body,share above pooled median VTD,0.51856,0.48134,0.03722,0.03851,0.1606,0.07075,0.10759,1.0
+settled,D30-D120,cobalt,dune,808,804,body,clipped mean VTD,7.72463,12.29989,-4.57526,-4.33256,0.0045,4.62351,6.43228,0.6165
+settled,D30-D120,cobalt,dune,808,804,body,clipped mean change,2.20123,2.12998,0.07124,0.31977,0.9594,3.50535,5.04632,1.0
+settled,D30-D120,cobalt,dune,808,804,body,share VTD below zero,0.12748,0.08706,0.04041,0.03922,0.0085,0.04379,0.06224,1.0
+settled,D30-D120,cobalt,dune,808,804,tail,share moving 100+,0.06188,0.0199,0.04198,0.04204,0.0001,0.02857,0.0412,0.0162
+settled,D30-D120,cobalt,dune,808,804,tail,share VTD beyond 100,0.08168,0.07338,0.0083,0.00832,0.5823,0.03763,0.0553,1.0
+settled,D30-D120,cobalt,dune,808,804,tail,raw mean VTD,-6.81718,32.33943,-39.15661,-24.7446,0.0243,52.25916,68.92027,1.0
+settled,D30-D120,cobalt,dune,808,804,tail,raw mean change,-22.52332,8.01124,-30.53456,-13.75518,0.1044,50.01542,59.39703,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,body,share changing,0.28379,0.26098,0.02281,0.02301,0.1889,0.04896,0.07258,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,body,share above pooled median VTD,0.47584,0.53402,-0.05818,-0.0581,0.0025,0.05467,0.08091,0.1325
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,body,clipped mean VTD,8.75715,8.76321,-0.00606,0.01675,0.9947,3.48335,5.1356,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,body,clipped mean change,3.9903,3.55414,0.43616,0.46055,0.6631,2.77727,4.14905,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,body,share VTD below zero,0.1107,0.10594,0.00476,0.00474,0.7148,0.03326,0.04871,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,tail,share moving 100+,0.04098,0.05512,-0.01415,-0.01392,0.1028,0.02269,0.03314,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,tail,share VTD beyond 100,0.06728,0.07494,-0.00766,-0.00743,0.4491,0.02805,0.04151,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,tail,raw mean VTD,38.42584,10.11069,28.31514,19.75637,0.0424,51.48066,66.57535,1.0
+"settled, 133-200 days observed",D30-D120,aurora,borealis,1635,1161,tail,raw mean change,23.38697,4.88085,18.50612,13.88824,0.0569,34.00075,45.29874,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,body,share changing,0.28379,0.31343,-0.02964,-0.02894,0.1921,0.06115,0.0892,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,body,share above pooled median VTD,0.48379,0.53731,-0.05352,-0.05473,0.0234,0.06812,0.09695,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,body,clipped mean VTD,8.75715,8.1581,0.59905,0.36355,0.7193,4.32978,6.50884,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,body,clipped mean change,3.9903,2.28968,1.70063,1.47195,0.2129,3.496,5.28532,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,body,share VTD below zero,0.1107,0.1393,-0.0286,-0.0271,0.0793,0.04316,0.06728,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,tail,share moving 100+,0.04098,0.06633,-0.02536,-0.02439,0.027,0.02858,0.04619,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,tail,share VTD beyond 100,0.06728,0.08789,-0.02062,-0.01967,0.1173,0.0352,0.05252,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,tail,raw mean VTD,38.42584,1.08045,37.34538,9.82106,0.0799,80.21484,103.81262,1.0
+"settled, 133-200 days observed",D30-D120,aurora,cobalt,1635,603,tail,raw mean change,23.38697,-17.73815,41.12512,13.93799,0.0116,51.37985,62.56236,0.6032
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,body,share changing,0.28379,0.29371,-0.00991,-0.00538,0.8443,0.11568,0.17491,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,body,share above pooled median VTD,0.49725,0.53147,-0.03422,-0.03123,0.4912,0.12476,0.18965,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,body,clipped mean VTD,8.75715,15.23978,-6.48263,-5.94157,0.0328,8.044,11.73763,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,body,clipped mean change,3.9903,3.19542,0.79488,1.41785,0.694,6.24091,9.45766,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,body,share VTD below zero,0.1107,0.09091,0.01979,0.01922,0.4831,0.07922,0.13636,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,tail,share moving 100+,0.04098,0.03497,0.00601,0.01222,0.8279,0.06507,0.18441,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,tail,share VTD beyond 100,0.06728,0.1049,-0.03762,-0.03188,0.1727,0.07438,0.14477,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,tail,raw mean VTD,38.42584,36.28052,2.14532,-8.14638,0.9474,110.07712,127.95329,1.0
+"settled, 133-200 days observed",D30-D120,aurora,dune,1635,143,tail,raw mean change,23.38697,5.10661,18.28036,11.71611,0.1773,68.96429,85.01177,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,body,share changing,0.26098,0.31343,-0.05245,-0.05195,0.0271,0.06424,0.09603,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,body,share above pooled median VTD,0.50043,0.49917,0.00126,0.0,1.0,0.07118,0.10421,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,body,clipped mean VTD,8.76321,8.1581,0.60511,0.3468,0.732,4.81621,7.3761,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,body,clipped mean change,3.55414,2.28968,1.26447,1.01141,0.387,3.95,5.77489,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,body,share VTD below zero,0.10594,0.1393,-0.03336,-0.03184,0.0502,0.04571,0.06723,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,tail,share moving 100+,0.05512,0.06633,-0.01121,-0.01047,0.3861,0.03446,0.05295,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,tail,share VTD beyond 100,0.07494,0.08789,-0.01296,-0.01224,0.3559,0.03929,0.06001,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,tail,raw mean VTD,10.11069,1.08045,9.03024,-9.93531,0.6868,42.26221,59.26754,1.0
+"settled, 133-200 days observed",D30-D120,borealis,cobalt,1161,603,tail,raw mean change,4.88085,-17.73815,22.619,0.04974,0.3219,49.25209,64.46336,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,body,share changing,0.26098,0.29371,-0.03272,-0.02839,0.4143,0.11286,0.17659,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,body,share above pooled median VTD,0.50043,0.48951,0.01092,0.01408,0.862,0.12743,0.17896,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,body,clipped mean VTD,8.76321,15.23978,-6.47657,-5.95832,0.0358,8.51738,12.79224,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,body,clipped mean change,3.55414,3.19542,0.35872,0.9573,0.8683,6.7894,10.37909,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,body,share VTD below zero,0.10594,0.09091,0.01503,0.01449,0.5693,0.08166,0.12713,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,tail,share moving 100+,0.05512,0.03497,0.02016,0.02614,0.282,0.05889,0.13211,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,tail,share VTD beyond 100,0.07494,0.1049,-0.02996,-0.02445,0.335,0.07908,0.13741,1.0
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,tail,raw mean VTD,10.11069,36.28052,-26.16983,-27.90275,0.002,37.99039,51.51724,0.108
+"settled, 133-200 days observed",D30-D120,borealis,dune,1161,143,tail,raw mean change,4.88085,5.10661,-0.22576,-2.17213,0.9738,31.36815,44.61854,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,body,share changing,0.31343,0.29371,0.01973,0.02356,0.6993,0.12308,0.18324,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,body,share above pooled median VTD,0.50249,0.48951,0.01298,0.01741,0.8537,0.13172,0.19493,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,body,clipped mean VTD,8.1581,15.23978,-7.08168,-6.30511,0.0295,9.35264,13.37274,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,body,clipped mean change,2.28968,3.19542,-0.90575,-0.05411,0.7001,7.57874,11.25777,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,body,share VTD below zero,0.1393,0.09091,0.04839,0.04632,0.1094,0.09231,0.14797,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,tail,share moving 100+,0.06633,0.03497,0.03137,0.03662,0.1364,0.06506,0.11122,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,tail,share VTD beyond 100,0.08789,0.1049,-0.017,-0.01221,0.6296,0.07671,0.1399,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,tail,raw mean VTD,1.08045,36.28052,-35.20007,-17.96744,0.0229,69.22461,100.27941,1.0
+"settled, 133-200 days observed",D30-D120,cobalt,dune,603,143,tail,raw mean change,-17.73815,5.10661,-22.84476,-2.22187,0.2909,74.59746,95.77305,1.0

@@ -1,0 +1,28 @@
+shuffled_within,statistic,n,strata,chi_square_like,p,aurora_minus_expected,borealis_minus_expected,cobalt_minus_expected,dune_minus_expected
+none,share changing,4875,1,7.51065,0.06233,0.00728,-0.013,0.03166,-0.02029
+none,clipped mean change,4875,1,4.30354,0.23033,0.85956,0.0923,-0.92951,-1.00076
+none,share moving 100+,4875,1,19.34475,0.00033,-0.00333,0.00668,0.01757,-0.02441
+none,raw mean change,4875,1,5.77223,0.096,21.71033,-12.92128,-24.19996,6.3346
+change count,share changing,4875,4,12.69165,0.00633,0.00167,-0.02172,0.01099,0.02952
+change count,clipped mean change,4875,4,3.90088,0.261,0.77288,-0.05204,-1.30879,-0.15104
+change count,share moving 100+,4875,4,7.807,0.04467,-0.00457,0.00473,0.01146,-0.01181
+change count,raw mean change,4875,4,5.89478,0.08467,21.68921,-12.72662,-25.0814,6.86921
+movement thirds,share changing,4875,4,10.17343,0.017,-0.00048,-0.01976,0.01639,0.02452
+movement thirds,clipped mean change,4875,4,3.52079,0.298,0.66493,0.04786,-1.29462,-0.14803
+movement thirds,share moving 100+,4875,4,10.83599,0.00933,-0.00618,0.00621,0.01238,-0.01243
+movement thirds,raw mean change,4875,4,5.6407,0.10833,21.11871,-12.21916,-24.86799,6.78736
+D30 value (alternative),share changing,4875,4,5.84282,0.11233,0.00252,-0.00876,0.028,-0.01552
+D30 value (alternative),clipped mean change,4875,4,4.17515,0.24367,0.77057,0.17997,-1.06706,-0.85907
+D30 value (alternative),share moving 100+,4875,4,20.31852,0.00067,-0.00428,0.00812,0.01563,-0.02346
+D30 value (alternative),raw mean change,4875,4,5.76059,0.11267,21.47692,-13.02655,-24.21791,7.04045
+arrival band,share changing,4875,3,5.37915,0.102,0.0008,-0.0114,0.03117,-0.00986
+arrival band,clipped mean change,4875,3,1.75512,0.52033,0.24569,0.34958,-0.97748,-0.22515
+arrival band,share moving 100+,4875,3,11.59001,0.00567,-0.00644,0.00447,0.01739,-0.01343
+arrival band,raw mean change,4875,3,5.39021,0.094,13.6385,-12.35211,-24.78499,22.18479
+change count x arrival band,share changing,4875,12,6.87224,0.04467,0.00907,-0.01857,0.01114,0.00797
+change count x arrival band,clipped mean change,4875,12,2.95419,0.31733,0.41554,0.25315,-1.32277,-0.02828
+change count x arrival band,share moving 100+,4875,12,6.71569,0.041,-0.00405,0.00335,0.01188,-0.01047
+change count x arrival band,raw mean change,4875,12,5.52203,0.08467,14.16015,-11.96213,-25.85639,21.41104
+variance share,raw VTD D120,4875,1,0.00129,,,,,
+variance share,clipped VTD D120,4875,1,0.00222,,,,,
+variance share,changed D30-D120,4875,1,0.00154,,,,,

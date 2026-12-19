@@ -211,7 +211,7 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 
 ## 11. Recommendation rules (post hoc, 2026-12-19)
 
-These were written after seeing the results. They decide what is useful for planning and do not change any validation result.
+These were written after seeing the results. They decide what is reported and how, and do not change any validation result. **A recommended value is a historical reference value that passes these rules.** It is not a statement of precision or a forecast for future users.
 
 | Status | Rule | Recommended value |
 |---|---|---|
@@ -255,3 +255,4 @@ These were written after seeing the results. They decide what is useful for plan
 | 2026-12-19 | Section 11: the status "Planning estimate" is withdrawn. Its six values become scenarios | Final review: no past test starts as late as these, aurora's growth is not identified, and dune's level is contradicted by users already past D240 |
 | 2026-12-19 | The slowing case uses chained steps, not one fixed group | Final review: the rate shown was not the rate tested. Values move by 0.5 or less |
 | 2026-12-19 | Tolerance counts distance to the farthest end of the interval, for observed values only | Final review: half-width understates it, and sensitivity ranges were mixed in |
+| 2026-12-19 | Section 11: meaning of "recommended" spelled out. No rule or value changed | Editorial review |

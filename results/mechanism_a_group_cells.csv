@@ -1,0 +1,145 @@
+grouping,outcome,segment,group,n,share_of_segment,mean,lo90,hi90
+change count,share changing,aurora,0,1025,0.62691,0.11415,0.09891,0.1309
+change count,share changing,aurora,1,249,0.15229,0.33735,0.29119,0.39097
+change count,share changing,aurora,2,131,0.08012,0.51145,0.44143,0.58537
+change count,share changing,aurora,3,230,0.14067,0.85217,0.81332,0.89085
+change count,share changing,borealis,0,1016,0.62408,0.06988,0.05668,0.08368
+change count,share changing,borealis,1,240,0.14742,0.28333,0.23431,0.33193
+change count,share changing,borealis,2,140,0.086,0.65,0.58169,0.71632
+change count,share changing,borealis,3,232,0.14251,0.85776,0.81818,0.89499
+change count,share changing,cobalt,0,500,0.61881,0.098,0.07722,0.11959
+change count,share changing,cobalt,1,111,0.13738,0.36036,0.28448,0.43822
+change count,share changing,cobalt,2,63,0.07797,0.57143,0.46749,0.67503
+change count,share changing,cobalt,3,134,0.16584,0.92537,0.88525,0.96183
+change count,share changing,dune,0,570,0.70896,0.12807,0.10592,0.15062
+change count,share changing,dune,1,122,0.15174,0.37705,0.30833,0.45002
+change count,share changing,dune,2,43,0.05348,0.55814,0.42593,0.6809
+change count,share changing,dune,3,69,0.08582,0.91304,0.85075,0.96552
+change count,mean net change,aurora,0,1025,0.62691,-0.4699,-1.71891,0.46973
+change count,mean net change,aurora,1,249,0.15229,1.54383,-1.86063,4.93468
+change count,mean net change,aurora,2,131,0.08012,125.87068,16.69416,303.42296
+change count,mean net change,aurora,3,230,0.14067,94.98201,46.73326,158.11138
+change count,mean net change,borealis,0,1016,0.62408,0.79711,0.06915,1.66089
+change count,mean net change,borealis,1,240,0.14742,2.13845,-1.80128,5.94714
+change count,mean net change,borealis,2,140,0.086,-178.11226,-574.60332,56.53899
+change count,mean net change,borealis,3,232,0.14251,22.87214,-13.63496,63.18697
+change count,mean net change,cobalt,0,500,0.61881,1.29899,0.02651,2.84602
+change count,mean net change,cobalt,1,111,0.13738,1.91191,-3.73231,7.34674
+change count,mean net change,cobalt,2,63,0.07797,-163.78751,-485.3329,54.4235
+change count,mean net change,cobalt,3,134,0.16584,-65.23844,-205.03295,27.15255
+change count,mean net change,dune,0,570,0.70896,0.65586,-0.15344,1.5983
+change count,mean net change,dune,1,122,0.15174,7.79896,-2.31071,19.30117
+change count,mean net change,dune,2,43,0.05348,48.63782,-0.68204,135.89735
+change count,mean net change,dune,3,69,0.08582,43.83034,8.23578,89.60872
+change count,mean VTD,aurora,0,1025,0.62691,5.53346,3.89381,7.191
+change count,mean VTD,aurora,1,249,0.15229,9.02524,3.10163,14.88811
+change count,mean VTD,aurora,2,131,0.08012,184.69764,24.06535,453.55443
+change count,mean VTD,aurora,3,230,0.14067,133.52943,51.49029,240.3335
+change count,mean VTD,borealis,0,1016,0.62408,5.76388,4.52919,7.06441
+change count,mean VTD,borealis,1,240,0.14742,11.21841,6.90798,15.56745
+change count,mean VTD,borealis,2,140,0.086,-172.45216,-566.06314,63.26982
+change count,mean VTD,borealis,3,232,0.14251,32.837,-20.58191,95.12957
+change count,mean VTD,cobalt,0,500,0.61881,7.20319,5.00376,9.7547
+change count,mean VTD,cobalt,1,111,0.13738,13.18879,2.28709,23.40449
+change count,mean VTD,cobalt,2,63,0.07797,-104.14246,-360.79096,85.89217
+change count,mean VTD,cobalt,3,134,0.16584,-29.94668,-173.82411,71.51126
+change count,mean VTD,dune,0,570,0.70896,16.50538,3.6907,29.70424
+change count,mean VTD,dune,1,122,0.15174,60.5556,17.13511,115.83524
+change count,mean VTD,dune,2,43,0.05348,116.58952,36.85865,221.38403
+change count,mean VTD,dune,3,69,0.08582,60.74933,27.28945,96.91567
+movement thirds,share changing,aurora,0,1025,0.62691,0.11415,0.09891,0.1309
+movement thirds,share changing,aurora,1,199,0.12171,0.39196,0.33753,0.45199
+movement thirds,share changing,aurora,2,197,0.12049,0.50254,0.44615,0.56086
+movement thirds,share changing,aurora,3,214,0.13089,0.79439,0.7489,0.83871
+movement thirds,share changing,borealis,0,1016,0.62408,0.06988,0.05668,0.08368
+movement thirds,share changing,borealis,1,195,0.11978,0.32821,0.27374,0.38121
+movement thirds,share changing,borealis,2,221,0.13575,0.55656,0.5,0.61245
+movement thirds,share changing,borealis,3,196,0.12039,0.87245,0.83039,0.91089
+movement thirds,share changing,cobalt,0,500,0.61881,0.098,0.07722,0.11959
+movement thirds,share changing,cobalt,1,92,0.11386,0.31522,0.23596,0.4
+movement thirds,share changing,cobalt,2,104,0.12871,0.68269,0.61224,0.75652
+movement thirds,share changing,cobalt,3,112,0.13861,0.89286,0.84257,0.93913
+movement thirds,share changing,dune,0,570,0.70896,0.12807,0.10592,0.15062
+movement thirds,share changing,dune,1,102,0.12687,0.40196,0.32182,0.48117
+movement thirds,share changing,dune,2,66,0.08209,0.65152,0.54688,0.75
+movement thirds,share changing,dune,3,66,0.08209,0.74242,0.64614,0.83099
+movement thirds,mean net change,aurora,0,1025,0.62691,-0.4699,-1.71891,0.46973
+movement thirds,mean net change,aurora,1,199,0.12171,1.12172,-1.86086,4.29414
+movement thirds,mean net change,aurora,2,197,0.12049,3.76463,-3.44202,9.90863
+movement thirds,mean net change,aurora,3,214,0.13089,176.4228,78.81869,297.15856
+movement thirds,mean net change,borealis,0,1016,0.62408,0.79711,0.06915,1.66089
+movement thirds,mean net change,borealis,1,195,0.11978,-3.4625,-10.93642,1.27242
+movement thirds,mean net change,borealis,2,221,0.13575,-121.32852,-371.32901,10.02863
+movement thirds,mean net change,borealis,3,196,0.12039,42.71754,-12.75776,103.7625
+movement thirds,mean net change,cobalt,0,500,0.61881,1.29899,0.02651,2.84602
+movement thirds,mean net change,cobalt,1,92,0.11386,-1.11934,-7.16913,5.0242
+movement thirds,mean net change,cobalt,2,104,0.12871,-6.73274,-26.33873,6.7533
+movement thirds,mean net change,cobalt,3,112,0.13861,-161.11747,-384.69621,35.80292
+movement thirds,mean net change,dune,0,570,0.70896,0.65586,-0.15344,1.5983
+movement thirds,mean net change,dune,1,102,0.12687,0.73645,-7.6688,7.06158
+movement thirds,mean net change,dune,2,66,0.08209,3.04695,-4.029,9.52775
+movement thirds,mean net change,dune,3,66,0.08209,87.74206,28.7457,160.23501
+movement thirds,mean VTD,aurora,0,1025,0.62691,5.53346,3.89381,7.191
+movement thirds,mean VTD,aurora,1,199,0.12171,6.10468,2.699,9.40956
+movement thirds,mean VTD,aurora,2,197,0.12049,12.30082,4.54586,18.92291
+movement thirds,mean VTD,aurora,3,214,0.13089,250.07642,95.8808,440.14898
+movement thirds,mean VTD,borealis,0,1016,0.62408,5.76388,4.52919,7.06441
+movement thirds,mean VTD,borealis,1,195,0.11978,2.84052,-4.63121,7.99266
+movement thirds,mean VTD,borealis,2,221,0.13575,-111.49302,-360.61949,20.02486
+movement thirds,mean VTD,borealis,3,196,0.12039,52.31303,-19.91699,139.58872
+movement thirds,mean VTD,cobalt,0,500,0.61881,7.20319,5.00376,9.7547
+movement thirds,mean VTD,cobalt,1,92,0.11386,1.26059,-8.24713,9.39897
+movement thirds,mean VTD,cobalt,2,104,0.12871,0.59522,-18.6415,15.0611
+movement thirds,mean VTD,cobalt,3,112,0.13861,-82.92635,-291.89073,102.65253
+movement thirds,mean VTD,dune,0,570,0.70896,16.50538,3.6907,29.70424
+movement thirds,mean VTD,dune,1,102,0.12687,5.08138,-3.62737,11.56182
+movement thirds,mean VTD,dune,2,66,0.08209,11.70812,3.60042,19.22984
+movement thirds,mean VTD,dune,3,66,0.08209,231.84544,131.23159,349.54728
+D30 value (alternative),share changing,aurora,0,109,0.06667,0.7156,0.6413,0.78435
+D30 value (alternative),share changing,aurora,1,80,0.04893,0.525,0.43077,0.61644
+D30 value (alternative),share changing,aurora,2,1140,0.69725,0.16667,0.14859,0.18557
+D30 value (alternative),share changing,aurora,3,306,0.18716,0.50327,0.45874,0.5491
+D30 value (alternative),share changing,borealis,0,102,0.06265,0.84314,0.77895,0.90099
+D30 value (alternative),share changing,borealis,1,67,0.04115,0.61194,0.51389,0.70914
+D30 value (alternative),share changing,borealis,2,1172,0.7199,0.13993,0.12354,0.157
+D30 value (alternative),share changing,borealis,3,287,0.17629,0.48084,0.43181,0.53083
+D30 value (alternative),share changing,cobalt,0,51,0.06312,0.7451,0.64286,0.84615
+D30 value (alternative),share changing,cobalt,1,32,0.0396,0.5625,0.41379,0.70968
+D30 value (alternative),share changing,cobalt,2,562,0.69554,0.1726,0.14801,0.19891
+D30 value (alternative),share changing,cobalt,3,163,0.20173,0.58896,0.52325,0.65217
+D30 value (alternative),share changing,dune,0,37,0.04602,0.67568,0.54545,0.8
+D30 value (alternative),share changing,dune,1,34,0.04229,0.52941,0.39286,0.67742
+D30 value (alternative),share changing,dune,2,569,0.70771,0.18453,0.15798,0.21207
+D30 value (alternative),share changing,dune,3,164,0.20398,0.35366,0.29114,0.41667
+D30 value (alternative),mean net change,aurora,0,109,0.06667,56.24024,31.39896,84.29306
+D30 value (alternative),mean net change,aurora,1,80,0.04893,4.96711,1.43742,8.56858
+D30 value (alternative),mean net change,aurora,2,1140,0.69725,-0.09646,-1.21212,0.84047
+D30 value (alternative),mean net change,aurora,3,306,0.18716,103.98726,35.95452,188.01324
+D30 value (alternative),mean net change,borealis,0,102,0.06265,34.41104,9.26647,61.07215
+D30 value (alternative),mean net change,borealis,1,67,0.04115,0.60848,-8.34297,9.66508
+D30 value (alternative),mean net change,borealis,2,1172,0.7199,-0.27009,-1.6863,0.91545
+D30 value (alternative),mean net change,borealis,3,287,0.17629,-75.05377,-262.42025,47.65805
+D30 value (alternative),mean net change,cobalt,0,51,0.06312,-3.87167,-31.3874,21.70954
+D30 value (alternative),mean net change,cobalt,1,32,0.0396,-11.19547,-31.18251,2.60212
+D30 value (alternative),mean net change,cobalt,2,562,0.69554,0.11194,-1.01064,1.25911
+D30 value (alternative),mean net change,cobalt,3,163,0.20173,-108.62603,-265.22645,24.10985
+D30 value (alternative),mean net change,dune,0,37,0.04602,82.19183,17.27304,165.88333
+D30 value (alternative),mean net change,dune,1,34,0.04229,0.98644,-4.0195,5.32307
+D30 value (alternative),mean net change,dune,2,569,0.70771,-0.1924,-1.85992,1.21199
+D30 value (alternative),mean net change,dune,3,164,0.20398,21.19434,4.60228,45.16661
+D30 value (alternative),mean VTD,aurora,0,109,0.06667,-53.61215,-90.32942,-19.11721
+D30 value (alternative),mean VTD,aurora,1,80,0.04893,0.16857,-3.31758,3.67572
+D30 value (alternative),mean VTD,aurora,2,1140,0.69725,4.37051,3.2599,5.31158
+D30 value (alternative),mean VTD,aurora,3,306,0.18716,208.08529,99.44128,343.48736
+D30 value (alternative),mean VTD,borealis,0,102,0.06265,-82.28065,-128.74108,-37.37447
+D30 value (alternative),mean VTD,borealis,1,67,0.04115,-3.40111,-12.55879,5.75195
+D30 value (alternative),mean VTD,borealis,2,1172,0.7199,4.0927,2.64521,5.29845
+D30 value (alternative),mean VTD,borealis,3,287,0.17629,-14.46947,-205.5828,117.2719
+D30 value (alternative),mean VTD,cobalt,0,51,0.06312,-66.51607,-97.4366,-35.43194
+D30 value (alternative),mean VTD,cobalt,1,32,0.0396,-16.34521,-36.6096,-2.24793
+D30 value (alternative),mean VTD,cobalt,2,562,0.69554,4.32104,3.20246,5.50672
+D30 value (alternative),mean VTD,cobalt,3,163,0.20173,-24.67079,-168.89131,100.0529
+D30 value (alternative),mean VTD,dune,0,37,0.04602,-100.73045,-241.79875,21.16658
+D30 value (alternative),mean VTD,dune,1,34,0.04229,-3.26924,-8.59397,1.24518
+D30 value (alternative),mean VTD,dune,2,569,0.70771,4.44963,2.75993,5.88594
+D30 value (alternative),mean VTD,dune,3,164,0.20398,166.50759,113.76212,223.5723

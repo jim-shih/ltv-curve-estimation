@@ -332,3 +332,35 @@ Criterion 6 in `OBJECTIVE.md` asked every non-observed value to pass the adoptio
 
 ## Interview preparation
 Ten questions with full answers are in `research/final_review_c_findings.md`. They were written before the six values were withdrawn.
+
+## Editorial review
+
+2026-12-19. Wording only; every number and status is unchanged. Where earlier notes are stronger, these apply:
+- **Dune D240:** the 502 users nearest that horizon average 36.5 on their latest eligible values. This is today's status, not a forecast.
+- **Aurora 25.1:** a sensitivity to who is counted, not evidence that newer users are worth less.
+- **Behaviour:** it did not reliably improve average growth estimates in our tests. It isn't shown to be useless.
+- **Withdrawn estimates:** several weaknesses combined. Dune's sparse data challenged the numbers but did not disprove slowing growth.
+
+---
+
+# Data-generating process review
+
+2026-12-19. Notebook: `notebooks/data_generating_process.ipynb`. Plain explanation in Chinese: `docs/MECHANISM_REVIEW_ZH.md`.
+
+**Answer.** Growth is a small difference between gains and losses, made by a minority of users. How often users change is stable and measurable. How much, and in which direction, is not, and that carries nearly all the uncertainty. Part of each curve's shape is a change in who is counted. So past averages can be reported, but no growth shape can be singled out.
+
+| What changed | Detail |
+|---|---|
+| Values and statuses | Nothing |
+| Business limits added | Dune is 14% of users observed 120+ days but 0.6% of arrivals in the last 60 days. Segments shouldn't be ranked on raw averages |
+| Growth assumption qualified | Log is one of several shapes that fit, partly because aurora's losses grew |
+| Behaviour qualified | Direction is weakly predictable (AUC 0.61). Average growth still isn't |
+
+## Claims the lead did not accept as reported
+
+| Agent | Claim | Why |
+|---|---|---|
+| A | Aurora's growth is nearer Market B than A | True only to D120. One user and the choice of cohort decide it. To D150: 12.1 against 8.8 (A) and 55.0 (B) |
+| A | Dune's extra idleness disappears for matched arrivals | The point estimate does, but with 143 users the original gap isn't excluded |
+| B | Losses become rarer too | Aurora yes, dune no |
+| C | Gain or loss can't be predicted | Only early net change was tested. Change count predicts it weakly |

@@ -47,6 +47,10 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - `notebooks/decision_review.ipynb` is an earlier draft kept as a record; it does not run on current code.
 - VTD is not betting volume, a negative value is not a cash-out, and a value change is not engagement.
 
+## Mechanism research
+- The submission includes `notebooks/data_generating_process.ipynb` and `docs/MARKET_C_REPORT.md`. Keep `docs/MECHANISM_REVIEW_ZH.md` outside the package.
+- `just mechanism` reruns the three analyses and the notebook.
+
 ## Deliverables
 - Exploration: `notebooks/exploration.ipynb`.
 - Notebook: `notebooks/market_c_ltv.ipynb`. Fix random seeds; it must pass `just run`.

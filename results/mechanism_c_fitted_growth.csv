@@ -1,0 +1,33 @@
+segment,rule,fitted_from,fitted_to,shape,unit,slope_published_curve,slope_same_user_steps,diff_lo90,diff_hi90
+aurora,official,7,180,log,VTD per ln(day),10.53454,7.84538,0.09496,4.98537
+aurora,official,7,180,linear,VTD per 30 days,5.64504,4.21916,-0.56312,3.04797
+aurora,official,30,180,log,VTD per ln(day),15.04241,10.74058,-1.96104,9.38619
+aurora,official,30,180,linear,VTD per 30 days,5.05376,3.70970,-1.27632,3.47380
+aurora,settled,7,150,log,VTD per ln(day),9.89397,8.38302,0.11639,2.92220
+aurora,settled,7,150,linear,VTD per 30 days,5.94053,5.24449,-0.40537,1.76104
+aurora,settled,30,150,log,VTD per ln(day),13.89203,11.80354,-1.00945,5.16662
+aurora,settled,30,150,linear,VTD per 30 days,4.93988,4.56263,-1.19898,1.82532
+borealis,official,7,150,log,VTD per ln(day),-2.56438,-0.09182,-9.08269,2.37353
+borealis,official,7,150,linear,VTD per 30 days,-1.84434,0.17190,-7.46016,1.89559
+borealis,official,30,150,log,VTD per ln(day),-6.15206,-0.37163,-21.81123,5.53663
+borealis,official,30,150,linear,VTD per 30 days,-2.27753,0.31689,-9.71601,2.39826
+borealis,settled,7,150,log,VTD per ln(day),-6.69646,-0.20335,-21.24849,3.39034
+borealis,settled,7,150,linear,VTD per 30 days,-5.39436,0.10421,-17.87201,2.81971
+borealis,settled,30,150,log,VTD per ln(day),-16.68644,-0.75347,-52.07827,8.13690
+borealis,settled,30,150,linear,VTD per 30 days,-7.11817,0.21825,-23.93353,3.63426
+cobalt,official,7,150,log,VTD per ln(day),-7.73875,-7.65404,-2.32169,2.23741
+cobalt,official,7,150,linear,VTD per 30 days,-7.44471,-7.11348,-2.12813,1.51706
+cobalt,official,30,150,log,VTD per ln(day),-24.66506,-23.00375,-7.05551,3.76892
+cobalt,official,30,150,linear,VTD per 30 days,-11.22557,-10.41018,-3.25183,1.54586
+cobalt,settled,7,120,log,VTD per ln(day),-1.02761,-1.45163,-1.08958,1.89364
+cobalt,settled,7,120,linear,VTD per 30 days,-2.46973,-2.62142,-1.28032,1.53623
+cobalt,settled,30,120,log,VTD per ln(day),-10.72727,-10.48663,-4.22430,3.52790
+cobalt,settled,30,120,linear,VTD per 30 days,-5.74430,-5.52965,-2.19611,1.63435
+dune,official,7,210,log,VTD per ln(day),7.23397,5.75584,0.00889,2.98601
+dune,official,7,210,linear,VTD per 30 days,3.42718,2.65100,-0.04744,1.62316
+dune,official,30,210,log,VTD per ln(day),9.26374,6.79158,-0.27194,5.27042
+dune,official,30,210,linear,VTD per 30 days,3.06394,2.24813,-0.15229,1.77417
+dune,settled,7,210,log,VTD per ln(day),7.06204,5.82991,-0.31983,3.17002
+dune,settled,7,210,linear,VTD per 30 days,3.32931,2.70065,-0.30681,1.74168
+dune,settled,30,210,log,VTD per ln(day),9.01469,6.92950,-0.93514,5.81297
+dune,settled,30,210,linear,VTD per 30 days,2.96771,2.30871,-0.46689,1.97652

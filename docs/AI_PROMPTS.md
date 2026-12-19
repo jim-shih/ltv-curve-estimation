@@ -1,8 +1,33 @@
 # AI prompt record
 
-*Local folder paths are shortened to `<project>` and `<scratch>`. Nothing else in the prompts was changed.*
+## My approach to using AI
 
-Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what the output was used for, how it was checked, and what was corrected.
+I used Claude Code and OpenAI Codex for exploratory analysis, implementation, statistical investigation, review and documentation. I started with the business question and asked the agents to examine the supplied data before selecting models. I asked them to compare competing explanations, state their assumptions and look for evidence that challenged earlier conclusions.
+
+After the initial modelling and validation work, I still wanted to understand how the observed curves arose. Why did some users follow very different value trajectories? Could we identify extreme users early? How much of a curve reflected changes in who was eligible at each horizon?
+
+I requested further analysis of population composition, positive and negative value changes, and the limits of what VTD records reveal. One finding shaped my decision about behavioural features. Early changes helped predict whether value would move again, but did not reliably improve estimates of average net growth.
+
+I also requested a review of six proposed extrapolations for aurora and dune. The historical tests started earlier in the user lifecycle than the proposed extensions, and a few users had considerable influence on the starting values. I accepted the decision to present scenarios without selecting a preferred point.
+
+Separate AI agents recalculated key results. The checks also included sensitivity analyses, retrospective backtests, automated tests and notebook reruns. These checks can catch errors, but they reuse the same data and cannot independently establish future accuracy.
+
+I reviewed the key numerical findings, the assumptions behind the modelling decisions and the limitations of the final recommendations. I take responsibility for the submitted analysis and its conclusions.
+
+## Examples of AI-assisted decisions and corrections
+
+| Initial suggestion | Concern or validation | Final decision |
+|---|---|---|
+| Use early behaviour to estimate LTV | On newer users, grouping by early change count increased individual squared error for net growth by about 7%. | Use behaviour to explain variability and retain the raw mean for historical value. |
+| Provide six conditional point estimates | The review checked test origins, historical coverage and sensitivity to starting values. No growth method passed the preset rules. | Present all six as scenarios without a preferred estimate. |
+| Measure tolerance using half the interval width | For asymmetric intervals this can understate the distance to the farther endpoint. | Use the larger endpoint distance. At 20 VTD, 35 of 37 historical references qualify, down from 36. |
+| Interpret VTD changes as user activity | The data dictionary provides no login or transaction records. | Describe recorded VTD changes without inferring engagement or betting volume. |
+| Read the observed curve as growth among the same users | From D120 to D150, aurora’s observed mean fell by 4.5 while matched users gained 2.8. | Report the effect of changing eligibility separately from within-user growth. |
+| Select a slowing-growth curve | The observed changes also fit an early burst followed by steady growth. The two shapes imply different D240 values for aurora. | Keep slowing growth as one scenario and explain the competing assumption. |
+
+## Record conventions
+
+Sections 1–8 record the Claude Code research workflow (Claude Opus 5.5). Local paths are shortened to `<project>` and `<scratch>`. The subsequent Codex entries identify English translations of requests originally written in Traditional Chinese. Historical prompts describe the files and decisions at that time. The current submission includes the supporting notebook and an English report.
 
 ## 1. Project setup and research protocol (2026-12-19)
 
@@ -1699,12 +1724,1201 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 - B: keep all six estimates with warnings.
 - C: add a `just` recipe as the evaluator's main route. The README uses plain `uv` commands, so `just` isn't needed.
 
-## Supplementary Chinese report
+## 7. Editorial and submission review (2026-12-19)
 
-**Prompt** (with the preceding DGP review supplied as context)
+**Prompt**
 
-> 這邊是下 prompt 之後回覆的結果。重新用這個結果整理出一個更完整的報告用我原有的思路跟架構
+> I consider the research phase of this assignment complete.
+>
+> The latest decision review withdrew all six planning estimates.
+> I agree with the direction of that decision.
+>
+> The current recommendation is:
+>
+> - 37 observed recommendations.
+> - 6 observations reported only because one user sets the sign.
+> - 7 observations reported only because of low support.
+> - 40 scenario ranges.
+> - 46 unavailable cells.
+>
+> I want one final editorial, consistency and submission review.
+>
+> Work directly. Do not delegate.
+>
+> Do not start another research round, introduce new models, run
+> new candidate experiments or search for ways to increase coverage.
+>
+> Read:
+>
+> - docs/ASSIGNMENT_BRIEF.md
+> - docs/DATA_DICTIONARY.md
+> - AGENTS.md
+> - OBJECTIVE.md
+> - PROTOCOL.md section 11
+> - README.md
+> - docs/SUMMARY.md
+> - notebooks/market_c_ltv.ipynb
+> - results/recommendation.csv
+> - SUBMISSION_FILES.txt
+>
+> Review the following specific concerns independently.
+>
+> 1. Dune D240 refresh expectation
+>
+> The summary currently says that D240 will likely be near 36.
+>
+> The users expected to reach D240 in approximately five days
+> currently average about 36.5 using their latest eligible D210
+> or D240 observations.
+>
+> Verify this calculation directly from the supplied data.
+>
+> Distinguish the currently recorded values from the future
+> observed D240 mean.
+>
+> Avoid presenting this calculation as a forecast or implying
+> that additional value changes are negligible.
+>
+> 2. Aurora cohort interpretation
+>
+> The summary associates the difference between 25.1 and 30.7
+> with newer users potentially being worth less.
+>
+> Verify the exact estimand of the chained paired-increment
+> calculation.
+>
+> Explain the result as sensitivity to cohort composition.
+>
+> Do not imply that 25.1 is an observed D180 value for newer
+> users or a prediction of their eventual value.
+>
+> 3. Behavioural claims
+>
+> Review statements such as:
+>
+> "It explains the uncertainty but can't reduce it."
+>
+> The existing research shows that the tested features did not
+> reliably improve estimates of average net growth.
+>
+> Avoid claiming that behavioural information could never improve
+> an estimate.
+>
+> Respect the limitations of statistical power.
+>
+> 4. Meaning of a recommendation
+>
+> Make sure a business reader understands exactly what
+> "recommended" means.
+>
+> For example, dune D210 passes the sample size and sign-stability
+> rules, but has a wide interval and substantial sensitivity to
+> one user.
+>
+> Describe recommended values as historical reference values
+> under the stated operational rules.
+>
+> Explain that using them for acquisition spending or future
+> cohorts requires additional business assumptions and an
+> acceptable level of risk.
+>
+> Do not invent a new threshold or change the current
+> recommendation policy.
+>
+> 5. Reasons for withdrawing the planning estimates
+>
+> Ensure the explanation does not suggest that the sparse dune
+> observations alone statistically disprove the previous growth
+> assumption.
+>
+> Explain the combined evidence:
+>
+> - Limited backtest coverage.
+> - Later forecast origins than those previously tested.
+> - Uncertainty in the starting level.
+> - Sensitivity to cohort composition.
+> - Sparse observations that challenge the assumptions.
+> - Failure to pass the frozen validation criteria.
+>
+> Distinguish disagreement in point estimates from statistically
+> established evidence against a method.
+>
+> 6. Final consistency review
+>
+> Check the README, notebook, summary, recommendation table and
+> AI prompt record for:
+>
+> - Superseded claims presented as current conclusions.
+> - Incorrect counts or numerical descriptions.
+> - Confusion between scenarios and forecasts.
+> - Confusion between bootstrap intervals and scenario ranges.
+> - Claims stronger than the available evidence.
+> - Unnecessary technical detail.
+> - Missing or incorrect reproduction instructions.
+>
+> Preserve historical prompts and research records.
+>
+> Do not rewrite earlier results to make the final decision
+> appear predetermined.
+>
+> 7. Submission verification
+>
+> After any necessary corrections:
+>
+> - Run just test.
+> - Run just run.
+> - Run just package.
+> - Verify the rendered PDF is readable and no more than two pages.
+> - Verify the submission package contains all required files.
+> - Verify the supplied raw data is excluded.
+> - Verify the final recommendation CSV is unchanged unless a
+>   genuine computational error has been independently confirmed.
+> - Verify the notebook contains no execution errors.
+> - Update docs/AI_PROMPTS.md with this final review and how the
+>   suggestions were checked.
+>
+> Preserve the current five statuses, frozen validation rules
+> and historical research.
+>
+> Do not publish or push anything.
+>
+> Final response:
+>
+> 1. Which concerns were confirmed?
+> 2. What wording or documentation changed?
+> 3. Did any recommendation or numerical result change?
+> 4. Which verification checks passed?
+> 5. Is the submission ready?
+> 6. Are there any actual submission blockers remaining?
+>
+> If there are no blockers, stop.
+>
+> Do not propose another modelling or research round simply
+> because further analysis is possible.
 
-**Output and checks** — docs/MARKET_C_REPORT_ZH.md. Compared the report with the DGP notebook, the composition and mechanism tables, the test scores and the final recommendation CSV. Checked the five status counts and report links.
+**Delegation:** none.
 
-**Clarifications** — Distinguished winsorisation from trimming, acquisition mix from changes within dune, and multiple effects of one user from duplicate records. No recommendation changed.
+**How each concern was checked**
+
+| Concern | Check | Outcome |
+|---|---|---|
+| Dune D240 | Recomputed from the raw file: 477 users at D240 average 36.2, 25 pending users average 42.2 at D210, together 36.5, or 22.6 without one user | Confirmed. "Likely near 36" replaced by today's status |
+| Aurora 25.1 | Recomputed as a sum of step averages over changing users: 25.07 | Confirmed. Described as sensitivity to who is counted |
+| Behaviour | Compared with the older-to-newer test and the 126 VTD detection limit | Confirmed. "Can't reduce it" replaced |
+| Meaning of "recommended" | Read as a business reader, using dune D210 | Confirmed. Defined in the summary, notebook, README and protocol |
+| Reasons for withdrawal | Compared with the test coverage and dune's intervals | Confirmed. Now presented as combined evidence |
+| Consistency | Read every current document against the table | Two errors fixed in the notebook: it reads four saved tables, not three, and slowing growth did not have the lowest past error in aurora or dune, only lower error than no growth. Market B's growth "fitted past data poorly" replaces "contradicted" |
+
+**Not changed:** the recommendation table, statuses, validation rules and earlier prompts and records.
+
+## 8. Data-generating process review (2026-12-19)
+
+**Prompt**
+
+> I want to reopen one specific aspect of this assignment before
+> we consider the analytical work complete.
+>
+> The current submission has already completed model comparison,
+> retrospective validation, behavioural feature investigation,
+> decision review and reproducibility checks.
+>
+> The current recommendation contains 37 observed recommendations,
+> 13 historical-only observations, 40 scenario ranges and 46
+> unavailable values.
+>
+> I do not want another unrestricted modelling competition.
+>
+> My concern is more fundamental.
+>
+> I want to understand whether we have sufficiently investigated
+> the data generating process behind the observed user trajectories,
+> segment differences, extreme values and apparent LTV growth.
+>
+> I need to be able to explain why the statistical methods,
+> preprocessing decisions and extrapolation assumptions are
+> appropriate for the business problem.
+>
+> At present, I can explain many of the calculations, but I cannot
+> always explain what underlying mechanism makes them reasonable.
+>
+> This round should improve the actual assignment and its analytical
+> narrative.
+>
+> It is not a teaching exercise or a request for an interview guide.
+>
+> You may challenge the current recommendation if the evidence
+> justifies doing so. Do not assume it needs to change.
+>
+> ------------------------------------------------------------
+> 1. READ THE EXISTING PROJECT
+> ------------------------------------------------------------
+>
+> Read:
+>
+> - docs/ASSIGNMENT_BRIEF.md
+> - docs/DATA_DICTIONARY.md
+> - AGENTS.md
+> - OBJECTIVE.md
+> - PROTOCOL.md
+> - experiments.md
+> - note.md
+> - docs/AI_PROMPTS.md
+> - docs/SUMMARY.md
+> - notebooks/market_c_ltv.ipynb
+>
+> Review the relevant existing research, particularly:
+>
+> - research/ws1_findings.md
+> - research/ws2_findings.md
+> - research/ws3_findings.md
+> - research/behaviour_findings.md
+> - research/behaviour_estimators_findings.md
+> - research/behaviour_validation_findings.md
+> - research/final_review_a_findings.md
+> - research/final_review_b_findings.md
+> - research/final_review_c_findings.md
+>
+> Also inspect the current recommendation code, validation code
+> and relevant results tables.
+>
+> Before conducting new analyses, identify:
+>
+> - What has already been established.
+> - What has already been tested and not adopted.
+> - What has only been hypothesised.
+> - What remains genuinely unresolved.
+> - What existing evidence can be reorganised to answer the
+>   questions below.
+>
+> Avoid repeating previous experiments unnecessarily.
+>
+> ------------------------------------------------------------
+> 2. RESEARCH OBJECTIVE
+> ------------------------------------------------------------
+>
+> The central research question is:
+>
+> How do user-level value-generating processes, population
+> composition and observation mechanisms combine to produce
+> the segment-level VTD curves observed in Market C?
+>
+> Which components are sufficiently stable and identifiable
+> to support extrapolation, and which are not?
+>
+> For every major finding, follow this reasoning structure:
+>
+> 1. Observation.
+> 2. Possible data generating mechanisms.
+> 3. Competing hypotheses.
+> 4. Observable implications.
+> 5. Evidence supporting or challenging each explanation.
+> 6. What remains unidentified.
+> 7. Consequences for preprocessing.
+> 8. Consequences for modelling and extrapolation.
+> 9. Consequences for the business recommendation.
+>
+> Do not infer a mechanism simply because it provides a
+> plausible explanation for the data.
+>
+> Distinguish descriptive identities, statistical associations,
+> predictive evidence and causal interpretations.
+>
+> Use only the supplied data.
+>
+> ------------------------------------------------------------
+> 3. RESEARCH ORGANISATION
+> ------------------------------------------------------------
+>
+> Delegate to three independent research agents.
+>
+> Agent A: business semantics, population structure and segment
+> composition.
+>
+> Agent B: user-level value generation, extreme observations
+> and behavioural trajectories.
+>
+> Agent C: mathematical modelling, identifiability and
+> extrapolation assumptions.
+>
+> Agents A and B may work independently.
+>
+> Agent C should first review the existing mathematical research,
+> then incorporate and challenge A and B's findings.
+>
+> You are the lead researcher.
+>
+> You are responsible for independently verifying important
+> findings, resolving disagreements and integrating the work
+> into the actual assignment.
+>
+> ------------------------------------------------------------
+> AGENT A — BUSINESS SEMANTICS AND POPULATION STRUCTURE
+> ------------------------------------------------------------
+>
+> Start from the assignment definition.
+>
+> The supplied entities are anonymised acquisition segments.
+> Their real-world identities are unknown.
+>
+> Do not assume that aurora, dune or any other alias represents
+> a particular game, marketing channel, campaign or product.
+>
+> Investigate what can and cannot be inferred from the data
+> about their role in the value-generating process.
+>
+> 1. Define the statistical and business hierarchy.
+>
+> Distinguish:
+>
+> - Market-level LTV.
+> - Acquisition-segment-level LTV.
+> - Individual conditional LTV.
+> - Historical mature-user averages.
+> - Expected value for future acquisitions.
+>
+> Explain exactly which of these the assignment requires.
+>
+> Explain what additional assumptions and population weights
+> would be needed to aggregate segment-level estimates into
+> a market-level LTV.
+>
+> Distinguish an acquisition-time prediction from a prediction
+> updated after observing D7, D30 or D90 behaviour.
+>
+> 2. Develop competing explanations for segment differences.
+>
+> Consider at least:
+>
+> H1. Segments acquire different mixtures of user types.
+>
+> H2. Users with comparable early characteristics follow
+> different subsequent value trajectories across segments.
+>
+> H3. Apparent segment differences are largely caused by
+> sampling variability and extreme observations.
+>
+> H4. Differences arise partly from acquisition timing,
+> cohort composition or unequal maturity.
+>
+> H5. Different underlying product, campaign or acquisition
+> mechanisms could produce different value processes, but
+> their identities cannot be established.
+>
+> For each hypothesis, state its observable implications
+> and what evidence could distinguish it from alternatives.
+>
+> 3. Construct a population profile for each segment.
+>
+> Using comparable maturity windows, report where available:
+>
+> - Number of users.
+> - Acquisition-age distribution.
+> - Early VTD distributions.
+> - Proportion with zero observed VTD.
+> - Proportion with no subsequent observed changes.
+> - Distribution of change counts.
+> - Recency of observed changes.
+> - Absolute movement.
+> - Signed net movement.
+> - Positive and negative tail contributions.
+> - Concentration of total movement.
+> - Influence of individual users.
+> - Differences between older and newer acquisition cohorts.
+>
+> Use appropriate uncertainty diagnostics.
+>
+> Do not compare populations with materially different
+> observation windows without showing the consequences.
+>
+> 4. Separate population composition from conditional value.
+>
+> Investigate the decomposition:
+>
+> E[V(t) | segment]
+> =
+> sum over groups of
+> P(group | segment) × E[V(t) | group, segment].
+>
+> Use existing early-observable behavioural group definitions
+> where appropriate.
+>
+> Distinguish:
+>
+> - Differences in the proportions of behavioural groups.
+> - Differences in value within comparable groups.
+> - Differences driven by extreme users.
+> - Differences caused by maturity and cohort composition.
+>
+> Where useful, perform descriptive standardisation using a
+> common group composition.
+>
+> State the reference population, overlap requirements,
+> uncertainty, sensitivity to group definitions and the effect
+> of sparse groups.
+>
+> Do not interpret this as a causal decomposition.
+>
+> Do not classify users using the future outcomes being explained.
+>
+> Determine whether segment differences appear to arise
+> primarily from population mix, conditional value differences,
+> or insufficient information to distinguish them.
+>
+> 5. Implications for mature-market transfer.
+>
+> If segments represent acquisition populations, explain
+> what would need to be similar across markets before an
+> A/B curve could inform Market C.
+>
+> Consider:
+>
+> - User composition.
+> - Initial value.
+> - Frequency of value changes.
+> - Conditional magnitude.
+> - Tail behaviour.
+> - Cohort stability.
+> - Observation and smoothing differences.
+>
+> Identify which of these can actually be examined with
+> the supplied aggregate A/B curves.
+>
+> Do not infer user-level similarity from aggregate curve
+> similarity.
+>
+> Final output:
+>
+> A population and segment-mechanism report, with numerical
+> evidence, competing explanations and explicit implications
+> for model choice and cross-market borrowing.
+>
+> ------------------------------------------------------------
+> AGENT B — USER TRAJECTORIES AND EXTREME VALUE GENERATION
+> ------------------------------------------------------------
+>
+> Your role is to investigate how user-level trajectories
+> generate the observed averages and their uncertainty.
+>
+> The existing behavioural work found that early movement
+> predicts aspects of later movement, but has not reliably
+> improved estimates of net value.
+>
+> Build on those findings.
+>
+> 1. Define the observable process.
+>
+> For each pair of successive horizons, define:
+>
+> Delta V = V(t2) - V(t1).
+>
+> Distinguish:
+>
+> - Zero recorded net change.
+> - Positive net change.
+> - Negative net change.
+> - Absolute movement.
+> - Cumulative value.
+> - Sign reversal.
+> - Concentrated jumps.
+> - Persistent high or low value.
+>
+> Explain exactly what these variables reveal and what they
+> cannot reveal about user behaviour.
+>
+> The data contain no direct observations of login frequency,
+> betting volume, transaction count, deposits, withdrawals,
+> settlement events or true churn.
+>
+> Treat these as possible latent mechanisms only.
+>
+> Explain how multiple distinct underlying event histories
+> could produce the same observed VTD trajectory.
+>
+> 2. Investigate competing mechanisms for extreme observations.
+>
+> Consider:
+>
+> H1. Persistent high-value users.
+>
+> H2. Users experiencing rare large positive or negative jumps.
+>
+> H3. Users with frequent, high-magnitude changes in both
+> directions.
+>
+> H4. Users with high initial value followed by little recorded
+> movement.
+>
+> H5. Delayed recording, concentrated settlement or another
+> observation-process effect.
+>
+> H6. Data-quality problems.
+>
+> H7. Apparent behavioural types arising from random variation
+> within a heterogeneous stochastic process.
+>
+> For each, derive observable implications.
+>
+> Do not claim to identify real-world causes that cannot be
+> verified from the supplied files.
+>
+> 3. Audit extreme-user trajectories.
+>
+> Inspect every user who ever exceeds the previously established
+> absolute VTD threshold of 5,000 at an eligible horizon.
+>
+> Also inspect the most influential users in the supported
+> segment-horizon cells.
+>
+> For each relevant user, report:
+>
+> - Segment.
+> - Available observation age.
+> - First observed value.
+> - Early value and movement.
+> - First horizon at which the observation becomes extreme.
+> - Largest positive and negative interval changes.
+> - Whether the trajectory is dominated by one interval.
+> - Persistence or reversal of the extreme value.
+> - Effect on segment means across horizons.
+> - Effect on growth estimates and apparent curve shape.
+> - Whether the user could have been distinguished using
+>   information available at earlier cutoffs.
+>
+> Use anonymised case labels in presentation materials.
+>
+> Plot the actual trajectories with eligible observations only.
+>
+> Separate retrospective identification of an extreme user
+> from genuinely prospective detection.
+>
+> 4. Determine whether the illustrative cases represent
+> broader population structure.
+>
+> Investigate whether these trajectories are isolated examples
+> or part of recurring patterns.
+>
+> For example:
+>
+> - Early ordinary users who later become extreme.
+> - Early high-value users who remain high.
+> - Early high-value users who subsequently reverse sign.
+> - Users with no early observed change but high initial value.
+> - Users whose later movement is concentrated in one interval.
+>
+> Use the earlier research definitions where possible.
+>
+> Report denominators, sample sizes, uncertainty and sensitivity
+> to the definitions.
+>
+> Do not create behavioural categories simply because the
+> resulting charts look convincing.
+>
+> Do not treat descriptive groups as established latent user types.
+>
+> 5. Decompose the observed value growth.
+>
+> At segment and interval level, calculate the exact identity:
+>
+> E[Delta V]
+> =
+> P(Delta V > 0) × E[Delta V | Delta V > 0]
+> -
+> P(Delta V < 0) × E[abs(Delta V) | Delta V < 0].
+>
+> Also show the zero-change probability.
+>
+> Report:
+>
+> - Positive change frequency.
+> - Negative change frequency.
+> - Conditional positive magnitude.
+> - Conditional negative magnitude.
+> - Contribution of extreme changes.
+> - Contribution of ordinary changes.
+> - Resulting net change.
+>
+> Use the same eligible users at both endpoints for each
+> paired increment.
+>
+> Account for unequal time intervals.
+>
+> Distinguish endpoint net changes from underlying transaction
+> frequency and event severity.
+>
+> Explain whether apparent slowing growth is associated with:
+>
+> - Fewer users changing.
+> - Smaller conditional changes.
+> - Greater cancellation of positive and negative contributions.
+> - Changes in the eligible population.
+> - Recording limitations.
+> - A combination of these.
+>
+> 6. Preprocessing implications.
+>
+> For each plausible mechanism, explain the consequences of:
+>
+> - Keeping the raw observations.
+> - Deleting extreme users.
+> - Winsorising.
+> - Trimming.
+> - Using a median.
+> - Applying logarithmic or signed transformations.
+> - Modelling positive and negative tails separately.
+> - Excluding users with no observed changes.
+> - Imposing monotonicity.
+>
+> Explain which quantity each method estimates and whether it
+> still answers the assignment's business question.
+>
+> Use actual numerical examples from Market C.
+>
+> Do not silently remove extreme users or replace the official
+> raw mean.
+>
+> Final output:
+>
+> A trajectory and extreme-value mechanism report with plots,
+> numerical decompositions, confirmed findings, unresolved
+> causes and modelling implications.
+>
+> ------------------------------------------------------------
+> AGENT C — MATHEMATICAL MODELLING AND IDENTIFIABILITY
+> ------------------------------------------------------------
+>
+> Your role is to translate the observed data generating
+> mechanisms into defensible mathematical models.
+>
+> Start from the business estimand and the observable data.
+>
+> 1. Construct a mathematical description of the process.
+>
+> Distinguish a hypothetical transaction-level process from
+> the discrete cumulative observations actually supplied.
+>
+> Explain why a model such as:
+>
+> Delta V_i(t) = sum of Y_ij over N_i(t) events
+>
+> may be a useful conceptual model but does not imply that
+> N_i(t) and the event-level Y_ij are identifiable.
+>
+> Show which quantities can be estimated from the observed
+> horizon differences.
+>
+> 2. Examine the component decomposition.
+>
+> For an observed interval, consider:
+>
+> p = probability of a non-zero net change.
+> q = probability of a positive change given a non-zero change.
+> m+ = conditional positive magnitude.
+> m- = conditional negative magnitude.
+>
+> Then:
+>
+> E[Delta V] = p × (q × m+ - (1-q) × m-).
+>
+> Investigate which components are:
+>
+> - Reliably estimable.
+> - Predictable from early characteristics.
+> - Stable across cohorts.
+> - Stable across segments.
+> - Stable across user ages.
+> - Dominated by a small number of users.
+> - Too poorly identified to extrapolate.
+>
+> Distinguish the exact descriptive decomposition from an
+> estimator that could improve prediction.
+>
+> Show mathematically why separately estimating the components
+> does not automatically improve the sample mean.
+>
+> Explain when modelling or borrowing information across
+> components might improve prediction and what assumptions
+> would be required.
+>
+> 3. Connect existing candidate models to their implied
+> data generating assumptions.
+>
+> For each of the following, derive the implied expected
+> increment and explain what behaviour would support it:
+>
+> - No growth.
+> - Linear growth.
+> - Logarithmic growth.
+> - Monotonic production extrapolation.
+> - Paired increments.
+> - Anchored mature-market growth.
+> - Behavioural stratification.
+> - Two-part or signed hurdle models.
+> - Frequency-severity models.
+> - Rare-event or jump models.
+> - Partial pooling across segments.
+>
+> For logarithmic growth in particular, investigate whether
+> the assumed decline in marginal growth is consistent with
+> the observed change frequencies and conditional magnitudes.
+>
+> Do not equate interval change probability with true event
+> frequency.
+>
+> Do not assume a reduction in observed changes establishes
+> true user churn.
+>
+> For every model, state:
+>
+> - Target estimand.
+> - Mathematical assumptions.
+> - Observable supporting evidence.
+> - Observable contradictions.
+> - Identification limitations.
+> - Bias and variance implications.
+> - Data needed for estimation.
+> - Whether it is defensible with the supplied data.
+> - Which existing recommendation it could change.
+>
+> 4. Investigate the interaction of composition and growth.
+>
+> Show the distinction between the observed cross-sectional
+> curve and a fixed-population trajectory.
+>
+> For eligible sets A(t) and A(t2), where t2 > t:
+>
+> Decompose the difference in official means into:
+>
+> - The change in starting value caused by restricting the
+>   population to users mature at t2.
+>
+> - The subsequent within-user increment among those users.
+>
+> Examine the interaction with the approximately 13-day
+> recording limitation.
+>
+> Explain how fitting a model to the cross-sectional curve
+> could confound acquisition cohort effects with age effects.
+>
+> Investigate the implications for new-customer LTV.
+>
+> 5. Determine whether different segments require different
+> model families.
+>
+> Do not assume that every segment needs a unique model.
+>
+> Determine whether the evidence supports:
+>
+> - A common growth mechanism with different starting levels.
+> - A common conditional mechanism with different user mixtures.
+> - Segment-specific growth mechanisms.
+> - Explicit tail-risk scenarios.
+> - No defensible extrapolation.
+>
+> Explain where the data cannot distinguish these possibilities.
+>
+> 6. Evaluate any proposed improvement conservatively.
+>
+> Review all previously tested candidates before proposing a
+> new one.
+>
+> Do not duplicate E1-E8, X1-X3 or the previous behavioural
+> estimation work under different names.
+>
+> Only propose an additional predictive experiment if the
+> mechanism analysis establishes a meaningful new hypothesis
+> that could change the assignment's recommendation.
+>
+> For any proposed experiment, specify:
+>
+> - The decision it could change.
+> - The exact estimator.
+> - Its information cutoff.
+> - The baseline comparisons.
+> - The assumptions.
+> - Why previous experiments do not answer it.
+> - The expected sample size and statistical power.
+> - The failure criterion.
+>
+> Follow the existing experiment registration and amendment
+> rules before any new candidate is run.
+>
+> It is acceptable to conclude that the mechanistic analysis
+> improves interpretation but does not justify a new estimator.
+>
+> Final output:
+>
+> A mathematical mechanism-to-model report and a segment-level
+> assessment of which model assumptions are defensible,
+> unsupported or unidentifiable.
+>
+> ------------------------------------------------------------
+> LEAD RESEARCHER — SYNTHESIS AND IMPLEMENTATION
+> ------------------------------------------------------------
+>
+> You are responsible for turning the three reports into a
+> coherent business and statistical explanation.
+>
+> I do not want three disconnected research reports.
+>
+> I want a defensible chain of reasoning connecting the raw
+> data to the final recommendation.
+>
+> 1. Independent verification
+>
+> Independently reproduce the most consequential findings
+> from the raw data.
+>
+> In particular, verify:
+>
+> - Segment population differences.
+> - The most influential user trajectories.
+> - The positive and negative increment decompositions.
+> - The effect of population composition.
+> - The assumptions behind any proposed model.
+> - Whether the behavioural findings genuinely provide
+>   incremental predictive information.
+>
+> Challenge any interpretation that is more specific than
+> the supplied data allow.
+>
+> 2. Produce a mechanism-to-decision matrix.
+>
+> For every major finding, provide:
+>
+> - Observed fact.
+> - Possible generating mechanism.
+> - Competing explanation.
+> - Supporting evidence.
+> - Contradictory evidence.
+> - Identification limitation.
+> - Preprocessing consequence.
+> - Model consequence.
+> - Business consequence.
+>
+> Make the matrix specific to the actual data.
+>
+> 3. Produce a segment-level explanation.
+>
+> For each of the eight segments, answer:
+>
+> - What is unusual about its population?
+> - What appears to generate its observed value?
+> - How much depends on extreme observations?
+> - How much depends on changing cohort composition?
+> - Which features have predictive information?
+> - Which model assumptions appear reasonable?
+> - Which assumptions cannot be supported?
+> - What can be extrapolated?
+> - What should remain unavailable?
+> - What additional data would change the decision?
+>
+> Do not fabricate a detailed explanation when a segment is
+> too small to support one.
+>
+> 4. Create a reproducible mechanism analysis notebook.
+>
+> Create:
+>
+> notebooks/data_generating_process.ipynb
+>
+> This is an analytical research notebook supporting the
+> assignment.
+>
+> Use the actual supplied data, with numerical results,
+> mathematical decompositions and carefully selected plots.
+>
+> Include:
+>
+> - Business and population hierarchy.
+> - Observable and latent variables.
+> - User trajectory examples.
+> - Segment population comparisons.
+> - Positive and negative value generation.
+> - Extreme-user influence.
+> - Cohort and maturity effects.
+> - Evidence for and against extrapolation assumptions.
+> - Implications for model selection.
+>
+> Use concise English suitable for a professional reviewer.
+>
+> Avoid unsupported claims about real-world transaction
+> behaviour.
+>
+> 5. Create a separate explanation for me.
+>
+> Create:
+>
+> docs/MECHANISM_REVIEW_ZH.md
+>
+> Write this document in Traditional Chinese.
+>
+> I have a basic data science background.
+>
+> Explain the analysis using real Market C numbers and
+> simple mathematical reasoning.
+>
+> For each major conclusion, explain:
+>
+> - What business question we are answering.
+> - What we observe.
+> - Why it might happen.
+> - What alternative explanations exist.
+> - What we can and cannot establish.
+> - Why this changes preprocessing or model selection.
+> - How I should explain the decision in an interview.
+>
+> Include the reasoning that connects findings together.
+>
+> For example, explain how a single extreme user can affect
+> the observed mean, the estimated growth rate, the apparent
+> cohort effect, bootstrap uncertainty and the final
+> extrapolation simultaneously.
+>
+> Do not reduce this to a generic statistics lesson.
+>
+> It must explain this specific project's analytical decisions.
+>
+> 6. Improve the actual submission.
+>
+> Review whether the current final notebook communicates
+> the necessary mechanism-based reasoning.
+>
+> Revise notebooks/market_c_ltv.ipynb where the new evidence
+> materially improves the explanation of a decision.
+>
+> Keep the final notebook concise.
+>
+> Prioritise the following narrative:
+>
+> A. What is the business estimand?
+> B. What population is observed?
+> C. How is the observed value generated?
+> D. Why do segments and users differ?
+> E. Which apparent patterns are caused by changing populations
+>    or observation limitations?
+> F. Which assumptions are required to extrapolate?
+> G. What does the validation establish?
+> H. What should the business use?
+>
+> Integrate only the most decision-relevant charts and findings.
+>
+> Do not automatically include the entire research notebook
+> or the Chinese explanation in the submission package.
+>
+> Keep the written summary within two rendered pages.
+>
+> 7. Reconsider the final recommendation.
+>
+> State explicitly whether this research changes:
+>
+> - An observed value.
+> - A recommendation status.
+> - An extrapolation assumption.
+> - The interpretation of a behavioural finding.
+> - The treatment of extreme observations.
+> - The role of Markets A and B.
+> - A business limitation.
+>
+> If the existing 37 recommendations remain unchanged,
+> explain why the additional research reinforces or qualifies
+> that decision.
+>
+> Do not change a number simply to demonstrate progress.
+>
+> 8. Verification
+>
+> Follow the current project rules.
+>
+> - Use only the supplied data.
+> - Use uv and fixed random seeds.
+> - Preserve all historical findings and validation outcomes.
+> - Do not alter frozen validation rules.
+> - Do not silently exclude extreme observations.
+> - Respect the official maturity definition.
+> - Use settled samples only as specified in the protocol.
+> - Never use extrapolated A/B cells as evidence.
+> - Never use future behaviour to define early prediction groups.
+> - Record all new research and AI prompts appropriately.
+> - Run the new research notebook from a clean kernel.
+> - Run just test, just run and just package if the final
+>   submission is modified.
+> - Verify that all quantitative statements agree with the
+>   underlying results.
+>
+> Do not commit, push or publish anything.
+>
+> ------------------------------------------------------------
+> FINAL RESPONSE
+> ------------------------------------------------------------
+>
+> Answer these questions in Traditional Chinese.
+>
+> 1. What do the acquisition segments actually represent,
+>    and what remains unknown about them?
+>
+> 2. What are the most plausible mechanisms generating the
+>    observed VTD trajectories?
+>
+> 3. What user population differences can we establish?
+>
+> 4. Are extreme users persistent, unpredictable, heterogeneous
+>    or a combination of these?
+>
+> 5. What can be predicted from early behaviour?
+>
+> 6. What cannot be predicted reliably, and why?
+>
+> 7. How much of the apparent curve shape is generated by
+>    within-user value changes versus changing population
+>    composition?
+>
+> 8. Which mathematical models have assumptions consistent
+>    with the observed evidence?
+>
+> 9. Which preprocessing decisions are justified by the
+>    data generating process?
+>
+> 10. Should different segments use different models?
+>
+> 11. Did this research improve or change the actual
+>     recommendation?
+>
+> 12. How should I present the complete reasoning from
+>     business problem to final recommendation?
+>
+> Use actual numbers, short mathematical explanations and
+> clear references to the new notebook.
+>
+> Finish with a concise account of the remaining limitations
+> and whether any meaningful analytical work remains.
+
+**Delegation:** three agents. Each received its own section of the prompt word for word, the shared instructions, and the message below. C started after A and B reported.
+
+### Shared instructions
+
+> # Shared instructions for all three agents
+>
+> Project: <project>. Read `objective.md` in this folder first (the research question and the nine-step reasoning structure), then AGENTS.md, docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md. Your own section of the user's prompt is quoted verbatim in `A.md`, `B.md` or `C.md`.
+>
+> ## Already established: cite it, don't redo it
+> - Values stop ~13 days early (ws1 F1, ws2 1). Small values sit on a round-amount grid times a daily unit (ws2 2).
+> - Heavy two-sided tails, few users decide each mean (ws1 F2-F5, ws3 F1-F2).
+> - 57% never change after D7; the share changing falls slowly; change size has no clear trend (ws2 3).
+> - Activity persists and depends on recency (ws2 4; behaviour_validation claim 5: neither fixed types nor one-step momentum fits alone).
+> - Early change count predicts later activity and log size, not mean net growth. Detection limit 126 VTD pooled (behaviour_*).
+> - Own-share stratification and p x m return the plain mean (behaviour_estimators 1, 4).
+> - Aurora official vs fixed cohort vs chained steps (final_review_b). Dune after D210 (final_review_c).
+> - Markets A/B: no measurable gain over Market C's own curve; curves are smoothed and can't fall (agent_b, final_review_b).
+> - Tested and not adopted: flat, log, sqrt, activity, linear, production, activity_winsor, anchored A/B, paired chain, post-stratification, tail borrowing.
+>
+> ## Rules
+> - Supplied data only. No web. Nothing published. `data/` is read-only.
+> - Eligible means `days_observed >= h`. Settled means `>= h + 13`; use it for paired changes and show the official version beside it when it matters. Never read later columns as outcomes.
+> - Never drop, cap or alter a user silently. Groups use early values only.
+> - Extrapolated A/B cells are never evidence. A/B evidence needs `observed` and 500 FTDs.
+> - Don't change `research/validation.py`, existing results, tests, documents, notebooks or anyone else's files. Don't commit.
+> - No new predictive candidate may be run. Propose one only in the form the prompt asks for.
+> - Label claims **established**, **supported**, **hypothesis** or **not identifiable**. A test that doesn't reject is not support: state its power or width.
+> - Separate identities, associations, predictions and causes. No words for betting, deposits, cash-outs, churn or engagement as facts; only as labelled latent possibilities.
+> - Intervals: user-level bootstrap, seed 20261219, 90%. Say they are probably too narrow.
+> - Code: `uv run python`, polars + numpy, reuse `research/common.py`. Whole script under 60 seconds. Split long work into parallel parts; at most 3 processes.
+>
+> ## Deliver
+> - `research/mechanism_<x>.py`, `results/mechanism_<x>_*.csv` (tidy, few, documented), `research/mechanism_<x>_findings.md`.
+> - Findings: at most 2,500 words, plain English, the answer first, tables over prose. For each major finding use the nine steps in compact form. Include exact numbers with n and interval.
+> - End with: what would change a recommendation (if anything), what stays unidentified, and the strongest argument against your own conclusions.
+> - Your final message: at most 400 words, with the five findings that matter most, each with its number and the CSV that holds it.
+
+### Mechanism A: segments and populations
+
+> You are research Agent A for a take-home assignment. Work alone; do not spawn agents. Agent B works in parallel on user trajectories, so don't cover that.
+>
+> Read, in this order, in <scratch>/round8/: `shared.md` (rules, what is already established, deliverables), `objective.md`, and `A.md` (your task, quoted verbatim from the user). Follow them. Use file suffix `a`.
+>
+> Lead's emphasis:
+> 1. Use one common comparison design: settled users at D30, D60 and D120 (same age window for all segments), and show what happens if unequal maturity is ignored.
+> 2. For H3, run a label-permutation test across segments on several statistics (body and tail separately: share changing, median, clipped mean, raw mean, loss share), with multiplicity correction and a statement of power. The key question is which differences are distinguishable from noise, and which are only apparent.
+> 3. For the composition split, use the existing early groups (number of changed intervals D7-D30; early movement thirds among changers). Do a two-way (mix / within-group) decomposition of each segment's gap to the four-segment pooled reference, for mean net change and for mean VTD, with bootstrap intervals, and repeat without the top user to show tail sensitivity. Also test one alternative grouping.
+> 4. Include small segments (ember, fjord, grove, harbor) descriptively, with n.
+> 5. For transfer, build a short table: condition needed / can it be examined with A/B aggregates / what it shows.
+> Keep the script under 60 seconds.
+
+### Mechanism B: trajectories and extremes
+
+> You are research Agent B for a take-home assignment. Work alone; do not spawn agents. Agent A works in parallel on segment populations, so don't cover that.
+>
+> Read, in this order, in <scratch>/round8/: `shared.md` (rules, what is already established, deliverables), `objective.md`, and `B.md` (your task, quoted verbatim from the user). Follow them. Use file suffix `b`.
+>
+> Lead's emphasis:
+> 1. The audit table: every user beyond 5,000 in absolute VTD while eligible (8 expected; check), plus the most influential user of each of the 43 cells with 500 eligible users (deduplicated). Give case labels (Case 1, 2, ...) with a private mapping to user_id kept in the CSV. Include, for each, the percentile rank of its early movement and level among same-segment users at D30, and whether it became extreme before or after D30. For "could it have been detected", report how many other users looked at least as extreme at that cutoff (the false-alarm count).
+> 2. Signed decomposition per segment and interval: paired eligible users, settled as main and official beside it. Report p+, p-, p0, m+, m-, net, net per day; the part from |change| >= 1,000 and the rest; and the identity check. Interval lengths differ (7, 6, 10, 10, 10, 10, 30...), and a longer window catches more changes: compare slowing only over equal windows (30-day windows D30-60, 60-90, 90-120, 120-150, 150-180) in a FIXED cohort settled at the window end, then attribute the change in net growth to p+, p-, m+, m- with bootstrap intervals. Say clearly whether slowing is established in frequency, in size, or neither.
+> 3. Pattern prevalence with denominators: early ordinary then extreme; early high then stays; early high then reverses; no early change but high initial value; concentrated in one interval. Thresholds from early data or from existing definitions, plus one sensitivity.
+> 4. Preprocessing: for raw, delete top user, winsorise 0.5%, trim, median, signed log mean, exclude unchanged users, running maximum, give actual Market C numbers for several cells (include aurora D120, borealis D150, cobalt D150, dune D210), and total value implied (mean x users) against the true total.
+> 5. Save PNG plots under results/mechanism_b_figures only if you need them for your own checks; the notebook will redraw them from your CSVs, so save the tidy trajectory data (eligible horizons only).
+> Keep the script under 60 seconds.
+
+### Mechanism C: maths and identifiability
+
+> You are research Agent C for a take-home assignment. Work alone; do not spawn agents. Agents A and B have finished.
+>
+> Read, in this order, in <scratch>/round8/: `shared.md` (rules, what is established, deliverables), `objective.md`, and `C.md` (your task, quoted verbatim from the user). Then in the project (<project>): research/ws3_findings.md, research/behaviour_estimators_findings.md, PROTOCOL.md sections 2-6 and 10-11, experiments.md (E1-E8, X1-X3), research/models.py, research/recommend.py; then research/mechanism_a_findings.md and research/mechanism_b_findings.md. Use file suffix `c`.
+>
+> Lead's emphasis:
+> 1. Review the old mathematics first, then challenge A and B: name at least two claims in each that you checked and whether they hold, with your own numbers.
+> 2. Log growth is the main target. For growth k*ln(h), the mean change in [a,b] is k*ln(b/a), so relative to D30-60 the four later 30-day windows should be 0.58, 0.42, 0.32, 0.26. Compare in fixed cohorts with (i) net change, (ii) share changing, (iii) gain frequency and size, for aurora and dune, and do the same for flat, linear-after-D60 and sqrt. The lead's quick look: aurora net 1.00, 0.23, 0.35, 0.32; share changing 1.00, 0.73, 0.67, 0.62. So frequency alone falls MORE slowly than log. Derive what size and sign balance must do for log to hold, and say whether the data show that or cannot tell. B also notes 'early burst then steady growth' fits aurora as well: quantify how far apart these shapes are at D210, D240, D270 from today's level, and how many users would be needed to separate them (power). This is description and power only, NOT a new candidate: do not produce a new recommended value or score it against backtests.
+> 3. Component table (p, q, m+, m-): for each, estimable / predictable early / stable over cohorts, segments, ages / dominated by few / too weak to extrapolate, with a number each.
+> 4. Composition identity for every segment and step up to the last supported horizon (official and settled): mean(t2) - mean(t) = within-user change + change in who is counted. Include the total over the curve. Then show by a small worked example or simulation how fitting log or a line to the official curve, versus to same-user steps, changes the fitted growth; say what it means for new customers and how the 13-day lag enters.
+> 5. Model table: all eleven models in the prompt, one row each, with the columns requested. Keep cells short.
+> 6. Segment verdicts: which of the five options in item 5 of the prompt applies to each of the eight segments. Test the 'common growth mechanism, different levels' idea with power stated.
+> 7. If you think an additional predictive experiment is warranted, write it in the required form. If not, say plainly why not. Don't run it.
+> Keep the script under 60 seconds.
+
+**Output used:** `notebooks/data_generating_process.ipynb`, `docs/MECHANISM_REVIEW_ZH.md`, and the revised final notebook and summary.
+
+**Checks**
+- The lead wrote a separate script from the raw file before reading the reports. It matched on the eight extreme users, the gain and loss split, the mix split, the composition split and the growth-rate comparison.
+- The research notebook computes most figures itself and asserts that each split adds up.
+- All earlier results files were compared by checksum and are unchanged.
+
+**Corrected**
+- C reported gain or loss as unpredictable. It had tested one feature; change count gives AUC 0.61.
+- A suggested saying aurora grows like Market B. C's longer window and the lead's check did not support it.
+- B's statement that losses become rarer holds in aurora, not in dune.
+
+**Suggestions not followed**
+- No new growth model or experiment.
+- The research notebook and the Chinese explanation stay outside the submission package.
+
+## 9. Supplementary report (Codex)
+
+**Prompt, English translation** — The preceding DGP review was supplied as context.
+
+> Here are the results returned after running the prompt. Use these results to prepare a more complete report following my original reasoning and structure.
+
+**Output and checks** — Compared the original Chinese report with the DGP notebook, population decomposition, test scores and final recommendation CSV. Checked the five status counts and links.
+
+**Corrections** — Distinguished winsorisation from trimming, changes in acquisition mix from changes within dune, and multiple effects of one user from duplicate records. No recommendation changed.
+
+## 10. Final submission integration (Codex)
+
+**Prompt, English translation**
+
+> Compare the final notebook and summary with this report. Do they present its reasoning and key findings? If anything is missing, update them directly. Include your report in the final submission as well.
+
+**Changes and checks** — Recomputed the aurora gap in the main notebook (21.71 = 0.39 + 21.32), compared behavioural scores with the validation table and ran both notebooks. Clarified which users enter each comparison and how capping changes the business conclusion. Added the report and supporting analysis to the package. Replaced the case ID lookup with labels computed from eligible observations.
+
+## 11. Language and disclosure review (Codex)
+
+**Prompt, English translation**
+
+> All records should be in English. I recall that AI_PROMPTS.md or another original document asks me to write something. Please explain what I should write.
+
+**Output and checks** — Reviewed the AI-use and deliverable sections of the assignment brief. Labelled translated requests, corrected the tool attribution and provided the English report in `docs/MARKET_C_REPORT.md`. The original Chinese working copy remains outside the submission. The brief asks for a prompt record and explains the importance of validation. It does not prescribe a separate personal statement.
+
+## 12. Personal review and decision examples (Codex)
+
+**Prompt, English translation**
+
+> Include both sections. I endorse the information in both.
+
+**Output and checks** — The author endorsed the personal account and the six examples. Codex integrated both at the start of this record, including the responsibility statement, and consolidated the earlier overview to avoid repetition.

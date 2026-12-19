@@ -1,0 +1,53 @@
+case,segment,cutoff,cutoff_day,rule,case_abs_level,case_movement,others_not_yet_extreme,others_as_extreme,share,others_followed_to_crossing_day,others_that_also_crossed
+Case 1,aurora,"last horizon before 5,000",20,level,1637.358250,681.867227,5768,1,0.000173,1,0
+Case 1,aurora,"last horizon before 5,000",20,movement,1637.358250,681.867227,5768,4,0.000693,4,1
+Case 1,aurora,"last horizon before 5,000",20,level and movement,1637.358250,681.867227,5768,1,0.000173,1,0
+Case 2,aurora,"last horizon before 5,000",20,level,887.100077,9690.195760,5768,3,0.000520,3,1
+Case 2,aurora,"last horizon before 5,000",20,movement,887.100077,9690.195760,5768,0,0.000000,0,0
+Case 2,aurora,"last horizon before 5,000",20,level and movement,887.100077,9690.195760,5768,0,0.000000,0,0
+Case 3,borealis,"last horizon before 5,000",14,level,977.705452,895.960330,5020,4,0.000797,4,1
+Case 3,borealis,"last horizon before 5,000",14,movement,977.705452,895.960330,5020,0,0.000000,0,0
+Case 3,borealis,"last horizon before 5,000",14,level and movement,977.705452,895.960330,5020,0,0.000000,0,0
+Case 4,borealis,D30,30,level,24.984238,18.511946,4197,412,0.098165,334,1
+Case 4,borealis,D30,30,movement,24.984238,18.511946,4197,398,0.094830,333,1
+Case 4,borealis,D30,30,level and movement,24.984238,18.511946,4197,276,0.065761,240,1
+Case 4,borealis,"last horizon before 5,000",50,level,41.352151,34.879860,3385,284,0.083900,264,1
+Case 4,borealis,"last horizon before 5,000",50,movement,41.352151,34.879860,3385,319,0.094239,297,1
+Case 4,borealis,"last horizon before 5,000",50,level and movement,41.352151,34.879860,3385,216,0.063811,201,1
+Case 5,borealis,D30,30,level,3131.675886,2521.879146,4197,0,0.000000,0,0
+Case 5,borealis,D30,30,movement,3131.675886,2521.879146,4197,0,0.000000,0,0
+Case 5,borealis,D30,30,level and movement,3131.675886,2521.879146,4197,0,0.000000,0,0
+Case 5,borealis,"last horizon before 5,000",50,level,4833.257961,4223.461221,3385,0,0.000000,0,0
+Case 5,borealis,"last horizon before 5,000",50,movement,4833.257961,4223.461221,3385,0,0.000000,0,0
+Case 5,borealis,"last horizon before 5,000",50,level and movement,4833.257961,4223.461221,3385,0,0.000000,0,0
+Case 6,cobalt,D30,30,level,2251.604780,1405.792657,1433,0,0.000000,0,0
+Case 6,cobalt,D30,30,movement,2251.604780,1405.792657,1433,0,0.000000,0,0
+Case 6,cobalt,D30,30,level and movement,2251.604780,1405.792657,1433,0,0.000000,0,0
+Case 6,cobalt,"last horizon before 5,000",90,level,3431.453452,11087.644857,1026,0,0.000000,0,0
+Case 6,cobalt,"last horizon before 5,000",90,movement,3431.453452,11087.644857,1026,0,0.000000,0,0
+Case 6,cobalt,"last horizon before 5,000",90,level and movement,3431.453452,11087.644857,1026,0,0.000000,0,0
+Case 7,cobalt,D30,30,level,52.614879,42.022869,1433,105,0.073273,69,1
+Case 7,cobalt,D30,30,movement,52.614879,42.022869,1433,107,0.074669,72,1
+Case 7,cobalt,D30,30,level and movement,52.614879,42.022869,1433,72,0.050244,49,1
+Case 7,cobalt,"last horizon before 5,000",90,level,59.778535,49.186525,1026,105,0.102339,92,1
+Case 7,cobalt,"last horizon before 5,000",90,movement,59.778535,49.186525,1026,151,0.147173,129,1
+Case 7,cobalt,"last horizon before 5,000",90,level and movement,59.778535,49.186525,1026,91,0.088694,80,1
+Case 8,dune,D30,30,level,2992.916608,0.000000,890,0,0.000000,0,0
+Case 8,dune,D30,30,movement,2992.916608,0.000000,890,890,1.000000,642,0
+Case 8,dune,D30,30,level and movement,2992.916608,0.000000,890,0,0.000000,0,0
+Case 8,dune,"last horizon before 5,000",180,level,3250.453811,257.537203,699,0,0.000000,0,0
+Case 8,dune,"last horizon before 5,000",180,movement,3250.453811,257.537203,699,23,0.032904,21,0
+Case 8,dune,"last horizon before 5,000",180,level and movement,3250.453811,257.537203,699,0,0.000000,0,0
+Case 9,aurora,D30,30,level,2286.140778,2063.497247,5056,1,0.000198,,0
+Case 9,aurora,D30,30,movement,2286.140778,2063.497247,5056,2,0.000396,,0
+Case 9,aurora,D30,30,level and movement,2286.140778,2063.497247,5056,1,0.000198,,0
+Case 10,aurora,D30,30,level,840.447883,418.501753,5056,8,0.001582,,0
+Case 10,aurora,D30,30,movement,840.447883,418.501753,5056,19,0.003758,,0
+Case 10,aurora,D30,30,level and movement,840.447883,418.501753,5056,6,0.001187,,0
+Case 11,borealis,D30,30,level,1250.166700,80.198287,4197,4,0.000953,,1
+Case 11,borealis,D30,30,movement,1250.166700,80.198287,4197,120,0.028592,,1
+Case 11,borealis,D30,30,level and movement,1250.166700,80.198287,4197,3,0.000715,,1
+Case 12,cobalt,D30,30,level,2068.567434,551.407334,1433,1,0.000698,,1
+Case 12,cobalt,D30,30,movement,2068.567434,551.407334,1433,3,0.002094,,1
+Case 12,cobalt,D30,30,level and movement,2068.567434,551.407334,1433,1,0.000698,,1
+all late cases,all four,D30,30,one level rule that catches all,24.984238,,11575,1323,0.114298,,0

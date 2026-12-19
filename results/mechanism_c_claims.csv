@@ -1,0 +1,114 @@
+agent,claim,quantity,value,lo90,hi90,n
+A,segment explains 0.13% of D120 variation,"eta-squared, raw",0.00129,,,4875
+A,segment explains 0.13% of D120 variation,"same with shuffled labels, raw",0.00064,0.00006,0.00152,4875
+A,segment explains 0.13% of D120 variation,"eta-squared, clipped at 100",0.00222,,,4875
+A,segment explains 0.13% of D120 variation,"same with shuffled labels, clipped at 100",0.00061,0.00007,0.00157,4875
+A,"aurora grows like B, dune like A",aurora D30-D120: Market A,7.00000,,,
+A,"aurora grows like B, dune like A",aurora D30-D120: Market B,30.00000,,,
+A,"aurora grows like B, dune like A",aurora D30-D120: C settled,23.38697,10.14397,40.26029,1635
+A,"aurora grows like B, dune like A","aurora D30-D120: C settled, without top user",15.51130,8.06982,24.39928,1634
+A,"aurora grows like B, dune like A",aurora D30-D120: C official,18.88209,8.22848,32.32480,2016
+A,"aurora grows like B, dune like A","aurora D30-D120: C official, without top user",12.49333,6.56286,19.79450,2015
+A,"aurora grows like B, dune like A",aurora D30-D150: Market A,8.78000,,,
+A,"aurora grows like B, dune like A",aurora D30-D150: Market B,54.99000,,,
+A,"aurora grows like B, dune like A",aurora D30-D150: C settled,12.06206,7.25333,17.27042,1170
+A,"aurora grows like B, dune like A","aurora D30-D150: C settled, without top user",10.51530,6.62185,14.85778,1169
+A,"aurora grows like B, dune like A",aurora D30-D150: C official,16.39215,9.04238,25.63829,1444
+A,"aurora grows like B, dune like A","aurora D30-D150: C official, without top user",12.16982,7.54051,17.51550,1443
+A,"aurora grows like B, dune like A",aurora D30-D180: Market A,9.15000,,,
+A,"aurora grows like B, dune like A",aurora D30-D180: Market B,73.47000,,,
+A,"aurora grows like B, dune like A",aurora D30-D180: C settled,13.31973,-4.26610,31.90962,106
+A,"aurora grows like B, dune like A","aurora D30-D180: C settled, without top user",20.42412,7.80573,34.87709,105
+A,"aurora grows like B, dune like A",aurora D30-D180: C official,18.65895,5.70798,31.16580,615
+A,"aurora grows like B, dune like A","aurora D30-D180: C official, without top user",23.22374,13.24472,34.59472,614
+A,"aurora grows like B, dune like A",dune D30-D120: Market A,11.56000,,,
+A,"aurora grows like B, dune like A",dune D30-D120: Market B,21.60000,,,
+A,"aurora grows like B, dune like A",dune D30-D120: C settled,8.01124,2.93301,14.32361,804
+A,"aurora grows like B, dune like A","dune D30-D120: C settled, without top user",5.63175,2.03625,9.96440,803
+A,"aurora grows like B, dune like A",dune D30-D120: C official,7.70203,2.78863,13.62821,834
+A,"aurora grows like B, dune like A","dune D30-D120: C official, without top user",5.40787,1.85539,9.50462,833
+A,"aurora grows like B, dune like A",dune D30-D150: Market A,14.15000,,,
+A,"aurora grows like B, dune like A",dune D30-D150: Market B,29.61000,,,
+A,"aurora grows like B, dune like A",dune D30-D150: C settled,7.91885,1.83440,15.36946,737
+A,"aurora grows like B, dune like A","dune D30-D150: C settled, without top user",5.12772,0.83174,10.97622,736
+A,"aurora grows like B, dune like A",dune D30-D150: C official,7.90704,2.07983,14.83947,766
+A,"aurora grows like B, dune like A","dune D30-D150: C official, without top user",5.22170,0.96214,10.60193,765
+A,"aurora grows like B, dune like A",dune D30-D180: Market A,16.54000,,,
+A,"aurora grows like B, dune like A",dune D30-D180: Market B,35.44000,,,
+A,"aurora grows like B, dune like A",dune D30-D180: C settled,10.79399,3.01483,20.24649,677
+A,"aurora grows like B, dune like A","dune D30-D180: C settled, without top user",7.25601,1.75151,14.06978,676
+A,"aurora grows like B, dune like A",dune D30-D180: C official,10.46358,3.21359,19.51788,700
+A,"aurora grows like B, dune like A","dune D30-D180: C official, without top user",7.04154,1.75128,14.00826,699
+A,"aurora grows like B, dune like A",dune D30-D210: Market A,17.21000,,,
+A,"aurora grows like B, dune like A",dune D30-D210: Market B,41.43000,,,
+A,"aurora grows like B, dune like A",dune D30-D210: C settled,17.24489,3.47074,33.85337,553
+A,"aurora grows like B, dune like A","dune D30-D210: C settled, without top user",9.99765,1.41259,21.15964,552
+A,"aurora grows like B, dune like A",dune D30-D210: C official,19.07825,5.85283,34.99617,643
+A,"aurora grows like B, dune like A","dune D30-D210: C official, without top user",12.84983,3.14748,24.45221,642
+A,dune's extra idleness disappears at matched arrival,"dune minus aurora, all settled",0.06281,0.02812,0.09749,804
+A,dune's extra idleness disappears at matched arrival,"dune minus aurora, 133-200 days",0.00409,-0.06713,0.07531,143
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D30-D60, 0 users left out",-10.26062,-20.34772,-2.13404,1635
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D60-D90, 0 users left out",-5.18319,-12.93149,0.99233,1635
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D30-D60, 1 users left out",-6.11881,-13.36097,-0.80284,1634
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D60-D90, 1 users left out",-1.44447,-5.21190,2.18473,1634
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D30-D60, 3 users left out",-1.97516,-4.55141,0.62563,1632
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D60-D90, 3 users left out",0.57116,-2.03758,3.28584,1632
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D30-D60, 5 users left out",-2.03711,-4.41495,0.17837,1630
+B,"net growth slows in aurora, less consistently in dune","aurora to D120: last window minus D60-D90, 5 users left out",1.46483,-0.97009,4.05157,1630
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D30-D60, 0 users left out",-4.29771,-7.46965,-1.35334,1170
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D60-D90, 0 users left out",0.61247,-2.52702,3.80164,1170
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D30-D60, 1 users left out",-3.33147,-6.09054,-0.74393,1169
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D60-D90, 1 users left out",-0.35472,-3.22742,2.46665,1169
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D30-D60, 3 users left out",-3.34154,-5.59186,-1.12000,1167
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D60-D90, 3 users left out",-0.11642,-2.50964,2.26115,1167
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D30-D60, 5 users left out",-3.35853,-5.33342,-1.64426,1165
+B,"net growth slows in aurora, less consistently in dune","aurora to D150: last window minus D60-D90, 5 users left out",-1.00913,-3.21784,1.19283,1165
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D30-D60, 0 users left out",-5.98385,-10.68716,-1.91527,106
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D60-D90, 0 users left out",3.79365,-2.79810,11.97522,106
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D30-D60, 1 users left out",-4.20912,-7.83059,-1.08603,105
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D60-D90, 1 users left out",0.04901,-4.24901,4.51265,105
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D30-D60, 3 users left out",-1.63462,-3.33288,-0.05451,103
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D60-D90, 3 users left out",-0.34307,-1.27186,0.50905,103
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D30-D60, 5 users left out",-1.38866,-2.52123,-0.30656,101
+B,"net growth slows in aurora, less consistently in dune","aurora to D180: last window minus D60-D90, 5 users left out",0.17454,-0.44360,0.84373,101
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D30-D60, 0 users left out",-4.36983,-7.90971,-1.59976,737
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D60-D90, 0 users left out",-3.15711,-5.36862,-1.26222,737
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D30-D60, 1 users left out",-2.77964,-4.58849,-1.04646,736
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D60-D90, 1 users left out",-2.49746,-4.40719,-0.83275,736
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D30-D60, 3 users left out",-1.76217,-3.15510,-0.40040,734
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D60-D90, 3 users left out",-1.41876,-2.67986,-0.22369,734
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D30-D60, 5 users left out",-1.61506,-2.70355,-0.57197,732
+B,"net growth slows in aurora, less consistently in dune","dune to D150: last window minus D60-D90, 5 users left out",-1.32282,-2.22155,-0.44327,732
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D30-D60, 0 users left out",-2.46551,-6.21001,0.52931,677
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D60-D90, 0 users left out",-0.99228,-3.27980,1.08895,677
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D30-D60, 1 users left out",-0.65381,-2.37503,0.98370,676
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D60-D90, 1 users left out",-0.24004,-2.08698,1.47527,676
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D30-D60, 3 users left out",-0.53061,-1.86596,0.82135,674
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D60-D90, 3 users left out",0.10216,-1.13817,1.31830,674
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D30-D60, 5 users left out",-0.47997,-1.51161,0.61445,672
+B,"net growth slows in aurora, less consistently in dune","dune to D180: last window minus D60-D90, 5 users left out",-0.45623,-1.47969,0.58296,672
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D30-D60, 0 users left out",5.79991,-2.09753,19.46705,553
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D60-D90, 0 users left out",5.82243,-2.20314,19.37115,553
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D30-D60, 1 users left out",-1.00151,-2.56621,0.52430,552
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D60-D90, 1 users left out",-0.97895,-3.01412,0.76850,552
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D30-D60, 3 users left out",-0.98878,-2.16628,0.19133,550
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D60-D90, 3 users left out",-0.51146,-1.50329,0.45972,550
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D30-D60, 5 users left out",-1.04399,-1.86039,-0.25388,548
+B,"net growth slows in aurora, less consistently in dune","dune to D210: last window minus D60-D90, 5 users left out",-0.51409,-1.26279,0.25581,548
+B,typical size of change rises; perhaps only larger users remain,"all changers, log size, last minus first",0.44840,,,2940
+B,typical size of change rises; perhaps only larger users remain,same users changing in both windows,-0.05948,-0.24625,0.12973,319
+B,typical size of change rises; perhaps only larger users remain,first-window log size: changed in both minus changed only then,1.48936,,,654
+B,losses become rarer too,"gain share of changes, last minus first",-0.05394,-0.09878,-0.01211,2940
+B,share changing falls in every segment,aurora,-0.08974,-0.10684,-0.07179,1170
+B,share changing falls in every segment,borealis,-0.08487,-0.11070,-0.06089,542
+B,share changing falls in every segment,cobalt,-0.08554,-0.11405,-0.05703,491
+B,share changing falls in every segment,dune,-0.06513,-0.08820,-0.04206,737
+lead,growth after D60 in a fixed settled cohort,aurora D60-D150,5.72034,2.31987,9.42614,1170
+lead,growth after D60 in a fixed settled cohort,aurora D60-D120,10.47862,3.95049,18.65083,1635
+lead,growth after D60 in a fixed settled cohort,dune D60-D210,14.44519,2.29943,30.21099,553
+lead,growth after D60 in a fixed settled cohort,dune D60-D180,6.14500,1.25799,11.75739,677
+lead,growth after D60 in a fixed settled cohort,dune D60-D150,3.72784,0.41467,7.70732,737
+lead,lag,aurora: share of days in the 30 before D180 not yet recorded,0.19220,,,615
+lead,lag,borealis: share of days in the 30 before D150 not yet recorded,0.10552,,,1080
+lead,lag,cobalt: share of days in the 30 before D150 not yet recorded,0.05148,,,643
+lead,lag,dune: share of days in the 30 before D210 not yet recorded,0.02758,,,643

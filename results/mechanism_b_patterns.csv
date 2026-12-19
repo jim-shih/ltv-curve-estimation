@@ -1,0 +1,208 @@
+segment,early_cut,pattern,denominator,count,n,share,lo90,hi90
+all four,top 1%,"early ordinary, later beyond 1,000",not early high,13,4814,0.002700,0.001718,0.004241
+all four,top 1%,"early ordinary, later beyond 5,000",not early high,2,4814,0.000415,0.000137,0.001255
+all four,top 1%,"early high, later beyond 1,000",early high,28,61,0.459016,0.358040,0.563475
+all four,top 1%,"early high, later beyond 5,000",early high,4,61,0.065574,0.029775,0.138278
+all four,top 1%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",11,44,0.250000,0.159256,0.369713
+all four,top 1%,"early high, stays (same sign, at least half)",early high,53,61,0.868852,0.781871,0.924498
+all four,top 1%,"early high, shrinks (same sign, under half)",early high,3,61,0.049180,0.019822,0.116837
+all four,top 1%,"early high, reverses sign",early high,5,61,0.081967,0.040465,0.158983
+all four,top 1%,"early high, stays (same sign, at least half) (positive)",early high (positive),35,39,0.897436,0.790180,0.953118
+all four,top 1%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,39,0.000000,0.000000,0.064883
+all four,top 1%,"early high, reverses sign (positive)",early high (positive),4,39,0.102564,0.046882,0.209820
+all four,top 1%,"early high, stays (same sign, at least half) (negative)",early high (negative),18,22,0.818182,0.651014,0.915650
+all four,top 1%,"early high, shrinks (same sign, under half) (negative)",early high (negative),3,22,0.136364,0.055837,0.296548
+all four,top 1%,"early high, reverses sign (negative)",early high (negative),1,22,0.045455,0.010206,0.180275
+all four,top 1%,"high D7 value, no change by D30",everyone,18,4875,0.003692,0.002513,0.005423
+all four,top 1%,"high D7 value, no change by D30",high D7 value,18,67,0.268657,0.189842,0.365434
+all four,top 1%,of those: any change after D30,"high D7 value, no change by D30",1,18,0.055556,0.012492,0.214786
+all four,top 1%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,18,0.000000,-0.000000,0.130688
+aurora,top 1%,"early ordinary, later beyond 1,000",not early high,2,1612,0.001241,0.000411,0.003742
+aurora,top 1%,"early ordinary, later beyond 5,000",not early high,0,1612,0.000000,0.000000,0.001676
+aurora,top 1%,"early high, later beyond 1,000",early high,11,23,0.478261,0.318461,0.642637
+aurora,top 1%,"early high, later beyond 5,000",early high,2,23,0.086957,0.029203,0.231671
+aurora,top 1%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",6,18,0.333333,0.183312,0.526917
+aurora,top 1%,"early high, stays (same sign, at least half)",early high,20,23,0.869565,0.714674,0.946650
+aurora,top 1%,"early high, shrinks (same sign, under half)",early high,2,23,0.086957,0.029203,0.231671
+aurora,top 1%,"early high, reverses sign",early high,1,23,0.043478,0.009759,0.173312
+aurora,top 1%,"early high, stays (same sign, at least half) (positive)",early high (positive),16,16,1.000000,0.855339,1.000000
+aurora,top 1%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,16,0.000000,0.000000,0.144661
+aurora,top 1%,"early high, reverses sign (positive)",early high (positive),0,16,0.000000,0.000000,0.144661
+aurora,top 1%,"early high, stays (same sign, at least half) (negative)",early high (negative),4,7,0.571429,0.289458,0.813571
+aurora,top 1%,"early high, shrinks (same sign, under half) (negative)",early high (negative),2,7,0.285714,0.099557,0.591357
+aurora,top 1%,"early high, reverses sign (negative)",early high (negative),1,7,0.142857,0.032540,0.452316
+aurora,top 1%,"high D7 value, no change by D30",everyone,3,1635,0.001835,0.000733,0.004583
+aurora,top 1%,"high D7 value, no change by D30",high D7 value,3,25,0.120000,0.048988,0.265241
+aurora,top 1%,of those: any change after D30,"high D7 value, no change by D30",0,3,0.000000,0.000000,0.474240
+aurora,top 1%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,3,0.000000,0.000000,0.474240
+borealis,top 1%,"early ordinary, later beyond 1,000",not early high,7,1607,0.004356,0.002363,0.008015
+borealis,top 1%,"early ordinary, later beyond 5,000",not early high,1,1607,0.000622,0.000139,0.002785
+borealis,top 1%,"early high, later beyond 1,000",early high,6,21,0.285714,0.155598,0.464752
+borealis,top 1%,"early high, later beyond 5,000",early high,1,21,0.047619,0.010695,0.187821
+borealis,top 1%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",2,17,0.117647,0.039724,0.300579
+borealis,top 1%,"early high, stays (same sign, at least half)",early high,18,21,0.857143,0.691317,0.941433
+borealis,top 1%,"early high, shrinks (same sign, under half)",early high,1,21,0.047619,0.010695,0.187821
+borealis,top 1%,"early high, reverses sign",early high,2,21,0.095238,0.032031,0.250852
+borealis,top 1%,"early high, stays (same sign, at least half) (positive)",early high (positive),8,10,0.800000,0.540769,0.931448
+borealis,top 1%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,10,0.000000,0.000000,0.212972
+borealis,top 1%,"early high, reverses sign (positive)",early high (positive),2,10,0.200000,0.068552,0.459231
+borealis,top 1%,"early high, stays (same sign, at least half) (negative)",early high (negative),10,11,0.909091,0.677193,0.979453
+borealis,top 1%,"early high, shrinks (same sign, under half) (negative)",early high (negative),1,11,0.090909,0.020547,0.322807
+borealis,top 1%,"early high, reverses sign (negative)",early high (negative),0,11,0.000000,0.000000,0.197433
+borealis,top 1%,"high D7 value, no change by D30",everyone,4,1628,0.002457,0.001103,0.005462
+borealis,top 1%,"high D7 value, no change by D30",high D7 value,4,23,0.173913,0.080561,0.335918
+borealis,top 1%,of those: any change after D30,"high D7 value, no change by D30",1,4,0.250000,0.057901,0.643860
+borealis,top 1%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,4,0.000000,0.000000,0.403521
+cobalt,top 1%,"early ordinary, later beyond 1,000",not early high,2,799,0.002503,0.000829,0.007536
+cobalt,top 1%,"early ordinary, later beyond 5,000",not early high,1,799,0.001252,0.000279,0.005591
+cobalt,top 1%,"early high, later beyond 1,000",early high,5,9,0.555556,0.303458,0.781968
+cobalt,top 1%,"early high, later beyond 5,000",early high,1,9,0.111111,0.025189,0.376829
+cobalt,top 1%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",3,7,0.428571,0.186429,0.710542
+cobalt,top 1%,"early high, stays (same sign, at least half)",early high,7,9,0.777778,0.503618,0.923512
+cobalt,top 1%,"early high, shrinks (same sign, under half)",early high,0,9,0.000000,-0.000000,0.231165
+cobalt,top 1%,"early high, reverses sign",early high,2,9,0.222222,0.076488,0.496382
+cobalt,top 1%,"early high, stays (same sign, at least half) (positive)",early high (positive),6,8,0.750000,0.460128,0.913493
+cobalt,top 1%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,8,0.000000,0.000000,0.252757
+cobalt,top 1%,"early high, reverses sign (positive)",early high (positive),2,8,0.250000,0.086507,0.539872
+cobalt,top 1%,"early high, stays (same sign, at least half) (negative)",early high (negative),1,1,1.000000,0.269831,1.000000
+cobalt,top 1%,"early high, shrinks (same sign, under half) (negative)",early high (negative),0,1,0.000000,0.000000,0.730169
+cobalt,top 1%,"early high, reverses sign (negative)",early high (negative),0,1,0.000000,0.000000,0.730169
+cobalt,top 1%,"high D7 value, no change by D30",everyone,2,808,0.002475,0.000819,0.007452
+cobalt,top 1%,"high D7 value, no change by D30",high D7 value,2,9,0.222222,0.076488,0.496382
+cobalt,top 1%,of those: any change after D30,"high D7 value, no change by D30",0,2,0.000000,0.000000,0.575013
+cobalt,top 1%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,2,0.000000,0.000000,0.575013
+dune,top 1%,"early ordinary, later beyond 1,000",not early high,2,796,0.002513,0.000832,0.007564
+dune,top 1%,"early ordinary, later beyond 5,000",not early high,0,796,0.000000,-0.000000,0.003388
+dune,top 1%,"early high, later beyond 1,000",early high,6,8,0.750000,0.460128,0.913493
+dune,top 1%,"early high, later beyond 5,000",early high,0,8,0.000000,0.000000,0.252757
+dune,top 1%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",0,2,0.000000,0.000000,0.575013
+dune,top 1%,"early high, stays (same sign, at least half)",early high,8,8,1.000000,0.747243,1.000000
+dune,top 1%,"early high, shrinks (same sign, under half)",early high,0,8,0.000000,0.000000,0.252757
+dune,top 1%,"early high, reverses sign",early high,0,8,0.000000,0.000000,0.252757
+dune,top 1%,"early high, stays (same sign, at least half) (positive)",early high (positive),5,5,1.000000,0.648843,1.000000
+dune,top 1%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,5,0.000000,0.000000,0.351157
+dune,top 1%,"early high, reverses sign (positive)",early high (positive),0,5,0.000000,0.000000,0.351157
+dune,top 1%,"early high, stays (same sign, at least half) (negative)",early high (negative),3,3,1.000000,0.525760,1.000000
+dune,top 1%,"early high, shrinks (same sign, under half) (negative)",early high (negative),0,3,0.000000,0.000000,0.474240
+dune,top 1%,"early high, reverses sign (negative)",early high (negative),0,3,0.000000,0.000000,0.474240
+dune,top 1%,"high D7 value, no change by D30",everyone,9,804,0.011194,0.006524,0.019144
+dune,top 1%,"high D7 value, no change by D30",high D7 value,9,10,0.900000,0.652255,0.977368
+dune,top 1%,of those: any change after D30,"high D7 value, no change by D30",0,9,0.000000,-0.000000,0.231165
+dune,top 1%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,9,0.000000,-0.000000,0.231165
+all four,top 5%,"early ordinary, later beyond 1,000",not early high,7,4576,0.001530,0.000830,0.002819
+all four,top 5%,"early ordinary, later beyond 5,000",not early high,2,4576,0.000437,0.000145,0.001320
+all four,top 5%,"early high, later beyond 1,000",early high,34,299,0.113712,0.086913,0.147441
+all four,top 5%,"early high, later beyond 5,000",early high,4,299,0.013378,0.006019,0.029466
+all four,top 5%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",17,282,0.060284,0.040885,0.088041
+all four,top 5%,"early high, stays (same sign, at least half)",early high,249,299,0.832776,0.794324,0.865259
+all four,top 5%,"early high, shrinks (same sign, under half)",early high,15,299,0.050167,0.033139,0.075265
+all four,top 5%,"early high, reverses sign",early high,35,299,0.117057,0.089852,0.151131
+all four,top 5%,"early high, stays (same sign, at least half) (positive)",early high (positive),167,188,0.888298,0.844863,0.920713
+all four,top 5%,"early high, shrinks (same sign, under half) (positive)",early high (positive),2,188,0.010638,0.003526,0.031638
+all four,top 5%,"early high, reverses sign (positive)",early high (positive),19,188,0.101064,0.070377,0.143072
+all four,top 5%,"early high, stays (same sign, at least half) (negative)",early high (negative),82,111,0.738739,0.665046,0.801068
+all four,top 5%,"early high, shrinks (same sign, under half) (negative)",early high (negative),13,111,0.117117,0.075793,0.176665
+all four,top 5%,"early high, reverses sign (negative)",early high (negative),16,111,0.144144,0.097771,0.207455
+all four,top 5%,"high D7 value, no change by D30",everyone,87,4875,0.017846,0.014984,0.021243
+all four,top 5%,"high D7 value, no change by D30",high D7 value,87,289,0.301038,0.258665,0.347103
+all four,top 5%,of those: any change after D30,"high D7 value, no change by D30",12,87,0.137931,0.087975,0.209731
+all four,top 5%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,87,0.000000,-0.000000,0.030165
+aurora,top 5%,"early ordinary, later beyond 1,000",not early high,2,1532,0.001305,0.000432,0.003938
+aurora,top 5%,"early ordinary, later beyond 5,000",not early high,0,1532,0.000000,0.000000,0.001763
+aurora,top 5%,"early high, later beyond 1,000",early high,11,103,0.106796,0.066431,0.167293
+aurora,top 5%,"early high, later beyond 5,000",early high,2,103,0.019417,0.006446,0.056994
+aurora,top 5%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",6,98,0.061224,0.031985,0.114044
+aurora,top 5%,"early high, stays (same sign, at least half)",early high,87,103,0.844660,0.777213,0.894461
+aurora,top 5%,"early high, shrinks (same sign, under half)",early high,6,103,0.058252,0.030417,0.108705
+aurora,top 5%,"early high, reverses sign",early high,10,103,0.097087,0.058920,0.155883
+aurora,top 5%,"early high, stays (same sign, at least half) (positive)",early high (positive),57,64,0.890625,0.809950,0.939607
+aurora,top 5%,"early high, shrinks (same sign, under half) (positive)",early high (positive),1,64,0.015625,0.003493,0.067056
+aurora,top 5%,"early high, reverses sign (positive)",early high (positive),6,64,0.093750,0.049253,0.171207
+aurora,top 5%,"early high, stays (same sign, at least half) (negative)",early high (negative),30,39,0.769231,0.643029,0.860495
+aurora,top 5%,"early high, shrinks (same sign, under half) (negative)",early high (negative),5,39,0.128205,0.063819,0.240837
+aurora,top 5%,"early high, reverses sign (negative)",early high (negative),4,39,0.102564,0.046882,0.209820
+aurora,top 5%,"high D7 value, no change by D30",everyone,20,1635,0.012232,0.008498,0.017579
+aurora,top 5%,"high D7 value, no change by D30",high D7 value,20,99,0.202020,0.143979,0.275918
+aurora,top 5%,of those: any change after D30,"high D7 value, no change by D30",4,20,0.200000,0.093112,0.378394
+aurora,top 5%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,20,0.000000,0.000000,0.119177
+borealis,top 5%,"early ordinary, later beyond 1,000",not early high,3,1516,0.001979,0.000791,0.004941
+borealis,top 5%,"early ordinary, later beyond 5,000",not early high,1,1516,0.000660,0.000147,0.002952
+borealis,top 5%,"early high, later beyond 1,000",early high,10,112,0.089286,0.054118,0.143832
+borealis,top 5%,"early high, later beyond 5,000",early high,1,112,0.008929,0.001994,0.039033
+borealis,top 5%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",6,108,0.055556,0.028995,0.103843
+borealis,top 5%,"early high, stays (same sign, at least half)",early high,87,112,0.776786,0.705967,0.834545
+borealis,top 5%,"early high, shrinks (same sign, under half)",early high,7,112,0.062500,0.034236,0.111406
+borealis,top 5%,"early high, reverses sign",early high,18,112,0.160714,0.111743,0.225693
+borealis,top 5%,"early high, stays (same sign, at least half) (positive)",early high (positive),53,61,0.868852,0.781871,0.924498
+borealis,top 5%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,61,0.000000,-0.000000,0.042477
+borealis,top 5%,"early high, reverses sign (positive)",early high (positive),8,61,0.131148,0.075502,0.218129
+borealis,top 5%,"early high, stays (same sign, at least half) (negative)",early high (negative),34,51,0.666667,0.552121,0.764417
+borealis,top 5%,"early high, shrinks (same sign, under half) (negative)",early high (negative),7,51,0.137255,0.076156,0.234908
+borealis,top 5%,"early high, reverses sign (negative)",early high (negative),10,51,0.196078,0.120966,0.301818
+borealis,top 5%,"high D7 value, no change by D30",everyone,26,1628,0.015971,0.011604,0.021943
+borealis,top 5%,"high D7 value, no change by D30",high D7 value,26,106,0.245283,0.183445,0.319803
+borealis,top 5%,of those: any change after D30,"high D7 value, no change by D30",2,26,0.076923,0.025788,0.207822
+borealis,top 5%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,26,0.000000,-0.000000,0.094267
+cobalt,top 5%,"early ordinary, later beyond 1,000",not early high,2,766,0.002611,0.000864,0.007859
+cobalt,top 5%,"early ordinary, later beyond 5,000",not early high,1,766,0.001305,0.000291,0.005831
+cobalt,top 5%,"early high, later beyond 1,000",early high,5,42,0.119048,0.059162,0.225051
+cobalt,top 5%,"early high, later beyond 5,000",early high,1,42,0.023810,0.005329,0.099937
+cobalt,top 5%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",3,40,0.075000,0.030368,0.173491
+cobalt,top 5%,"early high, stays (same sign, at least half)",early high,36,42,0.857143,0.746761,0.924289
+cobalt,top 5%,"early high, shrinks (same sign, under half)",early high,1,42,0.023810,0.005329,0.099937
+cobalt,top 5%,"early high, reverses sign",early high,5,42,0.119048,0.059162,0.225051
+cobalt,top 5%,"early high, stays (same sign, at least half) (positive)",early high (positive),24,29,0.827586,0.685787,0.913468
+cobalt,top 5%,"early high, shrinks (same sign, under half) (positive)",early high (positive),0,29,0.000000,0.000000,0.085347
+cobalt,top 5%,"early high, reverses sign (positive)",early high (positive),5,29,0.172414,0.086532,0.314213
+cobalt,top 5%,"early high, stays (same sign, at least half) (negative)",early high (negative),12,13,0.923077,0.717719,0.982650
+cobalt,top 5%,"early high, shrinks (same sign, under half) (negative)",early high (negative),1,13,0.076923,0.017350,0.282281
+cobalt,top 5%,"early high, reverses sign (negative)",early high (negative),0,13,0.000000,-0.000000,0.172292
+cobalt,top 5%,"high D7 value, no change by D30",everyone,10,808,0.012376,0.007412,0.020595
+cobalt,top 5%,"high D7 value, no change by D30",high D7 value,10,42,0.238095,0.147968,0.359928
+cobalt,top 5%,of those: any change after D30,"high D7 value, no change by D30",0,10,0.000000,0.000000,0.212972
+cobalt,top 5%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,10,0.000000,0.000000,0.212972
+dune,top 5%,"early ordinary, later beyond 1,000",not early high,0,762,0.000000,0.000000,0.003539
+dune,top 5%,"early ordinary, later beyond 5,000",not early high,0,762,0.000000,0.000000,0.003539
+dune,top 5%,"early high, later beyond 1,000",early high,8,42,0.190476,0.110802,0.307620
+dune,top 5%,"early high, later beyond 5,000",early high,0,42,0.000000,-0.000000,0.060529
+dune,top 5%,"early high, first beyond 1,000 after D30","early high, never beyond 1,000 by D30",2,36,0.055556,0.018556,0.154699
+dune,top 5%,"early high, stays (same sign, at least half)",early high,39,42,0.928571,0.834164,0.971097
+dune,top 5%,"early high, shrinks (same sign, under half)",early high,1,42,0.023810,0.005329,0.099937
+dune,top 5%,"early high, reverses sign",early high,2,42,0.047619,0.015884,0.134119
+dune,top 5%,"early high, stays (same sign, at least half) (positive)",early high (positive),33,34,0.970588,0.878380,0.993412
+dune,top 5%,"early high, shrinks (same sign, under half) (positive)",early high (positive),1,34,0.029412,0.006588,0.121620
+dune,top 5%,"early high, reverses sign (positive)",early high (positive),0,34,0.000000,0.000000,0.073722
+dune,top 5%,"early high, stays (same sign, at least half) (negative)",early high (negative),6,8,0.750000,0.460128,0.913493
+dune,top 5%,"early high, shrinks (same sign, under half) (negative)",early high (negative),0,8,0.000000,0.000000,0.252757
+dune,top 5%,"early high, reverses sign (negative)",early high (negative),2,8,0.250000,0.086507,0.539872
+dune,top 5%,"high D7 value, no change by D30",everyone,31,804,0.038557,0.028847,0.051363
+dune,top 5%,"high D7 value, no change by D30",high D7 value,31,42,0.738095,0.614557,0.832810
+dune,top 5%,of those: any change after D30,"high D7 value, no change by D30",6,31,0.193548,0.103537,0.332766
+dune,top 5%,"of those: later moved 1,000 or more","high D7 value, no change by D30",0,31,0.000000,0.000000,0.080283
+all four,none,one interval holds 80% of later movement,two or more later changes,125,909,0.137514,0.119796,0.157383
+all four,none,one interval holds 80% of later movement,"later moved 1,000 or more",4,37,0.108108,0.049467,0.220166
+aurora,none,one interval holds 80% of later movement,two or more later changes,35,307,0.114007,0.087480,0.147278
+aurora,none,one interval holds 80% of later movement,"later moved 1,000 or more",0,12,0.000000,0.000000,0.184008
+borealis,none,one interval holds 80% of later movement,two or more later changes,42,298,0.140940,0.111005,0.177337
+borealis,none,one interval holds 80% of later movement,"later moved 1,000 or more",2,16,0.125000,0.042262,0.316233
+cobalt,none,one interval holds 80% of later movement,two or more later changes,23,189,0.121693,0.087826,0.166241
+cobalt,none,one interval holds 80% of later movement,"later moved 1,000 or more",2,7,0.285714,0.099557,0.591357
+dune,none,one interval holds 80% of later movement,two or more later changes,25,115,0.217391,0.161012,0.286765
+dune,none,one interval holds 80% of later movement,"later moved 1,000 or more",0,2,0.000000,0.000000,0.575013
+all four,none,one interval holds 90% of later movement,two or more later changes,76,909,0.083608,0.069714,0.099975
+all four,none,one interval holds 90% of later movement,"later moved 1,000 or more",3,37,0.081081,0.032866,0.186396
+aurora,none,one interval holds 90% of later movement,two or more later changes,18,307,0.058632,0.040192,0.084785
+aurora,none,one interval holds 90% of later movement,"later moved 1,000 or more",0,12,0.000000,0.000000,0.184008
+borealis,none,one interval holds 90% of later movement,two or more later changes,24,298,0.080537,0.058223,0.110400
+borealis,none,one interval holds 90% of later movement,"later moved 1,000 or more",2,16,0.125000,0.042262,0.316233
+cobalt,none,one interval holds 90% of later movement,two or more later changes,13,189,0.068783,0.044191,0.105548
+cobalt,none,one interval holds 90% of later movement,"later moved 1,000 or more",1,7,0.142857,0.032540,0.452316
+dune,none,one interval holds 90% of later movement,two or more later changes,21,115,0.182609,0.130874,0.248937
+dune,none,one interval holds 90% of later movement,"later moved 1,000 or more",0,2,0.000000,0.000000,0.575013
+all four,none,"any change of 1,000 or more, D7-D120",everyone,20,4875,0.004103,0.002847,0.005908
+all four,none,two or more such changes,at least one such change,6,20,0.300000,0.163850,0.483820
+all four,none,such changes in both directions,two or more such changes,4,6,0.666667,0.346991,0.882735
+all four,none,such a change after D30,had one by D30,5,7,0.714286,0.408643,0.900443
+all four,none,such a change after D30,none by D30,13,4868,0.002671,0.001699,0.004194
+all four,none,such a change after D30,no change at all by D30,0,3111,0.000000,0.000000,0.000869
+all four,none,next such change has the opposite sign (independent signs give 0.50),consecutive pairs of such changes,8,19,0.421053,0.256291,0.605499

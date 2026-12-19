@@ -20,6 +20,10 @@ check-data:
 lab: setup
     uv run jupyter lab
 
-# Execute the notebook top to bottom, in place (created after protocol approval)
+# Execute the exploratory notebook in place (about 20 seconds)
+explore: setup check-data
+    uv run jupyter nbconvert --to notebook --execute --inplace notebooks/exploration.ipynb
+
+# Execute the final notebook top to bottom, in place (created after the research review)
 run: setup check-data
     uv run jupyter nbconvert --to notebook --execute --inplace {{notebook}}

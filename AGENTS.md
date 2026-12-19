@@ -7,11 +7,13 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - `just setup`: sync the locked environment. Use `uv` only (`uv add`, `uv run`).
 - `just check-data`: verify data checksums.
 - `just lab`: JupyterLab.
-- `just run`: execute the notebook from a clean kernel.
+- `just explore`: execute `notebooks/exploration.ipynb` from a clean kernel.
+- `just run`: execute the final notebook (not created yet).
 
 ## Data
 - `data/` is read-only. Use only the supplied data.
 - A user contributes to Dn only if `days_observed >= n`. Later columns hold carried-forward or partial values; never read them as outcomes.
+- Recorded values stop about 13 days before the snapshot. For any age-based analysis use *settled* users: `days_observed >= n + 13`. Backtests must apply the same lag.
 - Negative VTD is valid. Never drop an extreme user silently.
 - In the A/B file, `observed` does not mean supported: also check `ftd_count >= 500`. All A/B values are already smoothed.
 - `extrapolated` A/B cells are model output. Never use them as evidence or as backtest truth.
@@ -24,7 +26,12 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - Change a threshold or method only through the amendment log in `PROTOCOL.md`, with the reason.
 - Prefer the simpler method when evidence does not separate the candidates. A blank is a valid answer.
 
+## Research code
+- `research/common.py` holds shared loading and eligibility rules. `ws1_`, `ws2_` and `ws3_` files belong to the three workstreams.
+- `note.md` is the combined record. Where it differs from a `research/ws*_findings.md` file, `note.md` is correct.
+
 ## Deliverables
+- Exploration: `notebooks/exploration.ipynb`.
 - Notebook: `notebooks/market_c_ltv.ipynb`. Fix random seeds; it must pass `just run`.
 - Summary: `docs/SUMMARY.md`, at most two pages.
 - AI record: `docs/AI_PROMPTS.md`. Log each prompt, how its output was checked, and what was corrected.

@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: exploratory research approved 2026-12-19, with revisions.** The forecasting model is not selected or fitted. Work stops at the research review checkpoint.
+**Status: exploration complete 2026-12-19, waiting at the research review checkpoint.** No forecasting model is selected or fitted. Section 9 lists proposed changes that are not yet in force.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -33,13 +33,13 @@
 | aurora D120 | 2,016 | 31.90 | 22.23 |
 | dune D180 | 700 | 34.76 | 30.16 |
 
-**Immature columns.** They hold carried-forward values, and from D90 some hold partial accrual.
+**Value lag.** Recorded values stop about 13 days before the snapshot that `days_observed` counts to. No user's value changes within 13 days of a horizon (0 of 13,150 user-intervals). This explains both the carried-forward and the partial values in immature columns. *Settled* users have `days_observed >= n + 13`. Counting only them, aurora D180 falls from 615 to 106 and cobalt D150 from 643 to 491.
 
 **Production rule.** Maximum-so-far on supported points, ordinary least squares on horizon days, floor at zero, then maximum-so-far again. Applied to the supplied A/B curves, this reproduces all 25 extrapolated cells within 0.01. Whether the first smoothing step was maximum-so-far or isotonic regression cannot be recovered.
 
 **A and B disagree on shape.** D180/D30 is 3.3 vs 7.4 for aurora, 2.1 vs 3.0 for dune, 3.1 vs 6.2 for ember and 2.8 vs 4.3 for iris. B is steeper in all four.
 
-**Cohorts may differ.** At D7, median VTD for users observed 90+ days vs fewer is 4.57 vs 2.40 (aurora), 3.73 vs 2.34 (borealis) and 4.39 vs 2.40 (cobalt). Not yet formally tested.
+**Cohorts differ.** Among settled users at the same age, older vs newer users active between D30 and D60: aurora 23.6% vs 15.8%, borealis 20.7% vs 13.4%, dune 10.6% vs 22.9%. Cobalt shows no difference. The D7 medians first quoted here were distorted by the value lag.
 
 ## 2. Data-generating process (working assumption)
 
@@ -56,6 +56,16 @@ V_i(n) is a user's net cumulative value: many users with small, early-settling v
 | H5 | Segment shape transfers across markets | log(θ_C(n)/θ_R(n)) is constant in n | Scale reference to Market C | Ratio trends with n, or a mismatched segment's shape predicts as well |
 
 H5 counts as *supported* only if the interval for the ratio's drift across the overlap lies within ±25%. Merely failing to detect drift leaves it undecided.
+
+**Status after exploration**
+
+| | Status | Key evidence |
+|---|---|---|
+| H1 | Established | 16 of 43 eligible cells are fragile; 3 or fewer users can move 41 of them by 25% |
+| H2 | Not falsified; weak test | Every increment starting at D90 or later has an interval including zero |
+| H3 | Rejected for activity and typical value in some segments; undecided for the raw mean | Tails swamp any test of the raw mean |
+| H4 | Contradicted in dune; undecided elsewhere | Dune's daily growth falls by 0.11 (0.03 to 0.21), and still falls without its top user |
+| H5 | Not testable in Market C | Needs log-drift precision near 0.075; the best segment has 0.29 |
 
 ## 4. Candidate methods
 
@@ -124,6 +134,45 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 4. Recommended table, intervals, charts.
 5. Summary and AI prompt record.
 
+## 9. Proposed changes awaiting review
+
+**Candidate model families**, in the order they would be considered
+
+| | Family | Role | Would be rejected if |
+|---|---|---|---|
+| 1 | Raw mean of settled users | Reference inside the supported range | The data owner refutes the lag |
+| 2 | Sum of paired increments | Check for changing cohorts | Later increments also differ by cohort |
+| 3 | Slowing growth: active share × value per active user | Extrapolation scenario | Daily growth proves constant, or backtest errors are one-sided |
+| 4 | Straight line (production) | Incumbent scenario | Backtest shows systematic overshoot |
+| 5 | Held flat | Lower-growth scenario | Backtest shows systematic undershoot |
+| 6 | Market A and B curves | Labelled scenarios only | Not testable in Market C |
+| 7 | Winsorised mean | Sensitivity only | Already fails when gains dominate |
+
+Dropped: weighting for maturity (identical to the mature mean), chain-ladder ratios (fail near zero or below) and purchase-based lifetime value models (need transactions or non-negative values).
+
+**Falsification tests for the next phase**
+
+| | Test | Decides |
+|---|---|---|
+| T1 | Ask the data owner for the two extract dates | Whether the 13-day correction stands |
+| T2 | Pseudo-snapshots with the 13-day lag applied | Which families have large one-sided errors |
+| T3 | Truncated A/B curves: straight line vs slowing vs flat | Growth shape to D360, with smoothing caveats |
+| T4 | Paired later increments, older vs newer cohorts | Whether family 2 is also biased |
+| T5 | Equal daily growth over longer windows (dune to D210) | H4 |
+| T6 | Rerun the whole method without each top user | Whether a recommendation rests on one person |
+
+**Rule changes**
+
+| Current rule | Proposed | Reason |
+|---|---|---|
+| Values from all count-eligible users | Keep the official count, but take values from settled users and require 500 of them | Some eligible values are incomplete. The assignment says *only when* `days_observed >= n`, so a stricter subset complies |
+| Fragile: one user moves the mean over 25% | Fragile: one user holds over 25% of variance, or the sign flips | Current gate depends on how near zero the mean is. Flags 32 of 43 cells instead of 16. Cutoff chosen after seeing the data |
+| M3/M4 adoption route | Close it; A and B are scenarios only | H5 can't be tested |
+| Better in 3 of 4 segments | Reject methods with large one-sided errors; otherwise keep the simplest | An equally good challenger passes 31% of the time |
+| Median absolute error | Squared error, reported per segment with truth noise | Absolute error can misrank methods when truth is noisy and skewed |
+| Blank if interval wider than twice the estimate | Maximum width in currency units, set by the business | Current rule blanks precise values near zero |
+| Monotonic constraint (suspended) | Do not enforce | Adds 6 to 21 VTD at the last horizon if the truth is flat |
+
 ## Amendment log
 
 | Date | Change | Reason |
@@ -134,3 +183,7 @@ M3 uses an additive version (Market C level + reference increment) if the Market
 | 2026-12-19 | D3: monotonic constraint suspended | Reviewer: assumptions and bias not yet investigated |
 | 2026-12-19 | D4: blanks confirmed | Reviewer |
 | 2026-12-19 | Exploratory phase added, with three workstreams and a review checkpoint | Reviewer |
+| 2026-12-19 | Section 1: "carried forward, partial from D90" replaced by the 13-day value lag | Found by two agents separately; confirmed from the raw file |
+| 2026-12-19 | Section 1: D7 cohort medians replaced by settled-user activity | The medians were distorted by the lag; cobalt's difference disappears |
+| 2026-12-19 | Section 3: hypothesis statuses added | Exploration results |
+| 2026-12-19 | Section 9 added: proposals only, sections 4-6 unchanged | Needs reviewer approval |

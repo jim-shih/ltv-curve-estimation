@@ -79,3 +79,19 @@ All ran once, on the frozen harness. Numbers come from `results/`.
 - The main limits are tail noise, time observed and missing records. Another growth shape fixes none of them.
 - Every further candidate would be chosen after seeing these results, which would spend the backtest's remaining credibility.
 - No separate literature agent was used: workstream 3 had already covered the methods, and no new question arose.
+
+---
+
+# Decision review (post hoc)
+
+Registered before running. These three are the only extra experiments allowed. None can change the frozen adoption result; they inform conditional recommendations only.
+
+| | X1: anchored reference growth | X2: ember and fjord | X3: what the 13-day lag does to official values |
+|---|---|---|---|
+| **Decision** | May A/B growth support horizons after a segment's last supported value? | Recommend a value, show another market's curve, or leave blank? | Should official means be the headline, including aurora D180 and cobalt D150? |
+| **Evidence for** | A is supported to D240 for aurora and D270 for borealis; A and B to D360 for dune | A and B reach D360 for ember, B for fjord | The assignment defines maturity as `days_observed >= n` |
+| **Evidence against** | A and B disagree; segment transfer is unproven | Market C has under 500 users at every horizon | Some official values are cut off up to 13 days early |
+| **Method** | On the existing 37 backtest cells, add A's, B's or their average growth from base to horizon, in VTD and proportionally. Compare with flat, log and linear on the same cells | Compare official Market C means with A and B at each horizon with at least 100 users | Bound the missing growth: share of cut-off users × at most 13 days × daily growth. Separate it from the effect of who is included |
+| **Assumes** | Growth after the base is similar across markets | Segment levels are comparable across markets | Growth within an interval is roughly even |
+| **Falsified if** | RMSE is not below flat's in a segment, or the result reverses without user_04812 | The 90% interval for C minus reference excludes zero, or is wider than the reference level (then uninformative) | Missing growth exceeds a quarter of the cell's standard error |
+| **Could change** | Conditional recommendations for aurora, borealis and dune | 34 cells | Headline for 43 cells; class of two |

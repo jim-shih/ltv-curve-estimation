@@ -122,16 +122,18 @@ Only net value over time is supplied. Deposits, sessions, true retention and zer
 
 ## What is recommended
 
+> Superseded by the decision review at the end of this file, which uses the assignment's maturity rule.
+
 | Region | Cells | Use | Why it makes sense |
 |---|---|---|---|
-| Observed | 41 | Raw mean of settled users | It is the estimand itself, with no growth assumption |
+| Observed | 41 | Raw mean of settled users | It needs no growth assumption, though it covers older cohorts only |
 | Scenario, four main segments | 14 | Flat, slowing and straight-line growth, side by side | Each is a stated "if"; none was validated |
 | Scenario, ember and fjord | 34 | Market A or B's curve, labelled as another market | No supported Market C value exists |
 | Unsupported | 47 | Blank | Grove and harbor everywhere; aurora from D270, borealis from D300, cobalt from D210 |
 
-**Improvement over baseline.** Average error against production falls from 22.0 to -0.5 (flat) or 1.1 (log), and RMSE from 28.2 to 11.2 or 13.8. No growth model improves on flat with any confidence.
+**Improvement over baseline.** Average error against production falls from 22.0 to -0.5 (flat) or 1.1 (log), and RMSE from 28.2 to 11.2 or 13.8. No growth model improves on flat with any confidence. Flat's small average hides errors that offset: -6.2 in aurora, +11.8 in cobalt.
 
-## Uncertainty by source, in VTD at the last observed horizon
+## Uncertainty by source, in VTD at the last settled horizon
 
 | Segment | Estimate | Sampling (90% half-width) | One user | Mature vs paired cohorts | Growth model, 60 days on | A vs B, 60 days on |
 |---|---|---|---|---|---|---|
@@ -169,3 +171,74 @@ Sources overlap, so they must not be added. Borealis is observed but too uncerta
 |---|---|---|---|
 | Independent validator | Is the backtest right? | Rebuilt it from the spec, then tested the test suite with deliberate faults | All 222 errors matched; five defects fixed |
 | Red-team | Can the conclusions be broken? | Simulated markets from real tails, user removal, alternative intervals | Decision survived; six claims corrected |
+
+---
+
+# Decision review
+
+2026-12-19. Values: `results/recommendation.csv`. Charts and the full table: `notebooks/decision_review.ipynb`. Draft, awaiting review.
+
+## In plain words
+
+**What changed.** We had been stricter than the assignment about who counts. One user with a loss of 29,014 was three days short of our stricter rule, so cobalt's D150 value read 6.6 instead of -37.8. Nobody decided to remove that person; the rule did it quietly. The assignment's rule now leads everywhere.
+
+**What the data supports.** Think of judging a restaurant by its average bill. With 500 diners you usually get a fair idea, unless one of them ordered for a thousand. In six cells one user decides whether the average is above or below zero. We report those averages but don't plan on them.
+
+**Why slowing growth.** Aurora and dune have kept growing, a little less each day. Continuing that pattern is the smallest step beyond the data. It is an assumption, not a proven law.
+
+**What other markets can tell us.** They can show that growth continues in aurora and dune. They can't say how much, because A and B disagree: for aurora D210, A implies 36 and B implies 57.
+
+**Why not a cleverer model.** The doubt sits in the starting level, not the curve. Dune's starting range is about 49 wide; the choice between slowing and no growth moves D360 by 4.4.
+
+## Decision matrix
+
+| Segment | From Market C directly | Support ends | Use of A and B | Beyond support | Main risk |
+|---|---|---|---|---|---|
+| aurora | Usable D7-D180 | D180 (615 users) | A supports modest growth to D240; B overshoots | Conditional: D210 32.0 (17 to 50), D240 33.1 (17 to 57). Range only at D270, blank after | If B's path is right, D210 is 57 |
+| borealis | Usable D7-D50. D60-D150 reported only | D150 (1,080) | A supported to D270, but the starting level is unknown | Ranges D180-D270, blank after | One user moves D150 from 22.4 to -3.7 |
+| cobalt | Usable D7-D90. D120-D150 reported only | D150 (643) | A stops at D60: no help | Ranges D180-D210, blank after | One user moves D150 from 7.3 to -37.8 |
+| dune | Usable D7-D210 | D210 (643) | A and B reach D360; A is close to Market C's own oldest users | Conditional: D240 43.6 to D360 47.0 (20 to 74) | Wide starting range; D360 is 150 days out, past the tested 120 |
+| ember | Conditional D7-D60, its own mean of 380-393 users | Never reaches 500 | Can't be tested; Market C falls below zero at D90 while A and B rise | Ranges D90-D360 | Using A or B could overstate value |
+| fjord | Too noisy: one user moves D60 from 8.6 to 30.1 | Never reaches 500 | B only, and can't be tested | Ranges D7-D330, D360 blank | B doubles from D330 to D360 |
+| grove | 71 users | Never | A never exceeds 113 users | Blank | Any value would rest on too few users |
+| harbor | 19 users | Never | B supported to D270, with no link to Market C's level | Blank | Same |
+
+**Totals:** 37 usable, 6 reported only, 14 conditional, 33 ranges, 46 blank.
+
+## Assumptions each value needs
+
+- **Observed:** older users represent newer ones. Activity already differs between cohorts in aurora, borealis and dune.
+- **Conditional, aurora and dune:** growth keeps slowing with the logarithm of age. This shape failed the frozen rules overall.
+- **Conditional, ember:** 380-393 users are enough to plan with, despite the 500 rule.
+
+## Departures from the production method
+
+| Rule | Effect at the last supported horizon or D360 | Decision |
+|---|---|---|
+| Curve never falls | Lifts cobalt D150 from -37.8 to 14.1 and borealis from -3.7 to 4.5 | Not used: it hides losses |
+| Straight line | Aurora D360 74.4, dune 58.1 | Not used: it overshot in backtests |
+| Never below zero | No effect once the curve can't fall | Not used: negative value is real |
+
+The production curve is kept in the table as a baseline.
+
+## Compliance checklist
+
+| Requirement | Status |
+|---|---|
+| 1. Observed VTD and user count, `days_observed >= n` | Met for all 136 cells; 10 have no mature users, so no mean |
+| 2. Support and sparsity | Met: 43 cells reach 500 |
+| 3. Evidence from A and B | Met: only observed cells with 500+ users are used |
+| 4. How each value is produced | Met as a draft |
+| 5. Extremes quantified, none removed | Met |
+| 6. Uncertainty and limits | Met |
+| Notebook | Research notebooks done; the final one is not started |
+| Written summary | Not started |
+| AI prompt record | Met to date |
+
+## Decisions for a person
+
+1. Use ember's D7-D60 values although it has fewer than 500 users?
+2. Accept conditional values for aurora and dune, or stop at the observed range?
+3. Is dune D360 acceptable, 150 days past support?
+4. What error can the business accept?
+5. Can the data owner explain the 13-day lag and confirm the extreme users?

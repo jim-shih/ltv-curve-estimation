@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: model research complete 2026-12-19, waiting at the model review checkpoint.** No growth model was adopted. Section 10 is in force. Where sections 4-6 differ from it, section 10 applies.
+**Status: decision review complete 2026-12-19, waiting at the recommendation review checkpoint.** No growth model was adopted. Section 11 sets recommendations; section 10 still governs validation. Where sections differ, the later one applies.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -209,6 +209,21 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 | Conditional scenario | A supported base with a lead no longer than tested in that segment (aurora 100 days, borealis 110, cobalt 70, dune 120) or a supported A/B cell at that horizon; or no base, a supported A/B cell and at least 100 settled users at D30 |
 | Unsupported | Everything else |
 
+## 11. Recommendation rules (post hoc, 2026-12-19)
+
+These were written after seeing the results. They decide what is useful for planning and do not change any validation result.
+
+| Status | Rule |
+|---|---|
+| Observed, usable | 500 users with `days_observed >= n`, and the mean keeps its sign without its most influential user |
+| Observed, not usable for planning | 500 users, but one user sets the sign. Official value reported |
+| Conditional value | (a) Aurora and dune: official last mean plus log growth, where a supported Market A cell exists and the lead was tested or 100 of Market C's own users reach the horizon. (b) A segment under 500 users: its own mean, if 100 users and 95% of the segment are mature and no user sets the sign |
+| Scenario only | Some evidence, but the level or growth can't be settled. Range shown, no single value |
+| Unavailable | None of the above. Reason stated |
+
+- The 13-day settled rule is a sensitivity. It stays inside the backtests, which were frozen with it.
+- Conditional and scenario ranges are not calibrated intervals.
+
 ## Amendment log
 
 | Date | Change | Reason |
@@ -227,3 +242,6 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 | 2026-12-19 | Section 10: adoption rate corrected from 13-87% to 10-80% | Independent validator: the first figure skipped one rule |
 | 2026-12-19 | Section 10: scenario leads capped per segment, after results were seen | Validator and red-team. Stricter than the frozen rule; moves three cells to unsupported |
 | 2026-12-19 | "Falsified" replaced by "rejected by the bias test" for interval-based results | Red-team: the test rejects correct models too often |
+| 2026-12-19 | Section 11 added. Official means replace settled means as the headline; aurora D180 and cobalt D150 become observed | Reviewer; audit and X3. The settled rule was excluding an extreme user without saying so |
+| 2026-12-19 | Statistical validation separated from practical use | Reviewer |
+| 2026-12-19 | One user setting the sign replaces the 25% variance share as the planning rule | The share flags 32 of 43 official cells and separates nothing. Chosen after seeing the data |

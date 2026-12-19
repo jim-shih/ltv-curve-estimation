@@ -389,3 +389,226 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 **Corrected**
 - The word "falsified", the claim that Market A slows while Market B is straight, and the ranking of flat over log.
 - The published adoption rate, the scenario lead limit and the gaps in the tests.
+
+## 4. Decision review (2026-12-19)
+
+**Prompt**
+
+> Act as the lead researcher and conduct a targeted, assignment-aligned decision review before finalizing the recommendations.
+>
+> Read ASSIGNMENT_BRIEF.md, DATA_DICTIONARY.md, OBJECTIVE.md, PROTOCOL.md, experiments.md, the existing notebooks and results/reliability_map.csv.
+>
+> Treat the assignment brief and data dictionary as the authoritative requirements.
+>
+> The objective is not to find the most sophisticated model or force every forecast to pass strict statistical validation. It is to produce the simplest defensible and practically useful Market C VTD recommendation for each segment and horizon.
+>
+> Build on existing research. Do not restart general model optimization or repeat completed experiments.
+>
+> **1. Assignment compliance and data correctness**
+>
+> Audit the existing results against every assignment requirement.
+>
+> - Calculate official observed VTD and FTD counts using days_observed >= horizon_days.
+> - Apply the assignment's 500-FTD threshold when reporting official sample support.
+> - Preserve negative VTD values.
+> - Treat the additional 13-day settled rule as an unconfirmed data-quality assumption, not a replacement for the official maturity definition.
+> - Present both official and adjusted results where they differ.
+> - Quantify how maturity assumptions affect the recommendation, particularly for aurora D180 and cobalt D150.
+>
+> Verify that all eight segments and 17 horizons are represented.
+>
+> **2. Reassess recommendation criteria**
+>
+> Preserve the existing frozen validation results and rejected-model decisions.
+>
+> Distinguish statistical validation from practical defensibility. A model that has not demonstrated predictive superiority may still provide a conditional planning estimate if its assumptions, evidence and limitations justify that use.
+>
+> For every segment-horizon cell, distinguish:
+>
+> - Official observed value.
+> - Sample support and data-quality concerns.
+> - Recommended value, if defensible.
+> - Estimation method and evidence source.
+> - Confidence limitations and fragility.
+> - Conditional scenarios.
+> - Reason for leaving the recommendation unavailable.
+>
+> Do not describe a conditional recommendation as a validated forecast.
+>
+> Do not force estimates for unsupported horizons or invent a business uncertainty threshold.
+>
+> **3. Coordinate three targeted research agents**
+>
+> Agent A — Data correctness and assignment audit
+>
+> Independently verify maturity calculations, FTD thresholds, extreme-value treatment and compliance with all six analytical requirements.
+>
+> Identify discrepancies between the current protocol and the assignment.
+>
+> Verify that the official results and adjusted sensitivity results remain clearly separated.
+>
+> Agent B — Segment-level recommendation and mature-market evidence
+>
+> Reassess whether Market A and B provide useful evidence for each unsupported Market C horizon.
+>
+> Distinguish supported observed reference values from production-extrapolated values.
+>
+> Evaluate whether existing Market C history, flat continuation, damped growth, mature-market references or a combination can justify a conditional recommendation.
+>
+> Consider absolute increments, early-to-late development patterns and anchored reference curves where mathematically appropriate.
+>
+> Compare these against existing findings and simple baselines. Do not introduce unnecessary model complexity.
+>
+> Pay particular attention to ember and fjord, where mature-market references exist but Market C sample support is insufficient.
+>
+> Agent C — Statistical reliability and decision challenge
+>
+> Investigate whether extreme-value sensitivity, cohort differences, uncertainty or weak validation materially change the proposed recommendations.
+>
+> Consider mean-preserving variance reduction or early-trajectory decomposition only if the available data supports the required assumptions and the result could change a segment-level decision.
+>
+> Challenge unsupported extrapolation and overly conservative rejection of useful evidence.
+>
+> Preserve the original expected net value estimand.
+>
+> Clearly distinguish findings supported by the data from assumptions that cannot be verified.
+>
+> **4. Targeted experiments only**
+>
+> Before any additional experiment, identify:
+>
+> - The unresolved assignment-related decision.
+> - Existing supporting and conflicting evidence.
+> - The proposed mathematical or statistical method.
+> - The assumptions required.
+> - The falsification criterion.
+> - How the result could change the recommendation.
+>
+> Use only the supplied data. Do not introduce external market knowledge, behavioural assumptions or external datasets.
+>
+> Use existing backtesting tools where appropriate.
+>
+> Run no more than three additional experiments, and only when they can materially improve correctness, recommendation quality or practical usefulness.
+>
+> Treat additional Market C testing as post-hoc. Do not weaken frozen adoption rules to make previously rejected models pass.
+>
+> Stop early if no additional experiment can meaningfully improve the assignment deliverables.
+>
+> **5. Produce a segment-level decision matrix**
+>
+> For each of the eight segments, explain:
+>
+> - What can be estimated directly from Market C.
+> - Where historical support ends.
+> - Whether mature-market references provide useful evidence.
+> - Which extrapolation assumptions are defensible, if any.
+> - Which values should be recommended, shown only as scenarios or left unavailable.
+> - What risks could materially change the recommendation.
+>
+> Produce a recommendation table covering all 136 segment-horizon cells, including evidence sources and reasons for unavailable values.
+>
+> Preserve the production framework as a baseline, and explain any justified departure from its monotonicity, linear extrapolation and non-negative forecast constraints.
+>
+> Where business error tolerance is unknown, show sensitivity to several illustrative tolerances without selecting one on behalf of the business.
+>
+> **6. Research review and handoff**
+>
+> Update experiments.md, note.md, the research protocol and the AI prompt record.
+>
+> Explain the findings using the Feynman technique, focusing on:
+>
+> - What the data supports.
+> - Why each recommended approach is appropriate.
+> - What mathematical assumptions are required.
+> - How extreme values and maturity affect the results.
+> - What mature markets can and cannot tell us.
+> - Why additional model complexity is or is not justified.
+>
+> Provide an assignment compliance checklist and a concise list of remaining decisions requiring human judgement.
+>
+> Stop at the recommendation review checkpoint. Do not finalize the submission until the recommendations have been reviewed.
+
+**Delegation:** three new agents. Their prompts, written by the lead AI:
+
+### Agent A: assignment and data audit
+
+> You are Agent A, an independent auditor. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for a new market. Work directly; do not delegate.
+>
+> docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md are the authority. Where the project's own rules differ, the brief wins.
+>
+> Step 1, before opening any project code or results: from the brief, the dictionary and data/*.parquet only, compute for all 8 segments and 17 horizons (136 cells) the official FTD count (days_observed >= n), the official mean VTD, whether the count reaches 500, the negative-value count, and the mean without the single user furthest from the mean. Save to results/audit_official.csv. Also re-derive the production-style curve for Market C exactly as the brief's five numbered steps describe, on official values, and save it to results/audit_production.csv with each step's result. State any step the brief leaves ambiguous (for example maximum-so-far versus isotonic regression) and how much the choice matters. Check your reading of the steps by reproducing the 25 extrapolated Market A/B cells from supported observed cells.
+>
+> Step 2: read OBJECTIVE.md, PROTOCOL.md, note.md, experiments.md, AGENTS.md, results/reliability_map.csv and research/classify.py. Compare your numbers with official_n and official_mean.
+>
+> Step 3: audit and report:
+> a. Each of the six numbered analysis requirements under "Your task", each expected deliverable and each assessment criterion in the brief: met, partly met or not met, with file evidence.
+> b. Every place where the project's protocol departs from the brief. In particular, the project adds a 13-day "settled" rule (days_observed >= n + 13) because recorded values appear to stop about 13 days before the snapshot. The cause is unconfirmed. Say where settled values are presented as if they were official, where official values are hidden or relegated, and which cells change support status.
+> c. Whether extremes are ever removed from a recommended value, and whether negative values are preserved.
+> d. Whether all 136 cells are present once, and whether any A/B value labelled "observed" with fewer than 500 FTDs, or any "extrapolated" value, is used as evidence.
+> e. Errors or overstatements in note.md, experiments.md and the notebooks' text, checked against the CSVs. Verify at least 25 specific numbers.
+>
+> Rules: write only research/audit_a.py, research/audit_a_findings.md, results/audit_official.csv and results/audit_production.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentA/. Do not edit other files, use git, install packages, publish anything, or run new modelling experiments. Run Python from the project root with `uv run python`; keep scripts under a minute.
+>
+> Final reply, concise: agreement with the existing official numbers; compliance table; numbered discrepancies with file:line and consequence, confirmed ones separate from suspicions; the production-style baseline for the four segments that have enough history; anything you could not check.
+
+### Agent B: segment recommendations and references
+
+> You are Agent B. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C through D360, with Markets A and B as mature references. Work directly; do not delegate.
+>
+> Read docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md first; they are the authority. Then read PROTOCOL.md section 10, note.md, experiments.md (especially the last section, "Decision review"), research/validation.py, models.py, backtest.py, classify.py and results/.
+>
+> Question: for each Market C segment and unsupported horizon, is there a simple, defensible and useful conditional planning value, and do A and B provide real evidence for it? "Conditional" means it rests on a stated assumption. It is never a validated forecast. No growth model passed the project's frozen adoption rules; that stays true, and you must not weaken those rules.
+>
+> Run exactly the two registered experiments, X1 and X2, as written in experiments.md. Run no others.
+> - X1: use research/validation.py's run() cells, targets and truth (settled basis). Add anchored reference growth as extra predictors: A, B and their average, as VTD increments ref(h) - ref(b) and as proportional growth level_b * (ref(h)/ref(b) - 1) when the level is positive. Use only A/B cells with value_type observed and ftd_count >= 500 at both horizons. Compare with flat, log, linear and production on exactly the same cells, per segment: RMSE, mean error, number of cells, and the same without user_04812. Say how few independent cases there are.
+> - X2: official Market C means for ember and fjord (days_observed >= n, at least 100 users) against A and B, with user-bootstrap 90% intervals for the difference and one-user sensitivity. Say whether the comparison is informative or just too noisy to contradict anything.
+>
+> Also, by reading and arithmetic rather than new experiments:
+> - Make a table of every A/B reference value for the eight segments: supported observed, observed under 500 FTDs, production-extrapolated, or missing.
+> - For each segment, judge Market C history, flat continuation, damped growth (log, sqrt), the straight line, anchored references, and a simple combination. Weigh absolute increments against proportional growth, given near-zero or negative levels.
+> - Consider anchoring to the official mean at the last official horizon (aurora D180, borealis D150, cobalt D150, dune D210), not only the settled one, and show how much the anchor matters relative to the growth assumption.
+> - Ember and fjord: compare three options (value from A and B with a range, anchored on Market C's own early mean, or blank). Note fjord's reference jump from 67.96 at D330 to 147.19 at D360.
+> - Grove and harbor: confirm whether anything is defensible. Harbor has a supported Market B curve to D270 but only 19 Market C users.
+>
+> Then propose, for every unsupported cell, one of: conditional recommendation (value, range, assumption), scenario only, or unavailable (reason). Prefer the simplest choice and say what would make you wrong. Do not invent a tolerance for error.
+>
+> Rules: use only the supplied data, with no outside market knowledge. Keep the estimand as the raw mean VTD per user; never drop users except as a labelled sensitivity. Write only research/agent_b.py, research/agent_b_findings.md, results/x1_anchored.csv, results/x2_small_segments.csv and results/agent_b_proposals.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentB/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
+>
+> Final reply, concise: X1 and X2 results against their falsification criteria, the segment-by-segment proposal with numbers at key horizons, the strongest argument against your own proposal, and what you could not determine.
+
+### Agent C: reliability and decision challenge
+
+> You are Agent C, the decision challenger. Project: /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome, a take-home assignment on cumulative Value to Date (VTD) curves for Market C. Work directly; do not delegate.
+>
+> Read docs/ASSIGNMENT_BRIEF.md and docs/DATA_DICTIONARY.md first; they are the authority. Then read PROTOCOL.md section 10, note.md, experiments.md (especially the last section, "Decision review"), research/redteam_findings.md, research/classify.py and results/.
+>
+> Question: do extremes, cohort differences, uncertainty or weak validation materially change what should be recommended? Challenge in both directions: extrapolation that isn't supported, and useful evidence rejected too strictly.
+>
+> Run exactly one registered experiment, X3, as written in experiments.md. Background: recorded values seem to stop about 13 days before the date days_observed counts to. The project therefore uses "settled" users (days_observed >= n + 13) for its estimates, although the assignment defines maturity as days_observed >= n. For all 43 cells with at least 500 official users:
+> - bound the growth missing because of the lag: share of unsettled users, times at most 13 days, times daily growth, estimated from paired changes of settled users over the interval ending at that horizon, with an upper bound from the bootstrap;
+> - separate it from the composition effect, meaning which users are in the cell;
+> - for aurora D180 (615 official, 106 settled) and cobalt D150 (643 official, 491 settled), say exactly which users drive the difference between official and settled means, how many days each extreme user is short, and whether leaving them out is justified;
+> - conclude whether official means or settled means are the better headline, and for which cells.
+>
+> Also, by argument and arithmetic on existing results rather than new experiments:
+> - For each of aurora, borealis, cobalt and dune, say whether the official curve can be recommended as it stands, and how a user should treat borealis from D60 and cobalt from D120, where a few users make the mean negative. The brief says not to remove extremes automatically, to quantify their effect, and that blanks are acceptable.
+> - Assess whether summing paired increments, or starting from each user's early trajectory, would be a mean-preserving way to reduce variance here, what it needs to be true (cohort exchangeability), and whether it would change any decision. Existing tests: E4 in experiments.md and results/e4_cohort.csv. Recommend it only if the assumption is defensible.
+> - Assess the production framework's three constraints (running maximum, straight line, floor at zero) on Market C. For each, give the size of its effect per segment and whether to depart from it.
+> - Judge whether the 120-day or tested-lead cap, the fragility rule, or the "no validated extrapolation" label is too strict or too loose for a conditional planning value.
+> - List what the data supports, and separately what is assumed and cannot be checked.
+>
+> Rules: use only the supplied data. Keep the estimand as the raw mean VTD per user; no user leaves an estimate except as a labelled sensitivity. Do not weaken the frozen adoption rules or run additional model comparisons. Write only research/agent_c.py, research/agent_c_findings.md and results/x3_lag_effect.csv. Scratch work goes in /private/tmp/claude-501/s/091096256072/scratchpad/agentC/. Do not edit other files, use git, install packages or publish anything. Seed everything, run from the project root with `uv run python`, and keep each script under a minute with at most 3 processes.
+>
+> Final reply, concise: the X3 result against its falsification criterion with numbers, the decisions that should change and those that should not, the strongest counter-argument to each, and what cannot be checked.
+
+**Output used:** `research/recommend.py`, `tests/test_recommendation.py`, `results/recommendation.csv`, `notebooks/decision_review.ipynb`, and the agents' scripts and findings.
+
+**Checks**
+- Agents A and C separately concluded that official means should lead. The lead confirmed the counts, means and one-user effects from the raw file.
+- The lead recomputed X1 for aurora, borealis and dune by another route; the errors match.
+- A test corrupts every ineligible Market C value and every unsupported A/B value, and confirms that nothing changes.
+
+**Corrected**
+- The lead's earlier advice to keep aurora D180 and cobalt D150 as scenarios.
+- Log errors that had been reported as percentages, and two overstated claims.
+- Agent B's use of Market A's growth for aurora and dune, replaced by Market C's own slowing growth.

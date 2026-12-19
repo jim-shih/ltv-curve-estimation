@@ -29,13 +29,13 @@ All ran once, on the frozen harness. Numbers come from `results/`.
 | ID | Result | Decision |
 |---|---|---|
 | E1 growth shape | Flat has the lowest loss of the models eligible for use (3.0), then log (4.2), sqrt (11.5), activity (11.7), linear (35.7), production (113.8). Production overshoots by 22.0 VTD on average | **No model adopted.** Growth shapes become scenarios |
-| E2 A/B shape | No shape wins 6 of 8 curves. Straight line has the lowest typical error (about 15%), log 35%, flat 51% | One common shape rejected. A straight line stays as a scenario |
+| E2 A/B shape | No shape wins 6 of 8 curves. Straight line has the lowest typical error (median 16%), log 29%, flat 40% | One common shape rejected. A straight line stays as a scenario |
 | E3 value per change | Constant in aurora, borealis and cobalt as far as can be seen. Falls in dune by 27.8 (5.8 to 56.8). Users unchanged from D7 to D30 gain between -0.5 and 1.3 from D30 to D120 | The activity model's assumption fails in dune. The split by early activity is kept as a finding |
 | E4 cohort-aware | Loss: mature mean 69.5, paired increments 45.7, reweighted 40.9. Both intervals include zero | **Not adopted.** Paired increments are reported as a check |
-| E5 tails | Removing one user can flip the sign of borealis growth. One more loss the size of the largest seen would lower a segment's mean by 25 to 54 VTD, far more than any modelled growth | Extremes limit precision more than model choice does |
+| E5 tails | Removing one user can flip the sign of borealis growth. One more loss the size of the largest seen would lower a segment's mean by 25 to 54 VTD, more than any growth the non-production models predict | Extremes limit precision more than model choice does |
 | E6 steepness | Beats direct transfer (1.29 vs 1.76 at D180) in all four segments, but a market average that ignores segment does as well (1.20 into A, 1.53 into B) | Segment transfer unproven; A/B stay scenarios |
 | E7 maturity rule | Nothing adopted at 0, 10, 13, 16 or 20 days | Decision is robust. Which shapes pass the bias test does change |
-| E8 intervals | 80% intervals cover 43-76% of backtest cells | Intervals are labelled as probably too narrow |
+| E8 intervals | 80% intervals cover 43-65% of backtest cells (76% for the sensitivity-only winsorised model) | Intervals are labelled as probably too narrow |
 
 ## Iteration 9: independent validation
 
@@ -95,3 +95,24 @@ Registered before running. These three are the only extra experiments allowed. N
 | **Assumes** | Growth after the base is similar across markets | Segment levels are comparable across markets | Growth within an interval is roughly even |
 | **Falsified if** | RMSE is not below flat's in a segment, or the result reverses without user_04812 | The 90% interval for C minus reference excludes zero, or is wider than the reference level (then uninformative) | Missing growth exceeds a quarter of the cell's standard error |
 | **Could change** | Conditional recommendations for aurora, borealis and dune | 34 cells | Headline for 43 cells; class of two |
+
+## Results of the decision review
+
+Three agents: A audited compliance, B ran X1 and X2, C ran X3. The lead recomputed the headline numbers of each.
+
+| ID | Result against its criterion | Decision |
+|---|---|---|
+| X1 | RMSE for Market A's growth vs no growth: aurora 3.8 vs 7.2, dune 4.7 vs 6.8, borealis 16.8 vs 14.1 (reverses without user_04812). Market B overshoots by 15.3 in aurora and 8.5 in dune | A survives in aurora and dune only. B rejected as a growth source |
+| X2 | All 25 comparisons have intervals wider than the reference. Seven also exclude zero | Uninformative. References for ember and fjord stay scenarios |
+| X3 | The lag exceeds a quarter of the standard error in 9 of 43 cells, all D7-D30; at most 0.8 VTD there | Official means become the headline in all 43 cells |
+
+**Where the lead departed from the agents**
+- **B proposed adding Market A's growth to aurora and dune.** The lead used slowing (log) growth from Market C's own history instead.
+  - Its error in X1 is about the same: 3.8 and 5.1.
+  - After D180, A's aurora growth is 0.2 VTD a day, as steep as the production line that overshot, and A's users fall from 6,622 to 648 over those horizons.
+  - In dune, A grows 1.8 from D210 to D360. Log growth gives 4.4; Market C's own 116 users grew 4.5.
+- **B's borealis and cobalt ranges left out the level without the one dominant user.** They now include it.
+
+**Unregistered checks, disclosed.** The same-user dune growth (B and C) and log curves restarted from the official last horizon (lead). Both were seen before the final choice.
+
+**Why it stopped.** All three permitted experiments are used, and the open questions are decisions or missing data.

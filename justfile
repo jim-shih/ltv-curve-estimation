@@ -40,3 +40,8 @@ model: setup check-data
 backtest: setup check-data
     uv run python research/backtest.py
     uv run python research/classify.py
+
+# Build the 136-cell recommendation, then execute the decision review notebook
+recommend: setup check-data
+    uv run python research/recommend.py
+    uv run jupyter nbconvert --to notebook --execute --inplace notebooks/decision_review.ipynb

@@ -1698,3 +1698,13 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 **Suggestions not followed**
 - B: keep all six estimates with warnings.
 - C: add a `just` recipe as the evaluator's main route. The README uses plain `uv` commands, so `just` isn't needed.
+
+## Supplementary Chinese report
+
+**Prompt** (with the preceding DGP review supplied as context)
+
+> 這邊是下 prompt 之後回覆的結果。重新用這個結果整理出一個更完整的報告用我原有的思路跟架構
+
+**Output and checks** — docs/MARKET_C_REPORT_ZH.md. Compared the report with the DGP notebook, the composition and mechanism tables, the test scores and the final recommendation CSV. Checked the five status counts and report links.
+
+**Clarifications** — Distinguished winsorisation from trimming, acquisition mix from changes within dune, and multiple effects of one user from duplicate records. No recommendation changed.

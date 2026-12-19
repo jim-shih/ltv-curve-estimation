@@ -1,0 +1,4 @@
+estimator,loss,vs_mature_mean,lo95,hi95
+mature mean,69.486315,0.000000,0.000000,0.000000
+paired increments,45.697251,-23.789065,-52.086224,53.821742
+reweighted by early activity,40.851743,-28.634572,-99.304930,67.702321

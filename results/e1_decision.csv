@@ -1,0 +1,5 @@
+model,lower_loss,beats_flat_interval,survives_segment_removal,survives_user_removal,no_signed_bias,adopted
+linear,false,false,false,false,false,false
+sqrt,false,false,false,false,true,false
+log,false,false,false,false,true,false
+activity,false,false,false,false,true,false

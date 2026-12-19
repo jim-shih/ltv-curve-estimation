@@ -1,0 +1,121 @@
+horizon,from,to,segment,method,actual_growth,predicted_growth,error_factor
+90,A,B,aurora,direct,1.935764,2.252475,1.163611
+90,A,B,aurora,steepness from other segments,1.935764,3.192718,1.649333
+90,A,B,aurora,"target-market average, no segment",1.935764,2.364922,1.221700
+90,A,B,dune,direct,1.790839,1.615174,1.108759
+90,A,B,dune,steepness from other segments,1.790839,2.102996,1.174308
+90,A,B,dune,"target-market average, no segment",1.790839,2.427069,1.355269
+90,A,B,ember,direct,3.003559,1.699301,1.767526
+90,A,B,ember,steepness from other segments,3.003559,1.893999,1.585829
+90,A,B,ember,"target-market average, no segment",3.003559,2.042783,1.470327
+90,A,B,iris,direct,2.458996,1.692229,1.453111
+90,A,B,iris,steepness from other segments,2.458996,2.013373,1.221332
+90,A,B,iris,"target-market average, no segment",2.458996,2.183643,1.126098
+90,B,A,aurora,direct,2.252475,1.935764,1.163611
+90,B,A,aurora,steepness from other segments,2.252475,1.365689,1.649333
+90,B,A,aurora,"target-market average, no segment",2.252475,1.668462,1.350031
+90,B,A,dune,direct,1.615174,1.790839,1.108759
+90,B,A,dune,steepness from other segments,1.615174,1.375427,1.174308
+90,B,A,dune,"target-market average, no segment",1.615174,1.864074,1.154101
+90,B,A,ember,direct,1.699301,3.003559,1.767526
+90,B,A,ember,steepness from other segments,1.699301,2.694801,1.585829
+90,B,A,ember,"target-market average, no segment",1.699301,1.832791,1.078556
+90,B,A,iris,direct,1.692229,2.458996,1.453111
+90,B,A,iris,steepness from other segments,1.692229,2.066773,1.221332
+90,B,A,iris,"target-market average, no segment",1.692229,1.835340,1.084570
+120,A,B,aurora,direct,3.604167,2.732673,1.318916
+120,A,B,aurora,steepness from other segments,3.604167,4.158367,1.153767
+120,A,B,aurora,"target-market average, no segment",3.604167,2.986684,1.206745
+120,A,B,dune,direct,2.192053,1.790157,1.224503
+120,A,B,dune,steepness from other segments,2.192053,2.792407,1.273877
+120,A,B,dune,"target-market average, no segment",2.192053,3.525120,1.608136
+120,A,B,ember,direct,3.921708,2.225524,1.762150
+120,A,B,ember,steepness from other segments,3.921708,3.074862,1.275410
+120,A,B,ember,"target-market average, no segment",3.921708,2.903794,1.350546
+120,A,B,iris,direct,3.099143,1.897751,1.633061
+120,A,B,iris,steepness from other segments,3.099143,2.689340,1.152380
+120,A,B,iris,"target-market average, no segment",3.099143,3.140825,1.013449
+120,B,A,aurora,direct,2.732673,3.604167,1.318916
+120,B,A,aurora,steepness from other segments,2.732673,2.368480,1.153767
+120,B,A,aurora,"target-market average, no segment",2.732673,1.962701,1.392302
+120,B,A,dune,direct,1.790157,2.192053,1.224503
+120,B,A,dune,steepness from other segments,1.790157,1.405282,1.273877
+120,B,A,dune,"target-market average, no segment",1.790157,2.259885,1.262395
+120,B,A,ember,direct,2.225524,3.921708,1.762150
+120,B,A,ember,steepness from other segments,2.225524,2.838455,1.275410
+120,B,A,ember,"target-market average, no segment",2.225524,2.101709,1.058912
+120,B,A,iris,direct,1.897751,3.099143,1.633061
+120,B,A,iris,steepness from other segments,1.897751,2.186931,1.152380
+120,B,A,iris,"target-market average, no segment",1.897751,2.216344,1.167879
+150,A,B,aurora,direct,5.773438,3.173267,1.819398
+150,A,B,aurora,steepness from other segments,5.773438,5.116842,1.128320
+150,A,B,aurora,"target-market average, no segment",5.773438,3.773483,1.530002
+150,A,B,dune,direct,2.634106,1.967191,1.339019
+150,A,B,dune,steepness from other segments,2.634106,3.513356,1.333795
+150,A,B,dune,"target-market average, no segment",2.634106,4.901655,1.860842
+150,A,B,ember,direct,5.398577,2.624126,2.057286
+150,A,B,ember,steepness from other segments,5.398577,4.061543,1.329193
+150,A,B,ember,"target-market average, no segment",5.398577,3.858875,1.399003
+150,A,B,iris,direct,3.778458,2.482618,1.521965
+150,A,B,iris,steepness from other segments,3.778458,4.248604,1.124428
+150,A,B,iris,"target-market average, no segment",3.778458,4.346260,1.150273
+150,B,A,aurora,direct,3.173267,5.773438,1.819398
+150,B,A,aurora,steepness from other segments,3.173267,3.580462,1.128320
+150,B,A,aurora,"target-market average, no segment",3.173267,2.340168,1.356000
+150,B,A,dune,direct,1.967191,2.634106,1.339019
+150,B,A,dune,steepness from other segments,1.967191,1.474883,1.333795
+150,B,A,dune,"target-market average, no segment",1.967191,2.744524,1.395149
+150,B,A,ember,direct,2.624126,5.398577,2.057286
+150,B,A,ember,steepness from other segments,2.624126,3.487971,1.329193
+150,B,A,ember,"target-market average, no segment",2.624126,2.493184,1.052520
+150,B,A,iris,direct,2.482618,3.778458,1.521965
+150,B,A,iris,steepness from other segments,2.482618,2.207894,1.124428
+150,B,A,iris,"target-market average, no segment",2.482618,2.539682,1.022985
+180,A,B,aurora,direct,7.377604,3.264851,2.259706
+180,A,B,aurora,steepness from other segments,7.377604,5.291239,1.394305
+180,A,B,aurora,"target-market average, no segment",7.377604,4.282873,1.722583
+180,A,B,dune,direct,2.955850,2.130554,1.387362
+180,A,B,dune,steepness from other segments,2.955850,4.062629,1.374437
+180,A,B,dune,"target-market average, no segment",2.955850,5.809599,1.965458
+180,A,B,ember,direct,6.156584,3.071678,2.004306
+180,A,B,ember,steepness from other segments,6.156584,5.181224,1.188249
+180,A,B,ember,"target-market average, no segment",6.156584,4.549116,1.353358
+180,A,B,iris,direct,4.317013,2.820041,1.530834
+180,A,B,iris,steepness from other segments,4.317013,5.203841,1.205426
+180,A,B,iris,"target-market average, no segment",4.317013,5.120502,1.186121
+180,B,A,aurora,direct,3.264851,7.377604,2.259706
+180,B,A,aurora,steepness from other segments,3.264851,4.552200,1.394305
+180,B,A,aurora,"target-market average, no segment",3.264851,2.642659,1.235442
+180,B,A,dune,direct,2.130554,2.955850,1.387362
+180,B,A,dune,steepness from other segments,2.130554,1.550129,1.374437
+180,B,A,dune,"target-market average, no segment",2.130554,3.046713,1.430010
+180,B,A,ember,direct,3.071678,6.156584,2.004306
+180,B,A,ember,steepness from other segments,3.071678,3.649919,1.188249
+180,B,A,ember,"target-market average, no segment",3.071678,2.696935,1.138952
+180,B,A,iris,direct,2.820041,4.317013,1.530834
+180,B,A,iris,steepness from other segments,2.820041,2.339455,1.205426
+180,B,A,iris,"target-market average, no segment",2.820041,2.774878,1.016276
+210,A,B,aurora,direct,9.697049,4.616337,2.100594
+210,A,B,aurora,steepness from other segments,9.697049,7.346970,1.319870
+210,A,B,aurora,"target-market average, no segment",9.697049,4.621219,2.098375
+210,A,B,dune,direct,3.286424,2.176350,1.510062
+210,A,B,dune,steepness from other segments,3.286424,3.866535,1.176518
+210,A,B,dune,"target-market average, no segment",3.286424,6.628194,2.016841
+210,A,B,ember,direct,6.156584,3.456294,1.781267
+210,A,B,ember,steepness from other segments,6.156584,5.811556,1.059369
+210,A,B,ember,"target-market average, no segment",6.156584,5.376791,1.145029
+210,A,B,iris,direct,4.877601,3.254601,1.498679
+210,A,B,iris,steepness from other segments,4.877601,5.796775,1.188448
+210,A,B,iris,"target-market average, no segment",4.877601,5.810778,1.191319
+210,B,A,aurora,direct,4.616337,9.697049,2.100594
+210,B,A,aurora,steepness from other segments,4.616337,6.092966,1.319870
+210,B,A,aurora,"target-market average, no segment",4.616337,2.903660,1.589834
+210,B,A,dune,direct,2.176350,3.286424,1.510062
+210,B,A,dune,steepness from other segments,2.176350,1.849824,1.176518
+210,B,A,dune,"target-market average, no segment",2.176350,3.730800,1.714246
+210,B,A,ember,direct,3.456294,6.156584,1.781267
+210,B,A,ember,steepness from other segments,3.456294,3.661491,1.059369
+210,B,A,ember,"target-market average, no segment",3.456294,3.197727,1.080860
+210,B,A,iris,direct,3.254601,4.877601,1.498679
+210,B,A,iris,steepness from other segments,3.254601,2.738530,1.188448
+210,B,A,iris,"target-market average, no segment",3.254601,3.262463,1.002416

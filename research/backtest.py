@@ -176,7 +176,7 @@ def e6_transfer():
 def _e7(lag):
     u = va.load_users()
     res = va.run(u, MODELS, reps=400, lag=lag)
-    d = va.decide(u, MODELS, res, check_users=False)
+    d = va.decide(u, MODELS, res)
     s = e1_summary(res).select("model", "loss", "rmse_vtd", "mean_error_vtd", "vs_flat", "vs_flat_hi", "vs_prod")
     return s.join(d.select("model", "beats_flat_interval", "no_signed_bias", "adopted"), on="model", how="left", maintain_order="left").with_columns(lag=pl.lit(lag), cells=pl.lit(len(res)))
 

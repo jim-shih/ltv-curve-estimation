@@ -21,3 +21,61 @@ Independent validation and a red-team review follow E8.
 - **Change.** Built the harness and tested it on synthetic markets with known answers.
 - **Result.** The draft rules rejected the true model 88-100% of the time in most scenarios. Two criteria were miscalibrated and were loosened using synthetic data only.
 - **Decision.** Rules frozen and committed before any candidate was run on Market C.
+
+## Iterations 1-8: results of the planned experiments
+
+All ran once, on the frozen harness. Numbers come from `results/`.
+
+| ID | Result | Decision |
+|---|---|---|
+| E1 growth shape | Flat has the lowest loss of the models eligible for use (3.0), then log (4.2), sqrt (11.5), activity (11.7), linear (35.7), production (113.8). Production overshoots by 22.0 VTD on average | **No model adopted.** Growth shapes become scenarios |
+| E2 A/B shape | No shape wins 6 of 8 curves. Straight line has the lowest typical error (about 15%), log 35%, flat 51% | One common shape rejected. A straight line stays as a scenario |
+| E3 value per change | Constant in aurora, borealis and cobalt as far as can be seen. Falls in dune by 27.8 (5.8 to 56.8). Users unchanged from D7 to D30 gain between -0.5 and 1.3 from D30 to D120 | The activity model's assumption fails in dune. The split by early activity is kept as a finding |
+| E4 cohort-aware | Loss: mature mean 69.5, paired increments 45.7, reweighted 40.9. Both intervals include zero | **Not adopted.** Paired increments are reported as a check |
+| E5 tails | Removing one user can flip the sign of borealis growth. One more loss the size of the largest seen would lower a segment's mean by 25 to 54 VTD, far more than any modelled growth | Extremes limit precision more than model choice does |
+| E6 steepness | Beats direct transfer (1.29 vs 1.76 at D180) in all four segments, but a market average that ignores segment does as well (1.20 into A, 1.53 into B) | Segment transfer unproven; A/B stay scenarios |
+| E7 maturity rule | Nothing adopted at 0, 10, 13, 16 or 20 days | Decision is robust. Which shapes pass the bias test does change |
+| E8 intervals | 80% intervals cover 43-76% of backtest cells | Intervals are labelled as probably too narrow |
+
+## Iteration 9: independent validation
+
+- **Why.** The lead wrote both the models and the harness.
+- **What.** A new agent rebuilt the backtest from the written spec before seeing the code.
+- **Result.** All 222 errors matched to within rounding. No look-ahead or estimand error.
+- **Defects found and fixed**
+  - The decision logic had no effective tests: eight deliberate faults went unnoticed. All eight are now caught, and a clean control copy passes.
+  - Scenario leads ran to 120 days in every segment. They are now capped at the longest lead tested: aurora 100, borealis 110, cobalt 70, dune 120. Three cells became unsupported.
+  - Classification did not check interval coverage before allowing a validated class. It does now.
+  - The published adoption rate (13-87%) left out the user-removal rule. With every rule on it is **10-80%**.
+  - E7 skipped the user-removal rule. It now applies it, with the same result.
+
+## Iteration 10: red-team review
+
+- **Why.** To test whether the conclusions survive a hostile reading. All its tests are post hoc.
+- **Result.** The adoption decision survived. These claims changed:
+
+| First claim | Corrected claim |
+|---|---|
+| Production and linear are "falsified" in aurora and cobalt | Rejected by the bias test as frozen. With the other common interval type they aren't. In simulated markets the test wrongly rejects a correct model somewhere 14-33% of the time |
+| Flat is the best model | Not established. Without user_04812, log ranks first (1.46 vs 3.06), though still not adopted |
+| Production overshoots by 22 VTD | True, but 12 without that user. In borealis, 26.5 of its 37.7 error comes from the running maximum |
+| Market A slows and Market B is straight | Only dune and ember clearly slow in A. No market-wide shape is established |
+| Later growth comes from early-active users | Later *movement* does. It is a gain in aurora and dune, undecided in borealis and cobalt |
+| Both transfer directions support steepness | They are one test, by algebra |
+
+- **Power.** With true slowing growth of 10 VTD from D7 to D120, flat still ranks first in 33% of simulated markets. "Not adopted" is not evidence of zero growth.
+
+## Rejected models and negative findings
+
+- Straight-line production method: overshoots on Market C.
+- linear, sqrt, log and activity growth: none met the rules.
+- activity_winsor: lowest loss of all (1.4), but it changes the estimand, so it can't be adopted.
+- Reweighting by early activity: not shown to beat the mature mean.
+- Segment-level transfer from A or B: not shown.
+- Not built: purchase-based lifetime value models (no transactions), partial pooling across markets (two references), separate models per user type (the tail decides the result, not the split).
+
+## Why the research stopped after 10 of 12 iterations
+
+- The main limits are tail noise, time observed and missing records. Another growth shape fixes none of them.
+- Every further candidate would be chosen after seeing these results, which would spend the backtest's remaining credibility.
+- No separate literature agent was used: workstream 3 had already covered the methods, and no new question arose.

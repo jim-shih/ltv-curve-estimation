@@ -1,0 +1,137 @@
+segment,horizon,official_n,settled_n,official_mean,estimate,lo90,hi90,fragile,top_user_variance_share,mean_without_top_user,scenario_flat,scenario_slowing,scenario_linear,ref_A,ref_B,scenario_A,scenario_B,class,reason
+aurora,7,6188,5769,2.5507,2.6761,1.4891,3.8003,true,0.3972,3.1273,,,,1.3700,3.6600,,,Observed estimate,500 users by both counts
+aurora,14,6068,5267,2.0744,2.1239,-0.2341,4.1636,true,0.4749,3.0476,,,,2.2200,6.2600,,,Observed estimate,500 users by both counts
+aurora,20,5769,4793,3.8939,3.9519,2.2504,5.5449,true,0.4055,4.6089,,,,2.8700,8.5300,,,Observed estimate,500 users by both counts
+aurora,30,5059,4224,7.1498,7.8147,4.0024,12.2198,true,0.3978,6.2474,,,,4.0400,11.5200,,,Observed estimate,500 users by both counts
+aurora,40,4374,3878,7.8065,8.3638,3.9572,13.5710,true,0.6886,5.9821,,,,5.2800,18.9400,,,Observed estimate,500 users by both counts
+aurora,50,3991,3528,12.7974,14.2517,6.5319,24.0578,true,0.5392,10.4660,,,,5.9600,22.3000,,,Observed estimate,500 users by both counts
+aurora,60,3623,3326,15.5041,16.5295,8.2453,26.7770,true,0.5302,12.5031,,,,6.6200,22.3000,,,Observed estimate,500 users by both counts
+aurora,90,2834,2456,24.7451,26.1051,12.2438,43.8161,true,0.6821,18.1652,,,,9.1000,22.3000,,,Observed estimate,500 users by both counts
+aurora,120,2016,1635,31.9042,38.4258,17.2535,65.4976,true,0.6714,26.5040,,,,11.0400,41.5200,,,Observed estimate,500 users by both counts
+aurora,150,1444,1170,27.4427,18.3008,11.7357,25.9305,true,0.2666,16.0404,,,,12.8200,66.5100,,,Observed estimate,500 users by both counts
+aurora,180,615,106,30.7108,,,,,,,18.3008,21.0292,23.0288,13.1900,84.9900,18.8289,23.3857,Conditional scenario,30 days beyond D150; meets the assignment's 500 (615) but only 106 are settled
+aurora,210,0,0,,,,,,,,18.3008,23.5364,27.7569,18.6500,111.7100,26.6232,30.7379,Conditional scenario,60 days beyond D150
+aurora,240,0,0,,,,,,,,18.3008,25.8685,32.4849,25.4600,,36.3446,,Conditional scenario,90 days beyond D150
+aurora,270,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+aurora,300,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+aurora,330,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+aurora,360,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+borealis,7,5292,4754,2.0129,2.0243,0.9514,3.0728,false,0.1740,2.2997,,,,1.1500,,,,Observed estimate,500 users by both counts
+borealis,14,5021,4350,3.4357,3.2734,1.8775,4.6148,false,0.1386,3.5773,,,,1.8500,,,,Observed estimate,500 users by both counts
+borealis,20,4754,4029,2.3840,1.9158,-1.3447,4.5266,true,0.6929,3.4100,,,,2.6300,,,,Observed estimate,500 users by both counts
+borealis,30,4199,3587,4.4662,4.3083,1.9490,6.5272,true,0.3718,3.4362,,,,3.9600,,,,Observed estimate,500 users by both counts
+borealis,40,3691,3252,4.3994,5.1544,1.8311,8.2389,true,0.3344,3.9924,,,,5.1700,,,,Observed estimate,500 users by both counts
+borealis,50,3387,2946,4.2966,5.1436,0.1466,9.4710,true,0.3290,6.7838,,,,6.2700,,,,Observed estimate,500 users by both counts
+borealis,60,3025,2777,-3.1227,-3.9251,-23.7879,9.0838,true,0.9096,6.0362,,,,7.4900,,,,Observed estimate,500 users by both counts
+borealis,90,2507,2259,-2.9983,-4.8464,-29.3157,11.2642,true,0.9080,7.4639,,,,10.6800,,,,Observed estimate,500 users by both counts
+borealis,120,1950,1628,-3.7184,-4.8996,-39.1187,17.7821,true,0.8952,12.2842,,,,12.5800,,,,Observed estimate,500 users by both counts
+borealis,150,1080,542,-3.7294,-28.7485,-135.6460,43.2922,true,0.8811,23.2271,,,,14.7900,,,,Observed estimate,500 users by both counts
+borealis,180,496,482,-26.4078,,,,,,,-28.7485,-28.0237,-27.4924,19.2500,,-24.2885,,Conditional scenario,30 days beyond D150
+borealis,210,373,175,-33.0607,,,,,,,-28.7485,-27.3576,-26.2364,21.0700,,-22.4685,,Conditional scenario,60 days beyond D150
+borealis,240,69,0,210.2555,,,,,,,-28.7485,-26.7380,-24.9803,29.2300,,-14.3085,,Conditional scenario,90 days beyond D150
+borealis,270,0,0,,,,,,,,,,,45.3400,,1.8015,,Conditional scenario,120 days beyond D150; A/B reference only
+borealis,300,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+borealis,330,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+borealis,360,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,7,1679,1544,5.1274,5.4352,3.1155,7.9798,true,0.4268,4.4555,,,,2.4300,,,,Observed estimate,500 users by both counts
+cobalt,14,1608,1464,8.1294,8.8597,5.9535,12.0158,true,0.3950,7.6544,,,,3.4200,,,,Observed estimate,500 users by both counts
+cobalt,20,1544,1413,9.6003,10.4295,7.0468,14.0496,true,0.4119,9.0089,,,,4.1900,,,,Observed estimate,500 users by both counts
+cobalt,30,1434,1336,11.3002,11.6535,7.2511,16.3616,true,0.3626,9.9756,,,,4.8100,,,,Observed estimate,500 users by both counts
+cobalt,40,1352,1272,12.4165,12.9914,8.6386,17.5162,true,0.4020,11.2478,,,,6.5600,,,,Observed estimate,500 users by both counts
+cobalt,50,1288,1206,13.6846,14.2547,8.5144,20.3810,true,0.3485,12.1048,,,,6.8400,,,,Observed estimate,500 users by both counts
+cobalt,60,1225,1127,14.0823,14.6250,8.4475,20.8705,true,0.2723,12.6465,,,,7.5600,,,,Observed estimate,500 users by both counts
+cobalt,90,1027,955,11.8131,11.7422,1.0297,22.4323,true,0.3111,15.3515,,,,,,,,Observed estimate,500 users by both counts
+cobalt,120,874,808,-5.9835,-6.8172,-36.7120,17.1208,true,0.4499,4.8121,,,,,,,,Observed estimate,500 users by both counts
+cobalt,150,643,491,-37.8484,,,,,,,-6.8172,-8.7569,-10.1443,,,,,Conditional scenario,30 days beyond D120; meets the assignment's 500 (643) but only 491 are settled
+cobalt,180,373,265,1.8592,,,,,,,-6.8172,-10.5089,-13.4715,,,,,Conditional scenario,60 days beyond D120
+cobalt,210,167,103,16.0214,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,240,58,35,-2.3050,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,270,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,300,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,330,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+cobalt,360,0,0,,,,,,,,,,,,,,,Unsupported estimate,"beyond tested lead, no supported reference"
+dune,7,912,902,14.1134,14.2471,5.4783,23.3808,true,0.3499,10.9412,,,,7.7200,8.2200,,,Observed estimate,500 users by both counts
+dune,14,904,893,16.1272,16.3955,6.6477,26.5656,true,0.2864,13.0586,,,,10.8800,11.7500,,,Observed estimate,500 users by both counts
+dune,20,902,890,21.3725,21.7411,11.4184,33.7557,false,0.2382,18.3989,,,,12.7100,13.4400,,,Observed estimate,500 users by both counts
+dune,30,891,887,21.0162,21.0873,10.7136,33.1337,false,0.2414,17.7331,,,,14.6300,18.1200,,,Observed estimate,500 users by both counts
+dune,40,889,883,23.1404,23.2645,12.5693,35.2831,false,0.2382,19.8975,,,,16.5200,19.5000,,,Observed estimate,500 users by both counts
+dune,50,884,875,24.3017,24.5447,13.5669,36.9183,false,0.2320,21.1484,,,,17.3500,22.3200,,,Observed estimate,500 users by both counts
+dune,60,876,872,25.6631,25.3248,14.1296,37.5695,false,0.2269,21.9177,,,,20.5700,25.3600,,,Observed estimate,500 users by both counts
+dune,90,863,858,28.0342,27.9924,16.0793,40.4951,false,0.2091,24.5327,,,,23.6300,32.4500,,,Observed estimate,500 users by both counts
+dune,120,834,804,31.4005,32.3394,19.9419,45.2576,false,0.2105,28.6525,,,,26.1900,39.7200,,,Observed estimate,500 users by both counts
+dune,150,766,737,32.8829,32.6506,18.9088,46.4673,false,0.2041,28.6285,,,,28.7800,47.7300,,,Observed estimate,500 users by both counts
+dune,180,700,677,34.7600,33.7537,18.3216,49.9261,false,0.2254,28.9953,,,,31.1700,53.5600,,,Observed estimate,500 users by both counts
+dune,210,643,553,42.5471,42.3041,19.1323,71.2248,true,0.5980,29.6803,,,,31.8400,59.5500,,,Observed estimate,500 users by both counts
+dune,240,477,323,36.2031,,,,,,,42.3041,44.3906,45.9761,33.4600,66.2300,44.4565,47.0496,Conditional scenario,30 days beyond D210
+dune,270,217,214,34.1988,,,,,,,42.3041,46.3491,49.6480,33.4600,69.0300,44.4565,49.0387,Conditional scenario,60 days beyond D210
+dune,300,213,201,34.3215,,,,,,,42.3041,48.2006,53.3200,33.4600,72.3300,44.4565,51.3830,Conditional scenario,90 days beyond D210
+dune,330,183,134,39.4626,,,,,,,42.3041,49.9608,56.9919,33.4600,74.1500,44.4565,52.6759,Conditional scenario,120 days beyond D210
+dune,360,116,83,71.9257,,,,,,,,,,33.6700,82.6700,44.7355,58.7285,Conditional scenario,150 days beyond D210; A/B reference only
+ember,7,393,391,3.4317,,,,,,,,,,2.2900,-0.2700,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,14,393,390,2.9415,,,,,,,,,,3.5800,1.5000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,20,391,389,2.6665,,,,,,,,,,4.2800,1.7900,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,30,389,388,0.5172,,,,,,,,,,5.7200,2.8100,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,40,388,385,1.3139,,,,,,,,,,7.1700,3.2300,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,50,385,375,4.3435,,,,,,,,,,7.6400,4.6000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,60,380,355,5.4101,,,,,,,,,,7.6400,6.0600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,90,291,253,-1.9425,,,,,,,,,,9.7200,8.4400,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,120,190,129,-0.9982,,,,,,,,,,12.7300,11.0200,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,150,48,17,18.6116,,,,,,,,,,15.0100,15.1700,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,180,0,0,,,,,,,,,,,17.5700,17.3000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,210,0,0,,,,,,,,,,,19.7700,17.3000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,240,0,0,,,,,,,,,,,21.4100,18.6700,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,270,0,0,,,,,,,,,,,23.1500,22.6500,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,300,0,0,,,,,,,,,,,23.1500,25.7100,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,330,0,0,,,,,,,,,,,23.1500,30.1600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+ember,360,0,0,,,,,,,,,,,23.1500,31.3800,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,7,350,325,-0.0839,,,,,,,,,,,6.0300,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,14,335,300,3.3455,,,,,,,,,,,6.0300,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,20,325,284,2.9880,,,,,,,,,,,12.1000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,30,293,254,11.0320,,,,,,,,,,,12.1000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,40,261,219,8.7052,,,,,,,,,,,12.1000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,50,239,180,12.3580,,,,,,,,,,,12.1000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,60,195,160,30.0967,,,,,,,,,,,12.1000,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,90,94,67,5.9371,,,,,,,,,,,41.7200,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,120,33,14,44.4160,,,,,,,,,,,55.8300,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,150,0,0,,,,,,,,,,,,60.2700,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,180,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,210,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,240,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,270,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,300,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,330,0,0,,,,,,,,,,,,67.9600,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+fjord,360,0,0,,,,,,,,,,,,147.1900,,,Conditional scenario,"Market A/B curve, not a Market C estimate"
+grove,7,70,69,2.0063,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,14,70,68,3.1319,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,20,69,67,3.3527,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,30,67,67,3.3787,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,40,67,66,3.5345,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,50,67,61,3.9146,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,60,64,44,-1.2026,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,90,17,6,5.2975,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,120,6,5,5.9619,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,150,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,180,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,210,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,240,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,270,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,300,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,330,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+grove,360,0,0,,,,,,,,,,,,,,,Unsupported estimate,only 67 settled users at D30
+harbor,7,19,18,-18.1290,,,,,,,,,,,12.1900,,,Unsupported estimate,only 17 settled users at D30
+harbor,14,19,18,-9.4526,,,,,,,,,,,12.8700,,,Unsupported estimate,only 17 settled users at D30
+harbor,20,18,18,-6.8521,,,,,,,,,,,12.8700,,,Unsupported estimate,only 17 settled users at D30
+harbor,30,18,17,-4.1333,,,,,,,,,,,12.8700,,,Unsupported estimate,only 17 settled users at D30
+harbor,40,17,15,-7.7899,,,,,,,,,,,14.5900,,,Unsupported estimate,only 17 settled users at D30
+harbor,50,16,15,-20.3420,,,,,,,,,,,20.5200,,,Unsupported estimate,only 17 settled users at D30
+harbor,60,15,14,-21.9165,,,,,,,,,,,20.5200,,,Unsupported estimate,only 17 settled users at D30
+harbor,90,12,12,-28.4687,,,,,,,,,,,28.8800,,,Unsupported estimate,only 17 settled users at D30
+harbor,120,12,11,-28.7604,,,,,,,,,,,38.2500,,,Unsupported estimate,only 17 settled users at D30
+harbor,150,11,9,-32.2402,,,,,,,,,,,47.7100,,,Unsupported estimate,only 17 settled users at D30
+harbor,180,9,8,-43.4070,,,,,,,,,,,69.0900,,,Unsupported estimate,only 17 settled users at D30
+harbor,210,8,7,-43.8379,,,,,,,,,,,93.9700,,,Unsupported estimate,only 17 settled users at D30
+harbor,240,5,5,-71.1709,,,,,,,,,,,93.9700,,,Unsupported estimate,only 17 settled users at D30
+harbor,270,5,5,-71.1709,,,,,,,,,,,93.9700,,,Unsupported estimate,only 17 settled users at D30
+harbor,300,5,5,-71.1709,,,,,,,,,,,,,,Unsupported estimate,only 17 settled users at D30
+harbor,330,5,5,-71.1709,,,,,,,,,,,,,,Unsupported estimate,only 17 settled users at D30
+harbor,360,5,4,-71.1709,,,,,,,,,,,,,,Unsupported estimate,only 17 settled users at D30

@@ -24,10 +24,19 @@ lab: setup
 explore: setup check-data
     uv run jupyter nbconvert --to notebook --execute --inplace notebooks/exploration.ipynb
 
-# Execute the final notebook top to bottom, in place (created after the research review)
+# Execute the final notebook top to bottom, in place (created after the model review)
 run: setup check-data
     uv run jupyter nbconvert --to notebook --execute --inplace {{notebook}}
 
 # Run the acceptance suite
 test: setup check-data
     uv run pytest -q tests
+
+# Execute the modelling and validation notebook in place (about 20 seconds)
+model: setup check-data
+    uv run jupyter nbconvert --to notebook --execute --inplace notebooks/modeling.ipynb
+
+# Run every backtest, then classify all 136 cells
+backtest: setup check-data
+    uv run python research/backtest.py
+    uv run python research/classify.py

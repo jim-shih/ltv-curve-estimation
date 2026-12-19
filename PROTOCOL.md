@@ -1,6 +1,6 @@
 # Research protocol
 
-**Status: model research approved 2026-12-19.** Section 10 is in force. Where sections 4-6 differ from it, section 10 applies.
+**Status: model research complete 2026-12-19, waiting at the model review checkpoint.** No growth model was adopted. Section 10 is in force. Where sections 4-6 differ from it, section 10 applies.
 
 **Disclosure.** This is not a blind pre-registration. Market C means, standard errors, outlier influence and cohort splits, and the A/B curves, were inspected before the thresholds below were set. The thresholds are judgement calls.
 
@@ -198,7 +198,7 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 
 **Adoption.** The exact rules are in `RULES` in `research/validation.py`; a test checks their fingerprint. A candidate must have lower loss than both baselines, beat flat with a bootstrap interval, survive removing any segment or any of 40 influential users, and show no signed bias.
 
-**Rule calibration on synthetic data, before freezing.** The first draft almost never adopted the true model, so two criteria were loosened: the interval test now applies against flat only, and the bias test is corrected for four segments. The final rules adopt the activity model in 13-87% of runs where growth exists, and adopt nothing when there is none. They can't reliably tell neighbouring shapes apart.
+**Rule calibration on synthetic data, before freezing.** The first draft almost never adopted the true model, so two criteria were loosened: the interval test now applies against flat only, and the bias test is corrected for four segments. With every rule applied, the final rules adopt the activity model in 10-80% of runs where growth exists, and adopt nothing when there is none. (First published as 13-87%, which left out the user-removal rule.) They can't reliably tell neighbouring shapes apart.
 
 **Classes**
 
@@ -206,7 +206,7 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 |---|---|
 | Observed estimate | 500 users by the official count and 500 settled |
 | Validated extrapolation | Adopted model, tested lead, and at least 70% synthetic coverage of 80% intervals under every tail |
-| Conditional scenario | A supported base with a tested lead (up to 120 days) or a supported A/B cell at that horizon; or no base, a supported A/B cell and at least 100 settled users at D30 |
+| Conditional scenario | A supported base with a lead no longer than tested in that segment (aurora 100 days, borealis 110, cobalt 70, dune 120) or a supported A/B cell at that horizon; or no base, a supported A/B cell and at least 100 settled users at D30 |
 | Unsupported | Everything else |
 
 ## Amendment log
@@ -224,3 +224,6 @@ Dropped: weighting for maturity (identical to the mature mean), chain-ladder rat
 | 2026-12-19 | Section 3: hypothesis statuses added | Exploration results |
 | 2026-12-19 | Section 9 added: proposals only, sections 4-6 unchanged | Needs reviewer approval |
 | 2026-12-19 | Section 9 approved with conditions; section 10 added and frozen | Reviewer; calibrated on synthetic data only |
+| 2026-12-19 | Section 10: adoption rate corrected from 13-87% to 10-80% | Independent validator: the first figure skipped one rule |
+| 2026-12-19 | Section 10: scenario leads capped per segment, after results were seen | Validator and red-team. Stricter than the frozen rule; moves three cells to unsupported |
+| 2026-12-19 | "Falsified" replaced by "rejected by the bias test" for interval-based results | Red-team: the test rejects correct models too often |

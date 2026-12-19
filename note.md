@@ -92,3 +92,80 @@ Only net value over time is supplied. Deposits, sessions, true retention and zer
 - Tail behaviour within each segment.
 - Interval coverage at the small segments' sample sizes.
 - Several patterns were found and measured in the same data, without correction for multiple comparisons.
+
+---
+
+# Model research phase
+
+2026-12-19. Full history: `experiments.md`. Code and charts: `notebooks/modeling.ipynb`.
+
+## In plain words
+
+**What have we learned about how value arises?** Most people play once and leave. Six or seven in ten have settled by the end of the first month and barely matter afterwards. Everything later comes from the rest, and a few of them win or lose fortunes. The average follows those few.
+
+**Can we forecast it?** We pretended it was one to four months ago, made forecasts, and checked them against what happened. No method clearly beat "assume nothing more happens". That doesn't mean nothing happens: the test is like weighing a letter on a truck scale. It would notice a large change but often miss a moderate one.
+
+**Why does the current method go wrong?** It never lets the curve fall. One lucky spike lifts the line for good, and the straight line then climbs from there.
+
+## Mathematical assumptions
+
+| Assumption | Verdict |
+|---|---|
+| Activity fades with age | Supported: decay exponent 0.50 (0.46 to 0.56) |
+| Value per active user is constant | Contradicted in dune; undecided elsewhere |
+| Growth is a straight line | Rejected by the bias test in aurora and cobalt, which is moderate evidence. On A/B curves it has the lowest typical error |
+| Growth is zero after the base | Unlikely in aurora (undershoots by 6.2); undecided elsewhere |
+| Net value never falls | Not supported; enforcing it inflates forecasts |
+| Cohorts are interchangeable | Rejected for activity; undecided for the mean |
+| Segment shape transfers between markets | Not shown |
+| Bootstrap intervals are calibrated | No |
+
+## What is recommended
+
+| Region | Cells | Use | Why it makes sense |
+|---|---|---|---|
+| Observed | 41 | Raw mean of settled users | It is the estimand itself, with no growth assumption |
+| Scenario, four main segments | 14 | Flat, slowing and straight-line growth, side by side | Each is a stated "if"; none was validated |
+| Scenario, ember and fjord | 34 | Market A or B's curve, labelled as another market | No supported Market C value exists |
+| Unsupported | 47 | Blank | Grove and harbor everywhere; aurora from D270, borealis from D300, cobalt from D210 |
+
+**Improvement over baseline.** Average error against production falls from 22.0 to -0.5 (flat) or 1.1 (log), and RMSE from 28.2 to 11.2 or 13.8. No growth model improves on flat with any confidence.
+
+## Uncertainty by source, in VTD at the last observed horizon
+
+| Segment | Estimate | Sampling (90% half-width) | One user | Mature vs paired cohorts | Growth model, 60 days on | A vs B, 60 days on |
+|---|---|---|---|---|---|---|
+| aurora D150 | 18.3 | 7.1 | 2.3 | 6.9 | 9.5 | 4.1 |
+| borealis D150 | -28.7 | 89.5 | 52.0 | 36.8 | 2.5 | - |
+| cobalt D120 | -6.8 | 26.9 | 11.6 | 0.3 | 6.7 | - |
+| dune D210 | 42.3 | 26.0 | 12.6 | 3.2 | 7.3 | 4.6 |
+
+Sources overlap, so they must not be added. Borealis is observed but too uncertain to give even the sign.
+
+## Assignment requirements
+
+| Requirement | Status |
+|---|---|
+| Observed VTD and FTD count at every horizon | Done: `official_mean` and `official_n` in `results/reliability_map.csv` |
+| Assess support and sparsity | Done |
+| Evaluate Markets A and B | Done: scenarios only |
+| Decide how each value is produced | Done as a proposal; awaiting review |
+| Quantify extreme values | Done |
+| Explain uncertainty and limits | Done |
+| Notebook, summary and prompt record | Notebooks and prompt record done. **The written summary and final notebook are not started** |
+
+## Needs data, not modelling
+
+- The two extract dates.
+- Transactions and adjustment records, to tell real extremes from errors.
+- More time observed, above all for aurora and cobalt.
+- More users in ember, fjord, grove and harbor.
+- User-level data for Markets A and B.
+- The error the business can accept.
+
+## Agents in this phase
+
+| Agent | Question | Method | Outcome |
+|---|---|---|---|
+| Independent validator | Is the backtest right? | Rebuilt it from the spec, then tested the test suite with deliberate faults | All 222 errors matched; five defects fixed |
+| Red-team | Can the conclusions be broken? | Simulated markets from real tails, user removal, alternative intervals | Decision survived; six claims corrected |

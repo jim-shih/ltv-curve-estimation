@@ -8,6 +8,9 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - `just check-data`: verify data checksums.
 - `just lab`: JupyterLab.
 - `just explore`: execute `notebooks/exploration.ipynb` from a clean kernel.
+- `just backtest`: rerun every experiment and reclassify all cells into `results/`.
+- `just model`: execute `notebooks/modeling.ipynb` from a clean kernel.
+- `just test`: acceptance suite. It must pass before any commit.
 - `just run`: execute the final notebook (not created yet).
 
 ## Data
@@ -25,6 +28,11 @@ The source of truth for requirements is `docs/ASSIGNMENT_BRIEF.md` and `docs/DAT
 - Report results that go against the preferred method.
 - Change a threshold or method only through the amendment log in `PROTOCOL.md`, with the reason.
 - Prefer the simpler method when evidence does not separate the candidates. A blank is a valid answer.
+
+## Validation
+- `RULES` in `research/validation.py` is frozen; a test checks its fingerprint. Do not edit it to change an outcome.
+- Every new candidate counts as another look at the same data. Log it in `experiments.md` before running it.
+- Say "not adopted" or "rejected by the bias test", not "falsified" or "wrong".
 
 ## Research code
 - `research/common.py` holds shared loading and eligibility rules. `ws1_`, `ws2_` and `ws3_` files belong to the three workstreams.

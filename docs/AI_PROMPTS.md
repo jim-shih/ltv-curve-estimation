@@ -181,3 +181,211 @@ Tool: Claude Code (Claude Opus 5.5). Prompts are verbatim. Each entry says what 
 - *Daily unit range* (workstream 2): the quoted 0.927-0.971 omits poorly fitted days, the lowest being 0.868.
 - *Protocol claims* on immature columns and D7 cohort medians were wrong and have been replaced.
 - *Linear growth* (H4): the lead added a direct test, which contradicts it in dune.
+
+## 3. Model research and validation (2026-12-19)
+
+**Prompt**
+
+> Act as the lead researcher and proceed from the completed exploratory research checkpoint.
+>
+> Read OBJECTIVE.md, PROTOCOL.md, note.md and notebooks/exploration.ipynb. Build on the established findings without repeating completed exploration.
+>
+> **1. Approve the protocol revisions with the following conditions**
+>
+> - Preserve the assignment's official maturity counts. Use the provisional 13-day settled rule for model estimation and evaluate sensitivity to alternative maturity assumptions.
+> - Preserve the raw mean as the reference estimand. Do not exclude extreme observations or replace the estimand without supporting evidence.
+> - Use the proposed fragility rule as a diagnostic, not an automatic exclusion criterion. Document that its thresholds were selected after observing the data.
+> - Treat A/B curves as scenarios unless further validation supports their use as forecasting evidence.
+> - Do not enforce monotonicity by default.
+> - Record the extract-date discrepancy and acceptable business uncertainty as unresolved external requirements. Continue research without inventing answers.
+>
+> **2. Research objective**
+>
+> Determine which segment-horizon estimates are identifiable, statistically defensible and sufficiently supported by the available evidence.
+>
+> Follow the established methodology:
+>
+> Observation → Data Generating Process → Hypothesis → Mathematical Implication → Model Design → Falsification.
+>
+> Do not optimize predictive performance at the expense of estimand consistency, uncertainty calibration or unsupported assumptions.
+>
+> **3. Model development**
+>
+> Investigate the following evidence-driven model families. Prioritize them by expected information gain, feasibility and relevance to the findings.
+>
+> - **Baselines:** production trend, flat continuation, observed raw means and paired increments.
+> - **Growth mechanisms:** linear, damped and nonlinear growth models motivated by declining value-change activity.
+> - **DGP-based models:** where identifiable, decompose expected increments into the probability of value change and expected value conditional on change. Investigate persistent user heterogeneity and early contribution patterns without interpreting value changes as true retention.
+> - **Cohort-aware estimation:** investigate whether fixed-cohort or cohort-adjusted estimators improve generalization under observed cohort differences. Preserve the target population and estimand.
+> - **Tail-aware estimation:** investigate estimator stability, signed heavy tails, extreme-user influence and the bias-variance trade-off. Use robust estimators as sensitivity analyses unless their ability to estimate the original mean is established.
+> - **Cross-market transfer:** test whether market-level growth differences can be separated from segment-level patterns. Investigate constrained borrowing only where supported by validation.
+>
+> Do not implement every candidate merely because it is listed. Each experiment must address a specific unresolved hypothesis and have a plausible mathematical justification.
+>
+> **4. Establish the validation framework before candidate comparison**
+>
+> Build a reusable backtesting script and executable acceptance suite.
+>
+> Include:
+>
+> - Historical pseudo-snapshots of Market C using only information available at each simulated cutoff.
+> - Observation-gap and maturity-aware truncation.
+> - Shortened A/B curves and bidirectional cross-market transfer tests, distinguishing observed values from previously extrapolated values.
+> - Older-versus-newer cohort validation at equivalent user ages.
+> - Extreme-user influence tests, including leave-one-out and plausible tail stress scenarios.
+> - Synthetic experiments with known population means where empirical ground truth is unavailable.
+> - Uncertainty calibration and empirical interval coverage where measurable.
+> - Data leakage checks, reproducibility checks and validation of the evaluation harness itself.
+>
+> Prevent look-ahead bias, repeated holdout tuning and comparisons between incompatible estimands.
+>
+> Freeze evaluation rules before comparing candidate models. Explicitly distinguish previously inspected data from genuinely untouched validation data.
+>
+> Evaluate predictive error, signed bias, robustness, uncertainty calibration, assumption sensitivity and performance relative to simple baselines. Use metrics appropriate for signed and near-zero net values.
+>
+> **5. Autonomous research iterations**
+>
+> Coordinate independent agents as needed for:
+>
+> - Data generating process and hypothesis development.
+> - Mathematical modeling and implementation.
+> - Independent validation.
+> - Red-team analysis and falsification.
+> - Targeted literature research.
+>
+> For each iteration:
+>
+> 1. Identify the most consequential unresolved research question.
+> 2. State the supporting evidence, competing hypotheses and mathematical implications.
+> 3. Define the experiment and falsification criteria before execution.
+> 4. Implement the minimum necessary experiment.
+> 5. Evaluate against the frozen validation framework.
+> 6. Record evidence → hypothesis → change → result → decision.
+> 7. Update the research state and reprioritize the remaining questions.
+>
+> Provide each agent with relevant evidence, permitted data, validation requirements and expected outputs. Avoid duplicated research and unnecessary agent invocation.
+>
+> Continue for up to 12 iterations, but stop earlier when acceptance criteria are met, meaningful improvement stagnates, remaining hypotheses cannot be resolved with the available data, or further experimentation would compromise validation integrity.
+>
+> **6. Model adoption and uncertainty**
+>
+> Adopt a candidate only when its validation results, assumptions and uncertainty justify its use over a simpler baseline.
+>
+> For every segment and forecast horizon, classify the result as:
+>
+> - Observed estimate.
+> - Validated extrapolation.
+> - Conditional scenario.
+> - Unsupported estimate.
+>
+> Do not promote a scenario to a validated forecast solely because it produces a complete or plausible curve.
+>
+> Separate sampling uncertainty, tail sensitivity, model uncertainty, cohort shift and cross-market transfer uncertainty.
+>
+> Where interval calibration cannot be established, explicitly label the uncertainty limitation. Do not claim nominal confidence coverage without supporting evidence.
+>
+> Because the acceptable business uncertainty threshold is unknown, present a sensitivity analysis showing how different thresholds affect forecast coverage rather than choosing a business threshold arbitrarily.
+>
+> **7. Deliverables and research review**
+>
+> Produce:
+>
+> - Reproducible modeling and validation notebook.
+> - Independent backtesting script.
+> - Executable acceptance suite.
+> - Candidate model comparison and segment-horizon reliability map.
+> - Recommended estimates, scenarios and unsupported regions.
+> - Updated note.md, PROTOCOL.md and AI prompt record.
+> - Experiment history, including rejected models and negative findings.
+>
+> For every agent and iteration, document what evidence motivated the investigation, what changed, why it changed and what the result implies.
+>
+> Finally, explain the results using the Feynman technique:
+>
+> - What have we learned about the data generating process?
+> - Which mathematical assumptions are supported or falsified?
+> - Why does each recommended model make sense?
+> - How much does each model improve over the baseline?
+> - Which patterns are transferable across markets?
+> - Which assignment requirements have been satisfied?
+> - Which limitations require additional data rather than additional modeling?
+>
+> Stop at the model review checkpoint before integrating the final recommendation into the production deliverable.
+
+**Delegation:** two new agents that had not seen the earlier conversation. Their prompts, written by the lead AI:
+
+### Independent backtest reimplementation
+
+> You are the independent validator for a customer-value (VTD) forecasting study in /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome. Reimplement the backtest from this specification, then compare with the lead's numbers. Work directly; do not delegate.
+>
+> Independence rule: do NOT open research/validation.py, research/models.py, research/backtest.py, research/synthetic.py, research/harness_check.py, tests/ or anything in results/ until your own numbers are saved to disk. You may read docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md and PROTOCOL.md section 10. Do not read experiments.md first.
+>
+> Data: data/market_c_user_level.parquet (user_id, segment like "segment_aurora", days_observed, vtd_d7 ... vtd_d360 at 17 horizons 7,14,20,30,40,50,60,90,120,150,180,210,240,270,300,330,360) and data/markets_ab_reference_curves.parquet (market, segment, horizon_days, ftd_count, vtd, value_type).
+>
+> Specification:
+> 1. "Settled" at horizon h with the snapshot moved back k days: days_observed - k - 13 >= h. k = 0 is today. Cutoffs k = 30, 60, 90, 120. Segments aurora, borealis, cobalt, dune.
+> 2. Base horizon b at a cutoff: the last horizon of the unbroken run, starting at D7, with at least 500 settled users at that cutoff. Skip the cutoff if that run has fewer than 4 horizons.
+> 3. Target horizons h: later than b, with at least 500 users settled at h today.
+> 4. Truth: mean of V(h) - V(b) over users settled at h today.
+> 5. Using only users settled at the cutoff: raw mean per horizon; paired increment into each horizon = mean of V(next) - V(previous) over users settled at the next horizon; activity = share of those users whose value changed.
+> 6. Predicted growth beyond b: flat = 0. Power models: daily growth c*t^-beta, with c set so the modelled growth from D7 to b equals the sum of paired increments from D7 to b; linear beta 0, sqrt 0.5, log 1. Activity model: the same with beta estimated by unweighted least squares pooled over the four segments, log(activity) = segment intercept - beta*log(interval midpoint) + gamma*log(interval length), using intervals up to each segment's base with at least 200 users settled at the interval's end, clipped to 0-2. Production: running maximum of raw means up to b, ordinary least squares on days, floor at 0, running maximum again (including the last fitted-range value), over every horizon from b+1 up to the last target; its predicted growth is that level minus the raw mean at b.
+> 7. Error = predicted minus truth. Truth standard error: bootstrap over the segment's users (1,000 resamples; your own seed). Loss: squared error / squared truth standard error, averaged over cells within segment, then over segments.
+>
+> Do:
+> a. Compute every cell's truth, prediction and error for flat, production, linear, sqrt, log and activity, plus official counts (days_observed >= n) for all 8 segments and 17 horizons. Save these before comparing.
+> b. Then open results/e1_cells.csv and results/e1_summary.csv and compare. Report the largest absolute difference per model. Point estimates should agree to about 1e-6; losses only approximately, because seeds differ.
+> c. Read the lead's code and audit it for: look-ahead, off-by-one errors, mismatched estimands, bootstrap mistakes (in particular the basic interval in compare()), and any departure from PROTOCOL.md section 10 or the RULES dictionary. Run the test suite and say what it fails to cover.
+> d. Check independently that the production rule reproduces all 25 extrapolated A/B cells within 0.02, using only observed cells with at least 500 FTDs.
+> e. Compute level errors as a secondary view: predicted level = raw mean at b at the cutoff + predicted growth, against today's raw mean of settled users at h. Say whether the ranking of models changes.
+>
+> Rules: write only research/independent_check.py and results/independent_*.csv; scratch files go in /private/tmp/claude-501/s/091096256072/scratchpad/validator/. Do not edit other files, use git, install packages or publish anything. Run Python with `uv run python` from the project root. Keep each script under about a minute and use at most 3 processes. Seed everything.
+>
+> Final reply, concise: agreement table, confirmed defects with file:line and their effect on conclusions, test gaps, the level-error ranking, and anything you could not check. Separate confirmed defects from suspicions.
+
+### Red-team the model conclusions
+
+> You are the red-team analyst for a customer-value (VTD) forecasting study in /Users/jimshih/Developer/Scripts/Personal/OpenNetTakeHome. Try to break the lead's conclusions with evidence. Work directly; do not delegate.
+>
+> Read: docs/ASSIGNMENT_BRIEF.md, docs/DATA_DICTIONARY.md, OBJECTIVE.md, PROTOCOL.md (section 10 governs), note.md, experiments.md, research/validation.py, research/models.py, research/backtest.py, research/synthetic.py, research/harness_check.py and the tables in results/. The evaluation rules were frozen in git before candidates ran, so do not propose retuning them to obtain a winner.
+>
+> Provisional conclusions to attack:
+> 1. No growth model earns adoption over a flat continuation, so no cell is a validated extrapolation.
+> 2. The production straight line overshoots (mean error about +22 VTD) and is falsified by its signed error in aurora and cobalt. The linear model fails in the same two segments.
+> 3. Flat is falsified in aurora (mean error -6.2, interval -11.1 to -2.2), so growth there is real but slower than a straight line. Slowing shapes (sqrt, log, activity) survive everywhere, but the data can't separate them.
+> 4. A/B curves have no common shape: Market A slows and Market B is close to straight, so growth shape looks market-specific (results/e2_ab.csv).
+> 5. Later growth comes from the 29-38% of users whose value changed between D7 and D30; the rest gain almost nothing from D30 to D120 (e3_groups). Value per active user is not constant in dune (e3_size), which contradicts the activity model's key assumption there.
+> 6. Cohort-aware estimators are not proven better than the mature mean for newer users (e4).
+> 7. Market steepness from other segments beats direct transfer, but a target-market average that ignores segment does about as well, so segment-level transfer is unproven (e6).
+> 8. The adoption decision is the same for lags of 0, 10, 13, 16 and 20 days (e7).
+> 9. Intervals are not calibrated: 80% forecast intervals cover 43-76% of backtest cells (e8) and fall short in some synthetic settings (harness_check.csv).
+> 10. Planned classes: observed where official and settled counts both reach 500; conditional scenario up to 120 days beyond the base, or where a supported A/B cell exists; unsupported otherwise. Grove and harbor are unsupported.
+>
+> For each, look for the strongest counter-evidence or alternative explanation, and run a small test where one can decide it. In particular check:
+> - whether one user, one segment or overlapping cells drives each result, given that the 37 cells share users;
+> - whether production is judged unfairly by the growth target (level versus growth), or because it was fitted on settled rather than official users;
+> - whether "flat not beaten" reflects missing growth or missing power, given how heavy the real tails are compared with the synthetic ones;
+> - whether bootstrap intervals can support the word "falsified" at all, with a fairer wording if not;
+> - whether the basic bootstrap interval for loss differences behaves sensibly;
+> - whether conditioning on activity before D30 creates selection or regression-to-the-mean effects in conclusion 5;
+> - whether E6's two directions are independent tests;
+> - whether A/B smoothing could explain conclusion 4;
+> - whether rule changes made during synthetic calibration could favour an outcome;
+> - whether any class is too generous or too strict.
+>
+> Rules: write only research/redteam.py and research/redteam_findings.md; scratch files go in /private/tmp/claude-501/s/091096256072/scratchpad/redteam/. Do not edit other files, use git, install packages or publish anything. Run Python from the project root with `uv run python`. Keep each script under about a minute and use at most 3 processes. Seed everything. Never remove users from an estimate except as a stated sensitivity.
+>
+> In redteam_findings.md give, per conclusion: verdict (stands / stands with changed wording / fails / undecided), evidence with numbers, and what would settle it. Mark exploratory tests as post hoc.
+>
+> Final reply, concise: verdict table, the 3-5 most consequential challenges with numbers, exact wording changes you recommend, and what you could not test.
+
+**Output used:** `research/validation.py`, `models.py`, `backtest.py`, `synthetic.py`, `harness_check.py`, `classify.py`, `tests/`, `results/`, `experiments.md`, `notebooks/modeling.ipynb`.
+
+**Checks**
+- Evaluation rules were calibrated on synthetic data and committed before any candidate ran on Market C.
+- The backtest was rebuilt independently from the written spec; all 222 errors matched.
+- Eight deliberate faults were put into the decision code; the extended test suite catches all eight.
+- The lead reran the red-team's main simulation and confirmed its user_04812 and interval results separately.
+
+**Corrected**
+- The word "falsified", the claim that Market A slows while Market B is straight, and the ranking of flat over log.
+- The published adoption rate, the scenario lead limit and the gaps in the tests.

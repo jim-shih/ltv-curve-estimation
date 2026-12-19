@@ -1,0 +1,5 @@
+segment,base,estimate,sampling_half_width_90,tail_one_user,cohort_mature_vs_paired,paired_estimate,scenario_horizon,model_spread,market_A_vs_B
+aurora,150,18.3008,7.0974,2.2604,6.9124,25.2131,210,9.4561,4.1147
+borealis,150,-28.7485,89.4691,51.9756,36.7601,8.0116,210,2.5121,
+cobalt,120,-6.8172,26.9164,11.6293,0.2798,-7.0970,180,6.6543,
+dune,210,42.3041,26.0462,12.6238,3.2101,39.0940,270,7.3439,4.5822
